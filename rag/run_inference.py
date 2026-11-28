@@ -57,6 +57,29 @@ def done_ids(out_path: Path) -> set[str]:
         return {json.loads(line)["question_id"] for line in f if line.strip()}
 
 
+def drop_stale(out_path: Path, questions: list[dict]) -> list[str]:
+    """Remove answers whose prompt no longer contains the current question text (the
+    question was edited after the run), so they are generated again. Returns their ids."""
+    if not out_path.exists():
+        return []
+    current = {q["id"]: q["question"] for q in questions}
+    keep, stale = [], []
+    with out_path.open(encoding="utf-8") as f:
+        for line in f:
+            if not line.strip():
+                continue
+            rec = json.loads(line)
+            qid = rec["question_id"]
+            if qid in current and current[qid] not in (rec.get("prompt") or ""):
+                stale.append(qid)
+            else:
+                keep.append(line if line.endswith("\n") else line + "\n")
+    if stale:
+        with out_path.open("w", encoding="utf-8", newline="\n") as f:
+            f.writelines(keep)
+    return stale
+
+
 def select_models(models: list[dict], wanted: str) -> list[dict]:
     """Filter by comma-separated ids and require a pinned snapshot for each selected model."""
     if wanted:
@@ -146,6 +169,10 @@ def main() -> None:
         for run in range(args.first_run, args.runs + 1):
             out_path = output_path(args.bench, args.config, m["id"], run)
             out_path.parent.mkdir(parents=True, exist_ok=True)
+            stale = drop_stale(out_path, qs)
+            if stale:
+                print(f"{out_path}: bỏ {len(stale)} câu trả lời cho câu hỏi đã sửa: {', '.join(stale)}",
+                      file=sys.stderr)
             done = done_ids(out_path)
             todo = [q for q in qs if q["id"] not in done]
             with out_path.open("a", encoding="utf-8", newline="\n") as f:

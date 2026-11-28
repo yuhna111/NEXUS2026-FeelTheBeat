@@ -69,3 +69,17 @@ def test_context_config_follows_inherit(tmp_path):
     assert context_config("C4", cfg) == "C3"   # same retrieval, other prompt
     assert context_config("C6", cfg) == "C6"   # adds distractors -> own contexts
     assert context_config("C2", cfg) == "C2"
+
+
+def test_drop_stale_removes_answers_to_edited_questions(tmp_path):
+    from rag.run_inference import drop_stale
+    p = tmp_path / "m.jsonl"
+    rows = [{"question_id": "A-1", "prompt": "Câu hỏi: X cũ trước đây nay là gì?"},
+            {"question_id": "B-2", "prompt": "Câu hỏi: Y?"},
+            {"question_id": "Z-9", "prompt": "không còn trong bộ"}]
+    p.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    qs = [{"id": "A-1", "question": "X cũ nay là gì?"}, {"id": "B-2", "question": "Y?"}]
+    assert drop_stale(p, qs) == ["A-1"]
+    assert done_ids(p) == {"B-2", "Z-9"}
+    assert drop_stale(p, qs) == []          # idempotent
+    assert drop_stale(tmp_path / "none.jsonl", qs) == []
