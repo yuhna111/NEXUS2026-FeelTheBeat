@@ -44,9 +44,8 @@ def test_tv3_v03_shape():
     assert len(recs) == 60
     cats = {r["category"] for r in recs}
     assert cats == {"C_multihop_spatial", "D_before_after", "F_rumor"}
-    # TV1 kiểm chéo 28/11/2026: chỉ 5 câu TV1 sửa nội dung còn chờ TV3 xem lại
-    pending = {"C-0001", "C-0004", "C-0012", "F-0001", "F-0002"}
-    assert {r["id"] for r in recs if not r["verified"]} <= pending
+    # TV1 kiểm chéo 60 câu và TV3 đã xác nhận 5 câu sửa (28/11/2026): toàn bộ 60/60 verified=True
+    assert all(r["verified"] for r in recs)
     # Nhóm F chấm theo có/không: premise_rejection không nhận câu bác tin đồn "Không đúng"
     assert all(r["gold_answer"]["answer_type"] == "yes_no" for r in recs if r["category"] == "F_rumor")
     # IDs must not collide with pilot_80_v0.3 or tv1_v0.3
@@ -65,4 +64,4 @@ def test_benchmark_v03_merged_shape():
     recs = read_jsonl(path)
     assert len(recs) == 308
     assert len({r["id"] for r in recs}) == 308
-    assert sum(r["verified"] for r in recs) >= 168
+    assert sum(r["verified"] for r in recs) >= 228

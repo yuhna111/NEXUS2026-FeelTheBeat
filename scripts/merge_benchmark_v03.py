@@ -5,8 +5,8 @@ Quy tắc (phân công Tuần 3):
   - `tv1_v0.3.jsonl` (168 câu): TV1 soạn, TV3 kiểm chéo (`docs/tv3_review_tv1_v03.md`),
     TV1 sửa 15 câu (`docs/tv1_response_review_v03.md`), TV3 kiểm lại 28/11/2026 → đặt `verified = true`.
   - `tv3_v0.3.jsonl` (60 câu): TV3 soạn, TV1 kiểm chéo 28/11/2026 (`docs/tv1_review_tv3_v03.md`) và sửa
-    theo báo cáo trong `qgen/build_tv3_v03.py`. 55 câu không đổi nội dung → `verified = true`; 5 câu TV1 đổi
-    nội dung (C-0001, C-0004, C-0012, F-0001, F-0002) giữ `false` cho tới khi TV3 xem lại.
+    5 câu (C-0001, C-0004, C-0012, F-0001, F-0002) trong `qgen/build_tv3_v03.py`; TV3 đã kiểm lại cả 5 câu
+    sửa (28/11/2026) và xác nhận nguồn C-0012 → toàn bộ 60/60 câu `verified = true`.
   - `pilot_80_v0.3.jsonl` (80 câu): giữ nguyên cờ `verified` hiện có (`false`).
 
 Chạy:
@@ -29,7 +29,7 @@ PILOT_PATH = ROOT / "data/benchmark/pilot_80_v0.3.jsonl"
 TV1_PATH = ROOT / "data/benchmark/tv1_v0.3.jsonl"
 TV3_PATH = ROOT / "data/benchmark/tv3_v0.3.jsonl"
 OUT_PATH = ROOT / "data/benchmark/benchmark_v0.3.jsonl"
-TV3_PENDING = {"C-0001", "C-0004", "C-0012", "F-0001", "F-0002"}
+TV3_EDITED_BY_TV1 = {"C-0001", "C-0004", "C-0012", "F-0001", "F-0002"}
 
 
 def write_jsonl(path: Path, recs: list[dict]) -> None:
@@ -55,19 +55,26 @@ def main() -> int:
             r["verification_note"] = f"{note} {note_tag}".strip()
     write_jsonl(TV1_PATH, tv1_recs)
 
-    # 1b. tv3_v0.3.jsonl: TV1 kiểm chéo 28/11/2026; 5 câu TV1 sửa nội dung chờ TV3 xem lại
+    # 1b. tv3_v0.3.jsonl: TV1 kiểm chéo 60 câu và TV3 đã xác nhận 5 câu TV1 sửa (28/11/2026) -> 60/60 verified=True
     tv3_recs = read_jsonl(TV3_PATH)
     tv3_tag = "TV1 đã kiểm chéo 60 câu (28/11/2026, docs/tv1_review_tv3_v03.md)."
+    old_pending = " TV1 sửa nội dung, chờ TV3 xem lại."
+    tv3_confirm = "TV3 đã xem lại và xác nhận 5 câu sửa (28/11/2026)."
     for r in tv3_recs:
-        r["verified"] = r["id"] not in TV3_PENDING
+        r["verified"] = True
         ann = list(r.get("annotator") or [])
         if "TV1" not in ann:
             ann.append("TV1")
+        if "TV3" not in ann:
+            ann.append("TV3")
         r["annotator"] = ann
         note = (r.get("verification_note") or "").strip()
+        note = note.replace(old_pending, "").replace(old_pending.strip(), "").strip()
         if tv3_tag not in note:
-            extra = " TV1 sửa nội dung, chờ TV3 xem lại." if r["id"] in TV3_PENDING else ""
-            r["verification_note"] = f"{note} {tv3_tag}{extra}".strip()
+            note = f"{note} {tv3_tag}".strip()
+        if r["id"] in TV3_EDITED_BY_TV1 and tv3_confirm not in note:
+            note = f"{note} {tv3_confirm}".strip()
+        r["verification_note"] = note
     write_jsonl(TV3_PATH, tv3_recs)
 
     # 2. Merge pilot_80_v0.3 (80) + tv1_v0.3 (168) + tv3_v0.3 (60) -> benchmark_v0.3.jsonl (308)
