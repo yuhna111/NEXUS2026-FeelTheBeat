@@ -6,7 +6,10 @@ Retrieval runs once, on a machine with the Qdrant indexes and BGE-M3; generation
     python -m rag.retrieve_contexts --config C2 --bench data/benchmark/pilot_80_v0.3.jsonl
 
 Writes outputs/contexts/<bench stem>/<config>.jsonl, one line per question:
-{question_id, config, context_ids, scores, context}
+{question_id, config, question, context_ids, scores, context}
+
+Re-running only retrieves questions that are missing, edited (stored `question`
+differs) or listed with --only ID,ID; --all retrieves everything again.
 """
 from __future__ import annotations
 
@@ -73,6 +76,8 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True)
     ap.add_argument("--bench", type=Path, required=True)
+    ap.add_argument("--only", help="comma-separated question ids to retrieve again")
+    ap.add_argument("--all", action="store_true", help="retrieve every question again")
     args = ap.parse_args()
 
     cfg = yaml.safe_load(Path("configs/retrieval.yaml").read_text(encoding="utf-8"))[args.config]
@@ -81,21 +86,36 @@ def main() -> None:
         cfg = {**base, **cfg}
     with args.bench.open(encoding="utf-8") as f:
         questions = [json.loads(line) for line in f if line.strip()]
+    out = context_path(args.bench, args.config)
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    # Keep existing lines unless the question is missing, listed in --only, or its stored
+    # question text differs from the current one (edited after retrieval).
+    existing: dict[str, dict] = {}
+    if out.exists() and not args.all:
+        with out.open(encoding="utf-8") as f:
+            existing = {r["question_id"]: r for r in map(json.loads, f) if r}
+    only = {s.strip() for s in (args.only or "").split(",") if s.strip()}
+    todo = [q for q in questions
+            if q["id"] not in existing or q["id"] in only
+            or existing[q["id"]].get("question", q["question"]) != q["question"]]
+    if not todo:
+        print(f"{out}: đủ {len(questions)} câu, không cần truy xuất lại")
+        return
+
     retriever = build_retriever(cfg)
     labels = doc_labels()
     k = cfg.get("top_k", 5)
-
-    out = context_path(args.bench, args.config)
-    out.parent.mkdir(parents=True, exist_ok=True)
+    for q in todo:
+        hits = retriever.search(q["question"], k)[:k]
+        existing[q["id"]] = {"question_id": q["id"], "config": args.config, "question": q["question"],
+                             "context_ids": [h.chunk_id for h in hits],
+                             "scores": [round(h.score, 4) for h in hits],
+                             "context": format_context(hits, labels)}
     with out.open("w", encoding="utf-8", newline="\n") as f:
-        for q in questions:
-            hits = retriever.search(q["question"], k)[:k]
-            f.write(json.dumps({"question_id": q["id"], "config": args.config,
-                                "context_ids": [h.chunk_id for h in hits],
-                                "scores": [round(h.score, 4) for h in hits],
-                                "context": format_context(hits, labels)},
-                               ensure_ascii=False) + "\n")
-    print(f"{out}: {len(questions)} câu, top-{k}")
+        for q in questions:  # benchmark order; drops ids no longer in the benchmark
+            f.write(json.dumps(existing[q["id"]], ensure_ascii=False) + "\n")
+    print(f"{out}: truy xuất {len(todo)}/{len(questions)} câu ({', '.join(q['id'] for q in todo[:20])}), top-{k}")
 
 
 if __name__ == "__main__":
