@@ -73,9 +73,10 @@ def _load_preds_many(paths: list[Path]) -> list[dict[str, Any]]:
 
 
 STALE_OUTPUTS: set[tuple[str, str, str]] = set()
-# Câu đổi nghĩa sau khi đã chạy (TV1 sửa 28/11/2026): đầu ra cũ trả lời câu khác, bỏ cho tới khi TV2 chạy lại.
-# Các câu chỉ sửa câu chữ (A-0084, A-0101, B-0029, B-0039...) giữ nguyên đầu ra cũ.
-OUTDATED_QIDS = {"C-0012", "F-0002"}
+# TV2 chạy lại ngày 28/11/2026 cả 14 câu sửa sau kiểm chéo (C-0012, F-0002 và 12 câu tv1_v0.3
+# A-0084 ... B-0043), nên danh sách này để trống. _drop_outdated vẫn bỏ MỌI đầu ra có prompt không
+# chứa câu hỏi hiện tại (câu sửa mà chưa chạy lại) và in ra để biết.
+OUTDATED_QIDS: set[str] = set()
 
 
 def _drop_outdated(preds: list[dict[str, Any]], bench: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
@@ -87,7 +88,8 @@ def _drop_outdated(preds: list[dict[str, Any]], bench: dict[str, dict[str, Any]]
     keep = []
     for p in preds:
         q = bench.get(p["question_id"])
-        if p["question_id"] in OUTDATED_QIDS and q is not None and p.get("prompt") and q["question"] not in p["prompt"]:
+        stale = q is not None and p.get("prompt") and q["question"] not in p["prompt"]
+        if p["question_id"] in OUTDATED_QIDS or stale:
             STALE_OUTPUTS.add((p["question_id"], p.get("model_id", "?"), p.get("config", "?")))
             continue
         keep.append(p)
