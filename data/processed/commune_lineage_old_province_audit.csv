@@ -188,7 +188,7 @@ new_commune_code,new_commune,old_commune,old_province,method
 1654-065,Ngọc Chúc,xã Ngọc Chúc,Kiên Giang,dvhcvn
 1654-066,Hòa Thuận,xã Ngọc Hòa,Kiên Giang,"dvhcvn, bỏ dấu thanh"
 1654-066,Hòa Thuận,xã Hòa Thuận,Kiên Giang,dvhcvn
-1654-067,Tân Hội,xã Tân Hòa,Kiên Giang,"theo đa số cùng xã mới (khớp tên ban đầu: An Giang), cần kiểm tay"
+1654-067,Tân Hội,xã Tân Hòa,Kiên Giang,"đã kiểm tay: danh mục ghi ""Xã Tân Hoà"" (huyện Tân Hiệp), cùng huyện với Tân An, Tân Thành, Tân Hội"
 1654-067,Tân Hội,xã Tân An,Kiên Giang,dvhcvn
 1654-067,Tân Hội,xã Tân Thành,Kiên Giang,dvhcvn
 1654-067,Tân Hội,xã Tân Hội,Kiên Giang,dvhcvn
@@ -3041,7 +3041,7 @@ new_commune_code,new_commune,old_commune,old_province,method
 1668-042,Thạnh An,xã Thạnh Thắng,Cần Thơ,dvhcvn
 1668-043,Thạnh Quới,xã Thạnh Tiến,Cần Thơ,dvhcvn
 1668-043,Thạnh Quới,xã Thạnh An,Cần Thơ,dvhcvn
-1668-043,Thạnh Quới,xã Thạnh Quới,Cần Thơ,"theo đa số cùng xã mới (khớp tên ban đầu: Sóc Trăng), cần kiểm tay"
+1668-043,Thạnh Quới,xã Thạnh Quới,Cần Thơ,"đã kiểm tay: danh mục ghi ""Xã Thạnh Qưới"" (huyện Vĩnh Thạnh), cùng huyện với Thạnh Tiến, Thạnh An"
 1668-044,Hỏa Lựu,xã Tân Tiến,Hậu Giang,dvhcvn
 1668-044,Hỏa Lựu,xã Hỏa Tiến,Hậu Giang,"dvhcvn, bỏ dấu thanh"
 1668-044,Hỏa Lựu,xã Hỏa Lựu,Hậu Giang,"dvhcvn, bỏ dấu thanh"
@@ -3433,7 +3433,7 @@ new_commune_code,new_commune,old_commune,old_province,method
 1669-062,Vĩnh Bảo,xã Tân Hưng,Hải Phòng,dvhcvn
 1669-062,Vĩnh Bảo,xã Tân Liên,Hải Phòng,dvhcvn
 1669-063,Nguyễn Bỉnh Khiêm,xã Trấn Dương,Hải Phòng,dvhcvn
-1669-063,Nguyễn Bỉnh Khiêm,xã Hòa Bình,Hải Phòng,"theo đa số cùng xã mới (khớp tên ban đầu: Hải Dương), cần kiểm tay"
+1669-063,Nguyễn Bỉnh Khiêm,xã Hòa Bình,Hải Phòng,"đã kiểm tay: danh mục ghi ""Xã Hoà Bình"" (huyện Vĩnh Bảo), cùng huyện với Trấn Dương, Lý Học"
 1669-063,Nguyễn Bỉnh Khiêm,xã Lý Học,Hải Phòng,dvhcvn
 1669-064,Vĩnh Am,xã Tam Cường,Hải Phòng,dvhcvn
 1669-064,Vĩnh Am,xã Cao Minh,Hải Phòng,dvhcvn
@@ -7179,7 +7179,7 @@ new_commune_code,new_commune,old_commune,old_province,method
 1687-019,Hòa Bình,xã Thới Hòa,Vĩnh Long,dvhcvn
 1687-019,Hòa Bình,xã Hòa Bình,Vĩnh Long,dvhcvn
 1687-020,Hòa Hiệp,xã Hòa Thạnh,Vĩnh Long,dvhcvn
-1687-020,Hòa Hiệp,xã Hòa Lộc,Vĩnh Long,"theo đa số cùng xã mới (khớp tên ban đầu: Bến Tre), cần kiểm tay"
+1687-020,Hòa Hiệp,xã Hòa Lộc,Vĩnh Long,"đã kiểm tay: danh mục ghi ""Xã Hoà Lộc"" (huyện Tam Bình), cùng huyện với Hòa Thạnh, Hòa Hiệp"
 1687-020,Hòa Hiệp,xã Hòa Hiệp,Vĩnh Long,dvhcvn
 1687-021,Tam Bình,xã Mỹ Thạnh Trung,Vĩnh Long,dvhcvn
 1687-021,Tam Bình,thị trấn Tam Bình,Vĩnh Long,dvhcvn
