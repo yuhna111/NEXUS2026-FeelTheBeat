@@ -64,4 +64,4 @@ def test_benchmark_v03_merged_shape():
     recs = read_jsonl(path)
     assert len(recs) == 308
     assert len({r["id"] for r in recs}) == 308
-    assert sum(r["verified"] for r in recs) >= 228
+    assert sum(r["verified"] for r in recs) >= 277

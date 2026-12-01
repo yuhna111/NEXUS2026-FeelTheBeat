@@ -7,7 +7,10 @@ Quy tắc (phân công Tuần 3):
   - `tv3_v0.3.jsonl` (60 câu): TV3 soạn, TV1 kiểm chéo 28/11/2026 (`docs/tv1_review_tv3_v03.md`) và sửa
     5 câu (C-0001, C-0004, C-0012, F-0001, F-0002) trong `qgen/build_tv3_v03.py`; TV3 đã kiểm lại cả 5 câu
     sửa (28/11/2026) và xác nhận nguồn C-0012 → toàn bộ 60/60 câu `verified = true`.
-  - `pilot_80_v0.3.jsonl` (80 câu): giữ nguyên cờ `verified` hiện có (`false`).
+  - `pilot_80_v0.3.jsonl` (80 câu):
+      * 50 câu `P-T-*` (TV1 soạn): TV3 kiểm chéo 02/12/2026 (`docs/tv3_review_pilot_pt.md`) → 49/50 câu
+        `verified = true`; riêng `P-T-D05` giữ `false` chờ TV1 sửa tên cơ quan chủ quản `sapnhap.bando.com.vn`.
+      * 30 câu `P-V-*` (TV3 soạn): giữ nguyên cờ `verified` hiện có (chờ TV1 kiểm chéo `docs/tv1_review_pilot_pv.md`).
 
 Chạy:
   python scripts/merge_benchmark_v03.py
@@ -30,6 +33,7 @@ TV1_PATH = ROOT / "data/benchmark/tv1_v0.3.jsonl"
 TV3_PATH = ROOT / "data/benchmark/tv3_v0.3.jsonl"
 OUT_PATH = ROOT / "data/benchmark/benchmark_v0.3.jsonl"
 TV3_EDITED_BY_TV1 = {"C-0001", "C-0004", "C-0012", "F-0001", "F-0002"}
+PT_PENDING = {"P-T-D05"}
 
 
 def write_jsonl(path: Path, recs: list[dict]) -> None:
@@ -77,8 +81,26 @@ def main() -> int:
         r["verification_note"] = note
     write_jsonl(TV3_PATH, tv3_recs)
 
-    # 2. Merge pilot_80_v0.3 (80) + tv1_v0.3 (168) + tv3_v0.3 (60) -> benchmark_v0.3.jsonl (308)
+    # 1c. pilot_80_v0.3.jsonl: TV3 kiểm chéo 50 câu P-T-* (02/12/2026); 49/50 đạt -> verified=True, P-T-D05 chờ TV1 sửa
     pilot_recs = read_jsonl(PILOT_PATH)
+    pt_tag = "TV3 đã kiểm chéo 50 câu P-T-* (02/12/2026, docs/tv3_review_pilot_pt.md)."
+    for r in pilot_recs:
+        if not r["id"].startswith("P-T-"):
+            continue
+        r["verified"] = r["id"] not in PT_PENDING
+        ann = list(r.get("annotator") or [])
+        if "TV1" not in ann:
+            ann.append("TV1")
+        if "TV3" not in ann:
+            ann.append("TV3")
+        r["annotator"] = ann
+        note = (r.get("verification_note") or "").strip()
+        if pt_tag not in note:
+            extra = " Chờ TV1 sửa đơn vị chủ quản sapnhap.bando.com.vn." if r["id"] in PT_PENDING else ""
+            r["verification_note"] = f"{note} {pt_tag}{extra}".strip()
+    write_jsonl(PILOT_PATH, pilot_recs)
+
+    # 2. Merge pilot_80_v0.3 (80) + tv1_v0.3 (168) + tv3_v0.3 (60) -> benchmark_v0.3.jsonl (308)
     merged = pilot_recs + tv1_recs + tv3_recs
 
     bad = validate_records(merged, known)
