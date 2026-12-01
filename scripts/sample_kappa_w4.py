@@ -36,11 +36,6 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
-from openpyxl import Workbook, load_workbook
-from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
-from openpyxl.utils import get_column_letter
-from openpyxl.worksheet.datavalidation import DataValidation
-
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
@@ -209,6 +204,11 @@ def write_key_csv(items: list[dict[str, Any]], path: Path) -> None:
 
 
 def write_blank_excel(items: list[dict[str, Any]], path: Path, seed: int) -> None:
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+    from openpyxl.utils import get_column_letter
+    from openpyxl.worksheet.datavalidation import DataValidation
+
     path.parent.mkdir(parents=True, exist_ok=True)
     wb = Workbook()
 
@@ -350,6 +350,8 @@ def import_labels_from_excel(
     out_jsonl: Path,
 ) -> int:
     """Convert filled blind Excel sheet back to JSONL compatible with `eval/compute_iaa.py`."""
+    from openpyxl import load_workbook
+
     with key_csv.open(encoding="utf-8", newline="") as f:
         key_map = {r["code"]: r for r in csv.DictReader(f)}
 
