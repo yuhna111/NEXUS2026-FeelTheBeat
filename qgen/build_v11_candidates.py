@@ -60,6 +60,8 @@ def modern_tone(s: str) -> str:
         s = re.sub(rf"(?<![qQ]){a}(?![a-zàáảãạâầấẩẫậăằắẳẵặêềếểễệôồốổỗộơờớởỡợưừứửữựiìíỉĩịyỳýỷỹỵnmcpt])", b, s)
         s = re.sub(rf"(?<![qQ]){a[0].upper()}{a[1]}(?![a-zàáảãạâầấẩẫậăằắẳẵặêềếểễệôồốổỗộơờớởỡợưừứửữựiìíỉĩịyỳýỷỹỵnmcpt])",
                    b[0].upper() + b[1], s)
+    # dvhcvn ghi "Thị Xã Mường Lay", "Thị Xã Việt Yên"; nghị quyết viết "Thị xã"
+    s = re.sub(r"\bThị Xã\b", "Thị xã", s)
     return s
 
 
