@@ -30,10 +30,12 @@ models:
     snapshot: "Qwen/Qwen2.5-7B-Instruct-AWQ"   # vLLM smoke test on Colab T4, 22/11/2026
     cutoff: ""            # No official dated cutoff found (web search 26/11/2026; tech report arXiv:2412.15115
                           # not fully checked). Third-party listings (OpenRouter) give 2024-06-30: not official, not used.
-  - id: llama-3-8b-instruct
+  - id: llama-3.1-8b
     provider: vllm
-    snapshot: ""
-    cutoff: ""
+    snapshot: "hugging-quants/Meta-Llama-3.1-8B-Instruct-AWQ-INT4"   # 3rd model, week 4 (judge = Claude, TV3)
+                          # HF revision db1f81ad4b8c7e39777509fac66c652eb0a52f91; not gated, fits a Colab T4
+    cutoff: "2023-12"     # Meta model card: "The pretraining data has a cutoff of December 2023."
+                          # https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md
 
   # --- Vietnamese-specialised ---
   - id: seallm-7b
