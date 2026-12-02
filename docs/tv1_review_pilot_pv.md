@@ -41,6 +41,18 @@ Ghi chú khi kiểm:
 
 ## 5. Việc tiếp theo
 
-- [ ] TV3 xem mục 2 và 3, sửa hoặc đồng ý để TV1 sửa thay (tạo lại `pilot_80_v0.3.jsonl`, chạy `python -m eval.qa_schema`).
-- [ ] Báo TV2 chạy lại các câu đổi câu hỏi hoặc đáp án trước 02/12 (A07, B07, C01, D03 - D05 chỉ đổi đáp án, căn cứ; câu hỏi không đổi nên đầu ra mô hình vẫn dùng được, chỉ cần chấm lại).
-- [ ] Đặt `verified = true` cho 30 câu `P-V-*` khi đóng băng v1.0, sau khi TV3 kiểm 50 câu `P-T-*` của TV1.
+- [x] TV3 xem mục 2 và 3, sửa hoặc đồng ý để TV1 sửa thay (tạo lại `pilot_80_v0.3.jsonl`, chạy `python -m eval.qa_schema`).
+- [x] Báo TV2 chạy lại các câu đổi câu hỏi hoặc đáp án trước 02/12 (A07, B07, C01, D03 - D05 chỉ đổi đáp án, căn cứ; câu hỏi không đổi nên đầu ra mô hình vẫn dùng được, chỉ cần chấm lại).
+- [x] Đặt `verified = true` cho 30 câu `P-V-*` khi đóng băng v1.0, sau khi TV3 kiểm 50 câu `P-T-*` của TV1.
+
+## 6. Phản hồi & cập nhật của TV3 (02/12/2026)
+
+TV3 đã đối chiếu lại toàn bộ 7 góp ý ở mục 2–3 (cùng ghi chú alias ở `P-V-C04`), đồng ý 100% và đã áp dụng đồng bộ vào `data/benchmark/pilot_30_vinh.jsonl`, `data/benchmark/pilot_80_v0.3.jsonl` và `data/benchmark/benchmark_v0.3.jsonl` qua `scripts/merge_benchmark_v03.py`:
+
+- **P-V-A07:** Sửa `evidence` thành `NQ 175/2024/QH15` (thông qua 30/11/2024, hiệu lực 01/01/2025, `in_corpus: false`), thêm `source_url`.
+- **P-V-B07:** Rút gọn `gold_answer.text` thành `"Trung Quốc."`, chuyển ghi chú tiền giả định đúng sang `verification_note` (`auto_label` giờ chấm `CORRECT_CURRENT`).
+- **P-V-C01:** Bổ sung đủ 5 phường Quy Nhơn + **xã Nhơn Châu** (`NQ 1664/NQ-UBTVQH15`), ghi trung tâm hành chính theo `NQ 60-NQ/TW` (*"khu vực tỉnh Bình Định cũ"*) và bổ sung `evidence` `NQ 60-NQ/TW`.
+- **P-V-B06:** Sửa `obsolete_answer.text` thị xã Sơn Tây thành **13 đơn vị hành chính (7 phường và 6 xã)** theo mốc ngay trước 01/07/2025.
+- **P-V-D03, P-V-D04, P-V-D05:** Thống nhất ghi *"khu vực tỉnh Quảng Bình / Yên Bái / Bắc Giang cũ"*, thêm `evidence` `NQ 60-NQ/TW` (`in_corpus: false`); bỏ alias `"Đồng Hới"` ở `P-V-D03`.
+- **P-V-C04:** Bỏ alias tên tỉnh cũ `"Bình Thuận"` theo ghi chú mục 4.
+- **Trạng thái `verified`:** Toàn bộ **30/30 câu `P-V-*`** đã đặt `verified = true` (tổng bộ `benchmark_v0.3.jsonl` đạt **307/308 `verified = true`**, chỉ còn duy nhất `P-T-D05` chờ TV1 sửa tên cơ quan chủ quản `sapnhap.bando.com.vn` trước khi gắn tag `v1.0`). Không câu nào thay đổi `question` nên đầu ra của TV2 vẫn dùng nguyên vẹn.
