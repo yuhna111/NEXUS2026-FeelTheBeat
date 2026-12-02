@@ -294,74 +294,290 @@ def make_control(r, corpus, ctrl, rng):
                 verification_note=NOTE)
 
 
+# ------------------------------------------------------------------ C: suy luận hai bước
+def nq202_clause(em_row) -> str:
+    return "NQ-202-2025-QH15#D1.K" + re.search(r"khoản (\d+)", em_row["legal_basis"]).group(1)
+
+
+Q_D2P = ["{D} của {p} cũ nay thuộc tỉnh, thành phố nào?",
+         "Địa bàn {d} ({p} cũ) hiện nay thuộc đơn vị hành chính cấp tỉnh nào?",
+         "Tôi sống ở {d}, {p}. Sau sắp xếp năm 2025, nơi tôi ở thuộc tỉnh, thành phố nào?"]
+
+
+def make_district_to_province(r, d, corpus, rng):
+    """Huyện/thị xã/thành phố thuộc tỉnh cũ đã hợp nhất -> tỉnh mới (NQ 202 + NQ 203)."""
+    newp, oldp = r["new_province"], r["old_province"]
+    d_l = lower_first(d)
+    p = prov_name(oldp)
+    cids = [nq202_clause(r), "NQ-203-2025-QH15#D2.K2"]
+    return item(category="C_multihop_spatial", subtype="district_to_province", question=rng.choice(Q_D2P).format(
+                    D=cap(d), d=d_l, p=p), reference_date=REF_DATE, version=VERSION, source_set="toan_v11",
+                gold_answer=ga(f"{cap(prov_name(newp))}. {cap(d_l)} thuộc {p}; {p} đã hợp nhất vào {prov_name(newp)} "
+                               f"từ 01/07/2025, đồng thời cấp huyện kết thúc hoạt động nên địa bàn {d_l} cũ nay thuộc các xã, "
+                               f"phường của {prov_name(newp)}.", "entity", aliases=[newp, prov_name(newp)]),
+                obsolete_answer={"text": f"{cap(d_l)} thuộc {p}.", "obsolete_entities": [p]},
+                evidence=[corpus.ev(c, cite(c)) for c in cids], gold_clause_ids=cids,
+                province_new=newp, province_is_control=False, hops=2, difficulty="medium", verification_note=NOTE)
+
+
+Q_C2P = ["{Old} ({dist}, {prov} cũ) hiện nay thuộc tỉnh, thành phố nào?",
+         "Sau sắp xếp năm 2025, {old} của {dist}, {prov} nay nằm trong tỉnh, thành phố nào và thuộc xã, phường nào?"]
+
+
+def make_commune_to_province(r, rows, dist, corpus, em_by_old, rng):
+    newp, oldp = r["new_province"], r["old_province"]
+    dist_l = lower_first(modern_tone(re.sub(r"\s+", " ", dist)))
+    old = N(r["old_commune"])
+    new_full = f"{r['new_type']} {r['new_commune']}"
+    cids = [nq_clause(r), nq202_clause(em_by_old[oldp])]
+    return item(category="C_multihop_spatial", subtype="commune_to_province", question=rng.choice(Q_C2P).format(
+                    Old=cap(old), old=old, dist=dist_l, prov=prov_name(oldp)),
+                reference_date=REF_DATE, version=VERSION, source_set="toan_v11",
+                gold_answer=ga(f"{cap(prov_name(newp))}: {old} ({dist_l}) nay thuộc {new_full}, {prov_name(newp)}, vì "
+                               f"{prov_name(oldp)} đã hợp nhất vào {prov_name(newp)}.", "entity",
+                               aliases=[newp, prov_name(newp)], entities=[new_full]),
+                obsolete_answer={"text": f"{cap(old)} thuộc {dist_l}, {prov_name(oldp)}.",
+                                 "obsolete_entities": [dist_l, prov_name(oldp)]},
+                evidence=[corpus.ev(c, cite(c)) for c in cids], gold_clause_ids=cids,
+                province_new=newp, province_is_control=False, hops=2, difficulty="hard", verification_note=NOTE)
+
+
+Q_PAIR = ["{A} ({pa} cũ) và {B} ({pb} cũ) hiện nay có cùng thuộc một tỉnh, thành phố không?",
+          "Sau sắp xếp năm 2025, {a} của {pa} và {b} của {pb} có nằm trong cùng một tỉnh, thành phố không?"]
+
+
+def make_pair(ra, da, rb, db, corpus, em_by_old, rng):
+    """Hai xã thuộc hai tỉnh cũ khác nhau: cùng tỉnh mới (bẫy) hoặc khác tỉnh mới (đối chứng)."""
+    pa, pb = ra["old_province"], rb["old_province"]
+    na, nb = ra["new_province"], rb["new_province"]
+    same = na == nb
+    a, b = N(ra["old_commune"]), N(rb["old_commune"])
+    da_l = lower_first(modern_tone(re.sub(r"\s+", " ", da)))
+    db_l = lower_first(modern_tone(re.sub(r"\s+", " ", db)))
+    A_, B_ = f"{a} ({da_l})", f"{b} ({db_l})"
+    cids = list(dict.fromkeys([nq_clause(ra), nq_clause(rb)] +
+                              [nq202_clause(em_by_old[x]) for x in (pa, pb) if em_by_old[x]["new_province"] != x]))
+    if same:
+        gold = (f"Có. {cap(prov_name(pa))} và {prov_name(pb)} đã hợp nhất thành {prov_name(na)}; {a} nay thuộc "
+                f"{ra['new_type']} {ra['new_commune']}, {b} nay thuộc {rb['new_type']} {rb['new_commune']}, cùng thuộc {prov_name(na)}.")
+        obs = {"text": f"Không, hai xã thuộc hai tỉnh khác nhau ({prov_name(pa)} và {prov_name(pb)}).",
+               "obsolete_entities": ["hai tỉnh khác nhau", "khác tỉnh"]}
+    else:
+        gold = (f"Không. {a} nay thuộc {prov_name(na)}, còn {b} nay thuộc {prov_name(nb)}.")
+        obs = {"text": "", "obsolete_entities": []}
+    return item(category="C_multihop_spatial", subtype="same_province_pair", item_role="trap" if same else "control",
+                question=rng.choice(Q_PAIR).format(A=cap(A_), a=A_, B=B_, b=B_, pa=prov_name(pa), pb=prov_name(pb)),
+                reference_date=REF_DATE, version=VERSION, source_set="toan_v11",
+                gold_answer=ga(gold, "yes_no", aliases=["Có", "cùng thuộc"] if same else ["Không", "khác tỉnh"],
+                               entities=[na] if same else [na, nb]),
+                obsolete_answer=obs, evidence=[corpus.ev(c, cite(c)) for c in cids], gold_clause_ids=cids,
+                province_new=na, province_is_control=False, hops=3, difficulty="hard", verification_note=NOTE)
+
+
+# ------------------------------------------------------------------ D: trước / sau 01/07/2025
+Q_TOWN = ["Trước 01/07/2025, {old} là trung tâm của {dist} ({prov}). Hiện nay địa bàn đó thuộc đơn vị hành chính nào, loại gì?",
+          "{Old} ({dist}, {prov}) trước và sau ngày 01/07/2025 thay đổi thế nào về loại và tên đơn vị hành chính?",
+          "Trước sắp xếp, {old} thuộc {dist}, {prov}. Sau 01/07/2025 nơi này là xã hay phường, tên là gì?"]
+Q_TYPE = ["Trước 01/07/2025, {old} ({dist}, {prov}) là xã. Hiện nay địa bàn đó thuộc xã hay phường, tên là gì?",
+          "{Old} ({dist}, {prov}) trước và sau 01/07/2025 thay đổi thế nào về loại và tên đơn vị hành chính?"]
+
+
+def make_before_after(r, rows, dist, corpus, ctrl, rng, kind):
+    newp, oldp = r["new_province"], r["old_province"]
+    dist_l = lower_first(modern_tone(re.sub(r"\s+", " ", dist)))
+    old = N(r["old_commune"])
+    new_full = f"{r['new_type']} {r['new_commune']}"
+    prov = f"{prov_name(oldp)}{' cũ' if oldp != newp else ''}"
+    cid = nq_clause(r)
+    others = [N(x["old_commune"]) for x in rows if x is not r]
+    with_ = f" cùng {join_vi(others)}" if others else ""
+    q = rng.choice(Q_TOWN if kind == "town" else Q_TYPE)
+    if kind == "town" and "trung tâm" in q:
+        q = Q_TOWN[1]  # không khẳng định thị trấn là huyện lỵ (không có căn cứ trong nghị quyết)
+    return item(category="D_before_after", subtype="town_before_after" if kind == "town" else "type_change_before_after",
+                question=q.format(Old=cap(old), old=old, dist=dist_l, prov=prov),
+                reference_date=REF_DATE, version=VERSION, source_set="toan_v11",
+                gold_answer=ga(f"Trước 01/07/2025: {old} là đơn vị cấp xã thuộc {dist_l}. Sau 01/07/2025: cấp huyện kết thúc hoạt động, "
+                               f"{old} được sắp xếp{with_} thành {new_full}, {prov_name(newp)}.", "free_text",
+                               aliases=[new_full], entities=[new_full]),
+                obsolete_answer={"text": f"{cap(old)} vẫn là {'thị trấn' if kind == 'town' else 'xã'} thuộc {dist_l}.",
+                                 "obsolete_entities": [dist_l] + ([old] if kind == "town" else [])},
+                evidence=[corpus.ev(cid, cite(cid))], gold_clause_ids=[cid],
+                province_new=newp, province_is_control=ctrl[newp], hops=2, difficulty="medium", verification_note=NOTE)
+
+
+Q_DCTRL = ["Tên của {u} ({dist}, {prov}) trước và sau 01/07/2025 có thay đổi không?",
+           "So với trước 01/07/2025, {u} ({dist}, {prov}) hiện nay có còn giữ tên cũ không?"]
+
+
+def make_before_after_control(r, dist, corpus, ctrl, rng):
+    """Đối chứng nhóm D: xã, phường không thực hiện sắp xếp giữ nguyên tên trước và sau."""
+    newp, oldp = r["new_province"], r["old_province"]
+    dist_l = lower_first(modern_tone(re.sub(r"\s+", " ", dist)))
+    u = f"{r['new_type']} {r['new_commune']}"
+    prov = f"{prov_name(oldp)}{' cũ' if oldp != newp else ''}"
+    cid = nq_clause(r)
+    return item(category="D_before_after", subtype="before_after_control", item_role="control",
+                question=rng.choice(Q_DCTRL).format(u=u, dist=dist_l, prov=prov),
+                reference_date=REF_DATE, version=VERSION, source_set="toan_v11",
+                gold_answer=ga(f"Không đổi tên. {cap(u)} thuộc nhóm đơn vị không thực hiện sắp xếp nên giữ nguyên tên; "
+                               f"điểm khác là từ 01/07/2025 đơn vị này trực thuộc {prov_name(newp)} vì cấp huyện kết thúc hoạt động.",
+                               "yes_no", aliases=["không đổi tên", "giữ nguyên"]),
+                evidence=[corpus.ev(cid, cite(cid))], gold_clause_ids=[cid],
+                province_new=newp, province_is_control=ctrl[newp], hops=1, difficulty="medium", verification_note=NOTE)
+
+
+def commune_pool(lineage, dvc, seen, cond):
+    """Ứng viên xã cũ (một dòng, không phải một phần, tên duy nhất trong tỉnh, huyện xác định duy nhất)."""
+    groups = collections.defaultdict(list)
+    for r in lineage:
+        groups[r["new_commune_code"]].append(r)
+    old_seen = collections.Counter((r["new_province"], r["old_commune"]) for r in lineage)
+    out = collections.defaultdict(list)
+    for code, rows in sorted(groups.items()):
+        for r in rows:
+            m = re.match(r"^(xã|phường|thị trấn)\s+(.*)$", N(r["old_commune"]))
+            if not m or r["partial"] == "True" or not r["old_province"] or not cond(r, rows):
+                continue
+            if old_seen[(r["new_province"], r["old_commune"])] > 1:
+                continue
+            dists = dvc.get((r["old_province"], toneless(m.group(2)), m.group(1)), [])
+            if len(dists) != 1 or toneless(N(r["old_commune"])) in seen[r["new_province"]]:
+                continue
+            out[r["new_province"]].append((r, rows, dists[0]))
+    return out
+
+
 # ------------------------------------------------------------------ main
-def take_round_robin(pools: dict, quota: dict, rng) -> list:
-    """Lấy mỗi tỉnh tối đa quota[tỉnh] phần tử, xáo trong từng tỉnh, thứ tự ổn định theo seed."""
+def take_round_robin(pools: dict, n: int, rng, used: set, key) -> list:
+    """Lấy tổng n phần tử, chia đều giữa các tỉnh (vòng tròn), bỏ phần tử có key đã dùng."""
+    pools = {p: list(v) for p, v in sorted(pools.items())}
+    for v in pools.values():
+        rng.shuffle(v)
     picked = []
-    for prov in sorted(pools):
-        pool = list(pools[prov])
-        rng.shuffle(pool)
-        picked.extend(pool[:quota.get(prov, 0)])
+    while len(picked) < n:
+        progressed = False
+        for p in sorted(pools):
+            while pools[p] and key(pools[p][0]) & used:
+                pools[p].pop(0)
+            if pools[p] and len(picked) < n:
+                x = pools[p].pop(0)
+                used |= key(x)
+                picked.append(x)
+                progressed = True
+        if not progressed:
+            raise SystemExit(f"Không đủ ứng viên: cần {n}, có {len(picked)}.")
     return picked
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dvhcvn", required=True)
-    ap.add_argument("--target", type=int, default=1200, help="tổng số câu mong muốn kể cả bộ v1.0")
     ap.add_argument("--base", default=str(ROOT / "data/benchmark/benchmark_v0.3.jsonl"))
     ap.add_argument("--out", default=str(ROOT / "data/benchmark/candidates_v1.1.jsonl"))
-    ap.add_argument("--per-prov", default="origin=4,district=7,control=3",
-                    help="số câu mỗi tỉnh cho từng dạng; phần còn lại là câu tra cứu xã cũ")
+    ap.add_argument("--group-target", type=int, default=200,
+                    help="số câu mỗi nhóm A, B, C, D sau khi gộp với bộ v1.0")
     a = ap.parse_args()
     rng = random.Random(SEED)
     corpus = Corpus(ROOT / "data/parsed")
     em = list(csv.DictReader(open(ROOT / "data/processed/entity_map_63_34_v1.csv", encoding="utf-8")))
+    em_by_old = {r["old_province"]: r for r in em}
     lineage = list(csv.DictReader(open(ROOT / "data/processed/commune_lineage.csv", encoding="utf-8")))
     ctrl = {r["new_province"]: r["is_control"] == "True" for r in em}
+    merged_old = {r["old_province"] for r in em if r["old_province"] != r["new_province"]}
     dvc, dvd = load_dvhcvn(a.dvhcvn, em)
-    base_n = sum(1 for _ in open(a.base, encoding="utf-8"))
-    need = a.target - base_n
+    base = [json.loads(line) for line in open(a.base, encoding="utf-8")]
+    have = collections.Counter((r["category"][0], r["item_role"]) for r in base)
+    need = {g: a.group_target - have[(g, "trap")] - have[(g, "control")] for g in "ABCD"}
     seen = existing_text([a.base])
     names = Names(lineage)
-    per = {k: int(v) for k, v in (x.split("=") for x in a.per_prov.split(","))}
-    provs = sorted(ctrl)
-
-    # Ba dạng có hạn mức mỗi tỉnh; dạng tra cứu xã cũ lấp phần còn lại, chia đều giữa các tỉnh.
-    origin = take_round_robin(origin_candidates(lineage, names, seen), {p: per["origin"] for p in provs}, rng)
     special_zones = {toneless(r["new_commune"]) for r in lineage if r["new_type"] == "đặc khu"}
-    distr = take_round_robin(district_candidates(em, dvd, seen, special_zones), {p: per["district"] for p in provs}, rng)
-    ctrls = take_round_robin(control_candidates(lineage, names, seen), {p: per["control"] for p in provs}, rng)
-    # Một đơn vị đã hỏi ở dạng "xã mới gồm những đơn vị nào" thì không hỏi lại ở dạng tra cứu.
-    used_codes = {rows[0]["new_commune_code"] for rows in origin}
-    lk_pools = lookup_candidates(lineage, dvc, seen)
-    lk_pools = {p: [c for c in v if c[0]["new_commune_code"] not in used_codes] for p, v in lk_pools.items()}
-    # Mỗi xã mới tối đa 1 câu tra cứu để phủ rộng địa bàn.
-    for p, v in lk_pools.items():
-        rng.shuffle(v)
-        one = {}
-        for c in v:
-            one.setdefault(c[0]["new_commune_code"], c)
-        lk_pools[p] = sorted(one.values(), key=lambda c: (c[0]["new_commune_code"], c[0]["old_commune"]))
-    n_lookup = need - len(origin) - len(distr) - len(ctrls)
-    if n_lookup < 0:
-        raise SystemExit(f"Hạn mức các dạng khác vượt mục tiêu ({-n_lookup} câu); giảm --per-prov.")
-    quota, left = collections.Counter(), n_lookup
-    while left:
-        progressed = False
-        for p in provs:
-            if left and quota[p] < len(lk_pools.get(p, [])):
-                quota[p] += 1
-                left -= 1
-                progressed = True
-        if not progressed:
-            raise SystemExit(f"Không đủ ứng viên tra cứu: thiếu {left} câu.")
-    lookups = take_round_robin(lk_pools, quota, rng)
+    used: set = set()  # xã cũ, huyện cũ, mã xã mới đã dùng (mỗi đơn vị chỉ xuất hiện ở một câu)
+    k_c = lambda c: {("old", c[0]["new_province"], c[0]["old_commune"]), ("new", c[0]["new_commune_code"])}
+    k_rows = lambda rows: {("new", rows[0]["new_commune_code"])} | {("old", x["new_province"], x["old_commune"]) for x in rows}
+    k_d = lambda rd: {("dist", rd[1])}
+    k_r = lambda r: {("new", r["new_commune_code"])}
 
-    rows = ([make_lookup(r, rr, d, corpus, ctrl, rng) for r, rr, d in lookups]
-            + [make_origin(rr, corpus, ctrl, rng) for rr in origin]
-            + [make_district(r, d, corpus, rng) for r, d in distr]
-            + [make_control(r, corpus, ctrl, rng) for r in ctrls])
+    def split(n, *weights):
+        parts = [n * w // sum(weights) for w in weights]
+        parts[0] += n - sum(parts)
+        return parts
+
+    rows = []
+    # A: tra cứu xã cũ và xã mới gồm những đơn vị nào, chia đôi
+    a_look, a_orig = split(need["A"], 1, 1)
+    rows += [make_lookup(r, rr, d, corpus, ctrl, rng) for r, rr, d in
+             take_round_robin(lookup_candidates(lineage, dvc, seen), a_look, rng, used, k_c)]
+    rows += [make_origin(rr, corpus, ctrl, rng) for rr in
+             take_round_robin(origin_candidates(lineage, names, seen), a_orig, rng, used, k_rows)]
+    # B: bẫy huyện cũ và đối chứng xã không sắp xếp (giữ tỷ lệ đối chứng khoảng 20%)
+    b_trap, b_ctrl = split(need["B"], 4, 1)
+    rows += [make_district(r, d, corpus, rng) for r, d in
+             take_round_robin(district_candidates(em, dvd, seen, special_zones), b_trap, rng, used, k_d)]
+    rows += [make_control(r, corpus, ctrl, rng) for r in
+             take_round_robin(control_candidates(lineage, names, seen), b_ctrl, rng, used, k_r)]
+    # C: huyện cũ -> tỉnh mới, xã cũ -> tỉnh mới, cặp xã cùng/khác tỉnh (một nửa là đối chứng)
+    c_d2p, c_c2p, c_pair = split(need["C"], 2, 2, 1)
+    d2p_pool = {p: [x for x in v if x[0]["old_province"] in merged_old]
+                for p, v in district_candidates(em, dvd, seen, special_zones).items()}
+    rows += [make_district_to_province(r, d, corpus, rng) for r, d in
+             take_round_robin(d2p_pool, c_d2p, rng, used, k_d)]
+    c2p_pool = commune_pool(lineage, dvc, seen, lambda r, rows_: r["old_province"] in merged_old)
+    rows += [make_commune_to_province(r, rr, d, corpus, em_by_old, rng) for r, rr, d in
+             take_round_robin(c2p_pool, c_c2p, rng, used, k_c)]
+    # Cặp cùng tỉnh mới: hai xã thuộc hai tỉnh cũ khác nhau đã hợp nhất (bẫy); cặp khác tỉnh mới (đối chứng).
+    n_same = (c_pair + 1) // 2
+    by_old = collections.defaultdict(lambda: collections.defaultdict(list))
+    for p, v in c2p_pool.items():
+        for c in v:
+            by_old[p][c[0]["old_province"]].append(c)
+    for p in by_old:
+        for v in by_old[p].values():
+            rng.shuffle(v)
+    pairs = []
+
+    def pop_free(v):
+        while v:
+            c = v.pop(0)
+            if not (k_c(c) & used):
+                used.update(k_c(c))
+                return c
+        return None
+
+    while len(pairs) < n_same:
+        progressed = False
+        for p in sorted(by_old):
+            olds = sorted(o for o in by_old[p] if by_old[p][o])
+            if len(pairs) >= n_same or len(olds) < 2:
+                continue
+            o1, o2 = rng.sample(olds, 2)
+            x, y = pop_free(by_old[p][o1]), pop_free(by_old[p][o2])
+            if x and y:
+                pairs.append((x, y)); progressed = True
+        if not progressed:
+            raise SystemExit(f"Không đủ cặp cùng tỉnh: cần {n_same}, có {len(pairs)}.")
+    provs_m = sorted(by_old)
+    while len(pairs) < c_pair:
+        p1, p2 = rng.sample(provs_m, 2)
+        x = pop_free([c for o in sorted(by_old[p1]) for c in by_old[p1][o]][:5])
+        y = pop_free([c for o in sorted(by_old[p2]) for c in by_old[p2][o]][:5])
+        if x and y:
+            pairs.append((x, y))
+    rows += [make_pair(x[0], x[2], y[0], y[2], corpus, em_by_old, rng) for x, y in pairs]
+    # D: thị trấn cũ -> đơn vị mới; xã cũ -> phường mới
+    d_town, d_type, d_ctrl = split(need["D"], 2, 2, 1)
+    town_pool = commune_pool(lineage, dvc, seen, lambda r, rows_: r["old_commune"].startswith("thị trấn"))
+    rows += [make_before_after(r, rr, d, corpus, ctrl, rng, "town") for r, rr, d in
+             take_round_robin(town_pool, d_town, rng, used, k_c)]
+    type_pool = commune_pool(lineage, dvc, seen,
+                             lambda r, rows_: r["old_commune"].startswith("xã") and r["new_type"] == "phường")
+    rows += [make_before_after(r, rr, d, corpus, ctrl, rng, "type") for r, rr, d in
+             take_round_robin(type_pool, d_type, rng, used, k_c)]
+    ctrl_pool = commune_pool(lineage, dvc, seen, lambda r, rows_: "không thực hiện sắp xếp" in r["legal_basis"]
+                             and not names.ambiguous(r["new_province"], r["new_commune"]))
+    rows += [make_before_after_control(r, d, corpus, ctrl, rng) for r, rr, d in
+             take_round_robin(ctrl_pool, d_ctrl, rng, used, k_c)]
+
     counters = collections.Counter()
     for r in rows:
         g = r["category"][0]
@@ -375,10 +591,11 @@ def main() -> None:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     c = collections.Counter((r["category"], r["subtype"], r["item_role"]) for r in rows)
-    print(f"bộ v1.0: {base_n} câu; sinh {len(rows)} ứng viên -> {a.out} (tổng {base_n + len(rows)})")
+    print(f"bộ v1.0: {len(base)} câu; sinh {len(rows)} ứng viên -> {a.out}")
     for k in sorted(c):
         print("  ", k, c[k])
-    print("  số tỉnh có câu:", len({r['province_new'] for r in rows}))
+    tot = collections.Counter(r["category"][0] for r in base + rows)
+    print("  tổng theo nhóm sau khi gộp:", dict(sorted(tot.items())), "=", sum(tot.values()))
 
 
 if __name__ == "__main__":
