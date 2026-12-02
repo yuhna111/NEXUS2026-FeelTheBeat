@@ -101,6 +101,20 @@ for code, ids in grp.items():
             if rows[i]['old_province'] != top and method[i] != 'có sẵn':
                 method[i] = f'theo đa số cùng xã mới (khớp tên ban đầu: {rows[i]["old_province"]}), cần kiểm tay'
                 rows[i]['old_province'] = top; stat['majority_fix'] += 1
+# Kiểm tay (TV1, 30/11/2026) các dòng theo đa số: danh mục dvhcvn viết dấu kiểu cũ nên lần khớp đầu
+# bắt nhầm xã trùng tên ở tỉnh khác. Cả 4 xã cũ đều cùng huyện cũ với các đơn vị còn lại của xã mới.
+MAJORITY_CHECKED = {
+    ('1654-067', 'xã Tân Hòa'): ('Kiên Giang', 'đã kiểm tay: danh mục ghi "Xã Tân Hoà" (huyện Tân Hiệp), cùng huyện với Tân An, Tân Thành, Tân Hội'),
+    ('1668-043', 'xã Thạnh Quới'): ('Cần Thơ', 'đã kiểm tay: danh mục ghi "Xã Thạnh Qưới" (huyện Vĩnh Thạnh), cùng huyện với Thạnh Tiến, Thạnh An'),
+    ('1669-063', 'xã Hòa Bình'): ('Hải Phòng', 'đã kiểm tay: danh mục ghi "Xã Hoà Bình" (huyện Vĩnh Bảo), cùng huyện với Trấn Dương, Lý Học'),
+    ('1687-020', 'xã Hòa Lộc'): ('Vĩnh Long', 'đã kiểm tay: danh mục ghi "Xã Hoà Lộc" (huyện Tam Bình), cùng huyện với Hòa Thạnh, Hòa Hiệp'),
+}
+for i, r in enumerate(rows):
+    k = (r['new_commune_code'], r['old_commune'])
+    if k in MAJORITY_CHECKED and method[i].startswith('theo đa số'):
+        prov, note = MAJORITY_CHECKED[k]
+        assert r['old_province'] == prov, (k, r['old_province'], prov)
+        method[i] = note; stat['majority_checked'] += 1
 print(dict(stat))
 w = csv.DictWriter(open(lin_path, 'w', encoding='utf-8', newline=''), fieldnames=list(rows[0].keys()))
 w.writeheader(); w.writerows(rows)
