@@ -1,0 +1,20 @@
+{
+  "n": 90,
+  "agreement": 0.7222222222222222,
+  "kappa": 0.533678756476684,
+  "stale_kappa": 0.7031963470319634,
+  "stale_plus_kappa": 0.560761346998536,
+  "confusion": {
+    "CORRECT_CURRENT->CORRECT_CURRENT": 34,
+    "STALE->STALE": 31,
+    "CORRECT_CURRENT->BLENDED": 8,
+    "CORRECT_CURRENT->STALE": 5,
+    "STALE->OTHER_ERROR": 2,
+    "OTHER_ERROR->STALE": 2,
+    "OTHER_ERROR->CORRECT_CURRENT": 2,
+    "BLENDED->CORRECT_CURRENT": 2,
+    "STALE->BLENDED": 2,
+    "BLENDED->STALE": 1,
+    "STALE->CORRECT_CURRENT": 1
+  }
+}
