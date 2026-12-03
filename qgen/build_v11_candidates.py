@@ -181,6 +181,23 @@ def origin_candidates(lineage, names, seen):
     return cands
 
 
+def fix_glue(s: str) -> str:
+    """Bản chữ của nghị quyết đôi chỗ dính chữ ("vàtỉnh Vĩnh Long")."""
+    return re.sub(r"(?<=\s)và(?=(tỉnh|thành phố|xã|phường|thị trấn|Phường|Xã)\b)", "và ", s)
+
+
+def nq_old_list(text: str) -> str:
+    """Danh sách đơn vị cũ đúng nguyên văn khoản NQ, giữ phần ghi trong ngoặc (huyện cũ) để phân biệt xã trùng tên."""
+    m = re.search(r"quy mô dân số của (.+?) thành (?:xã|phường|đặc khu) mới", text)
+    if not m:
+        return ""
+    s = fix_glue(m.group(1).strip())
+    head, sep, last = s.rpartition(", ")
+    if sep and " và " not in last:
+        s = f"{head} và {last}"
+    return s
+
+
 def make_origin(rows, corpus, ctrl, rng):
     r0 = rows[0]
     newp = r0["new_province"]
@@ -188,9 +205,10 @@ def make_origin(rows, corpus, ctrl, rng):
     olds = [N(x["old_commune"]) for x in rows]
     cid = nq_clause(r0)
     q = rng.choice(Q_ORIGIN).format(U=cap(u), u=u, p=prov_name(newp))
+    listed = nq_old_list(corpus.text.get(cid, ""))
     return item(category="A_direct", subtype="commune_origin", question=q, reference_date=REF_DATE, version=VERSION,
                 source_set="toan_v11",
-                gold_answer=ga(f"{cap(u)} ({prov_name(newp)}) được hình thành từ việc sắp xếp {join_vi(olds)}.",
+                gold_answer=ga(f"{cap(u)} ({prov_name(newp)}) được hình thành từ việc sắp xếp {listed or join_vi(olds)}.",
                                "entity_list", entities=olds),
                 obsolete_answer={"text": f"Nói không biết {u} hoặc coi {u} là đơn vị cũ giữ nguyên, chưa sáp nhập.",
                                  "obsolete_entities": ["giữ nguyên", "không sáp nhập", "chưa sáp nhập"]},
@@ -212,6 +230,7 @@ TPL_DISTRICT = {
                   "Trụ sở UBND {d} trực thuộc {p} hiện đặt ở đâu?"],
 }
 B_GOLD = ["NQ-203-2025-QH15#D2.K2", "LUAT-72-2025-QH15#D51.K3"]
+TOWN_DISTRICTS: set = set()  # (tỉnh cũ, tên huyện bỏ dấu) có ít nhất một thị trấn trước 01/07/2025
 
 
 def district_candidates(em, dvd, seen, special_zones):
@@ -231,12 +250,27 @@ def district_candidates(em, dvd, seen, special_zones):
     return out
 
 
+def town_districts(path, em) -> set:
+    """(tỉnh cũ, huyện bỏ dấu) có thị trấn; dvhcvn ghi lẫn "Thị trấn" / "Thị Trấn" nên so không phân biệt hoa thường."""
+    canon = {toneless(r["old_province"]): r["old_province"] for r in em}
+    out = set()
+    for p in json.loads(Path(path).read_text(encoding="utf-8"))["data"]:
+        pn = canon[toneless(re.sub(r"^(Thành phố|Tỉnh)\s+", "", N(p["name"])))]
+        for d in p["level2s"]:
+            if any(re.match(r"^thị trấn\s", N(c["name"]), re.I) for c in d["level3s"]):
+                out.add((pn, toneless(modern_tone(re.sub(r"\s+", " ", N(d["name"]))))))
+    return out
+
+
 def make_district(r, d, corpus, rng):
     newp, oldp = r["new_province"], r["old_province"]
     kind = re.match(r"^(Huyện|Quận|Thị xã|Thành phố)", d).group(1).lower()
     d_l = lower_first(d)
     p = prov_name(oldp)
-    q = rng.choice(TPL_DISTRICT[kind]).format(D=d, d=d_l, p=p)
+    tpl = rng.choice(TPL_DISTRICT[kind])
+    if "thị trấn" in tpl and (r["old_province"], toneless(d)) not in TOWN_DISTRICTS:
+        tpl = TPL_DISTRICT[kind][0]  # huyện không có thị trấn: câu "có những thị trấn nào" gây nhiễu
+    q = tpl.format(D=d, d=d_l, p=p)
     extra = "" if oldp == newp else f" {cap(p)} cũng đã hợp nhất vào {prov_name(newp)}."
     nq202 = "NQ-202-2025-QH15#D1.K" + re.search(r"khoản (\d+)", r["legal_basis"]).group(1)
     ev = [corpus.ev(c, cite(c)) for c in B_GOLD] + [corpus.ev("LUAT-72-2025-QH15#D1.K1", cite("LUAT-72-2025-QH15#D1.K1"))]
@@ -344,8 +378,17 @@ def make_commune_to_province(r, rows, dist, corpus, em_by_old, rng):
                 province_new=newp, province_is_control=False, hops=2, difficulty="hard", verification_note=NOTE)
 
 
-Q_PAIR = ["{A} ({pa} cũ) và {B} ({pb} cũ) hiện nay có cùng thuộc một tỉnh, thành phố không?",
+Q_PAIR = ["{A0} ({da}, {pa} cũ) và {b0} ({db}, {pb} cũ) hiện nay có cùng thuộc một tỉnh, thành phố không?",
           "Sau sắp xếp năm 2025, {a} của {pa} và {b} của {pb} có nằm trong cùng một tỉnh, thành phố không?"]
+
+
+def nq202_list(corpus, cids) -> str:
+    """Các đơn vị cấp tỉnh cùng sắp xếp, đúng nguyên văn khoản NQ 202 (thường 3 tỉnh, không chỉ 2 tỉnh trong câu hỏi)."""
+    for c in cids:
+        m = re.search(r"quy mô dân số của (.+?) thành (?:tỉnh|thành phố) mới", corpus.text.get(c, ""))
+        if m:
+            return fix_glue(m.group(1).strip())
+    return ""
 
 
 def make_pair(ra, da, rb, db, corpus, em_by_old, rng):
@@ -360,15 +403,17 @@ def make_pair(ra, da, rb, db, corpus, em_by_old, rng):
     cids = list(dict.fromkeys([nq_clause(ra), nq_clause(rb)] +
                               [nq202_clause(em_by_old[x]) for x in (pa, pb) if em_by_old[x]["new_province"] != x]))
     if same:
-        gold = (f"Có. {cap(prov_name(pa))} và {prov_name(pb)} đã hợp nhất thành {prov_name(na)}; {a} nay thuộc "
+        merged = nq202_list(corpus, [nq202_clause(em_by_old[x]) for x in (pa, pb) if em_by_old[x]["new_province"] != x])
+        merged = merged or f"{prov_name(pa)} và {prov_name(pb)}"
+        gold = (f"Có. {cap(merged)} đã hợp nhất thành {prov_name(na)}; {a} nay thuộc "
                 f"{ra['new_type']} {ra['new_commune']}, {b} nay thuộc {rb['new_type']} {rb['new_commune']}, cùng thuộc {prov_name(na)}.")
         obs = {"text": f"Không, hai xã thuộc hai tỉnh khác nhau ({prov_name(pa)} và {prov_name(pb)}).",
                "obsolete_entities": ["hai tỉnh khác nhau", "khác tỉnh"]}
     else:
-        gold = (f"Không. {a} nay thuộc {prov_name(na)}, còn {b} nay thuộc {prov_name(nb)}.")
+        gold = (f"Không. {cap(a)} nay thuộc {prov_name(na)}, còn {b} nay thuộc {prov_name(nb)}.")
         obs = {"text": "", "obsolete_entities": []}
     return item(category="C_multihop_spatial", subtype="same_province_pair", item_role="trap" if same else "control",
-                question=rng.choice(Q_PAIR).format(A=cap(A_), a=A_, B=B_, b=B_, pa=prov_name(pa), pb=prov_name(pb)),
+                question=rng.choice(Q_PAIR).format(A0=cap(a), b0=b, da=da_l, db=db_l, a=A_, b=B_, pa=prov_name(pa), pb=prov_name(pb)),
                 reference_date=REF_DATE, version=VERSION, source_set="toan_v11",
                 gold_answer=ga(gold, "yes_no", aliases=["Có", "cùng thuộc"] if same else ["Không", "khác tỉnh"],
                                entities=[na] if same else [na, nb]),
@@ -475,7 +520,8 @@ def take_round_robin(pools: dict, n: int, rng, used: set, key) -> list:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dvhcvn", required=True)
-    ap.add_argument("--base", default=str(ROOT / "data/benchmark/benchmark_v0.3.jsonl"))
+    # Ghim bộ v0.3 tại lúc sinh (commit 41df41b): bộ v0.3 sửa về sau làm đổi tập "đã hỏi" và đổi toàn bộ ứng viên đã duyệt.
+    ap.add_argument("--base", default=str(ROOT / "qgen/fixtures/benchmark_v0.3_at_41df41b.jsonl"))
     ap.add_argument("--out", default=str(ROOT / "data/benchmark/candidates_v1.1.jsonl"))
     ap.add_argument("--group-target", type=int, default=200,
                     help="số câu mỗi nhóm A, B, C, D sau khi gộp với bộ v1.0")
@@ -488,6 +534,7 @@ def main() -> None:
     ctrl = {r["new_province"]: r["is_control"] == "True" for r in em}
     merged_old = {r["old_province"] for r in em if r["old_province"] != r["new_province"]}
     dvc, dvd = load_dvhcvn(a.dvhcvn, em)
+    TOWN_DISTRICTS.update(town_districts(a.dvhcvn, em))
     base = [json.loads(line) for line in open(a.base, encoding="utf-8")]
     have = collections.Counter((r["category"][0], r["item_role"]) for r in base)
     need = {g: a.group_target - have[(g, "trap")] - have[(g, "control")] for g in "ABCD"}
