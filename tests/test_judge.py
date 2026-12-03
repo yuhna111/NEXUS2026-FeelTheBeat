@@ -5,6 +5,7 @@ from eval.judge import (
     DEFAULT_PROMPT,
     compare_with_human,
     judge_predictions,
+    load_human_labels,
     load_prompt_template,
     parse_judge_response,
     render_prompt,
@@ -86,3 +87,37 @@ def test_judge_predictions_and_human_comparison():
     assert stats["n"] == 2
     assert stats["agreement"] == 1.0
     assert stats["kappa"] == 1.0
+
+
+def test_load_human_labels_infers_model_id_from_file_name(tmp_path):
+    (tmp_path / "gemini-flash_labels.jsonl").write_text(
+        '{"question_id": "Q1", "label": "STALE"}\n'
+        '{"question_id": "Q2", "model_id": "other", "label": "CORRECT_CURRENT"}\n\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "notes.jsonl").write_text('{"question_id": "Q3", "label": "STALE"}\n', encoding="utf-8")
+    (tmp_path / "empty_labels.jsonl").write_text("", encoding="utf-8")
+    rows = load_human_labels(
+        [tmp_path / "gemini-flash_labels.jsonl", tmp_path / "notes.jsonl", tmp_path / "empty_labels.jsonl"]
+    )
+    assert [r.get("model_id") for r in rows] == ["gemini-flash", "other", None]
+
+
+def test_human_labels_without_model_id_match_judge_rows(tmp_path):
+    for model in ("chatgpt", "deepseek"):
+        (tmp_path / f"{model}_labels.jsonl").write_text(
+            '{"question_id": "P-V-A01", "label": "STALE"}\n'
+            '{"question_id": "P-V-A02", "label": "CORRECT_CURRENT"}\n',
+            encoding="utf-8",
+        )
+    judge_rows = [
+        {"question_id": "P-V-A01", "model_id": "chatgpt", "label": "STALE"},
+        {"question_id": "P-V-A02", "model_id": "chatgpt", "label": "CORRECT_CURRENT"},
+        {"question_id": "P-V-A01", "model_id": "deepseek", "label": "STALE"},
+        {"question_id": "P-V-A02", "model_id": "deepseek", "label": "STALE"},
+    ]
+    human = load_human_labels([tmp_path / "chatgpt_labels.jsonl", tmp_path / "deepseek_labels.jsonl"])
+    stats = compare_with_human(judge_rows, human)
+    assert stats["n"] == 4
+    assert stats["agreement"] == 0.75
+    assert stats["confusion"]["CORRECT_CURRENT->STALE"] == 1
