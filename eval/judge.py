@@ -161,6 +161,22 @@ def judge_predictions(
     return results
 
 
+HUMAN_LABEL_SUFFIX = "_labels"
+
+
+def load_human_labels(paths: Sequence[Path]) -> list[dict[str, Any]]:
+    """Read human label files; fill a missing model_id from the `<model>_labels.jsonl` file name."""
+    rows: list[dict[str, Any]] = []
+    for path in paths:
+        stem = Path(path).stem
+        inferred = stem[: -len(HUMAN_LABEL_SUFFIX)] if stem.endswith(HUMAN_LABEL_SUFFIX) else ""
+        for rec in read_jsonl(Path(path)):
+            if inferred and not str(rec.get("model_id") or "").strip():
+                rec = {**rec, "model_id": inferred}
+            rows.append(rec)
+    return rows
+
+
 def compare_with_human(
     judge_rows: Sequence[Mapping[str, Any]],
     human_rows: Sequence[Mapping[str, Any]],
@@ -249,10 +265,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(f"Wrote {len(rows)} judge labels -> {args.out}")
 
     if args.human_labels:
-        human_rows: list[dict[str, Any]] = []
-        for hp in args.human_labels:
-            human_rows.extend(read_jsonl(hp))
-        stats = compare_with_human(rows, human_rows)
+        stats = compare_with_human(rows, load_human_labels(args.human_labels))
         print(json.dumps(stats, ensure_ascii=False, indent=2))
     return 0
 
