@@ -1,0 +1,37 @@
+{
+ "n": 100,
+ "agreement": 0.65,
+ "kappa": 0.4624481646444479,
+ "kappa_ci95": [
+  0.3423936869793951,
+  0.5845981786227832
+ ],
+ "bootstrap": 5000,
+ "seed": 20261203,
+ "stale_kappa": 0.5758928571428572,
+ "confusion_tv1_to_tv3": {
+  "CORRECT_CURRENT->CORRECT_CURRENT": 39,
+  "STALE->STALE": 24,
+  "OTHER_ERROR->STALE": 8,
+  "OTHER_ERROR->CORRECT_CURRENT": 6,
+  "STALE->OTHER_ERROR": 3,
+  "CORRECT_CURRENT->OTHER_ERROR": 3,
+  "ABSTAIN->STALE": 3,
+  "BLENDED->CORRECT_CURRENT": 3,
+  "STALE->BLENDED": 2,
+  "CORRECT_CURRENT->STALE": 2,
+  "ABSTAIN->OTHER_ERROR": 2,
+  "OTHER_ERROR->OTHER_ERROR": 2,
+  "OTHER_ERROR->BLENDED": 1,
+  "ABSTAIN->CORRECT_CURRENT": 1,
+  "STALE->CORRECT_CURRENT": 1
+ },
+ "disagreements_by_category": {
+  "B_obsolete_trap": 11,
+  "C_multihop_spatial": 8,
+  "E_procedure": 4,
+  "A_direct": 4,
+  "F_rumor": 3,
+  "D_before_after": 5
+ }
+}
