@@ -100,3 +100,30 @@ Mỗi tuần đúng 5 trường: **Đã làm gì · Kết quả · Khó khăn ·
 
 **Số giờ làm việc**
 - TV1: 10 giờ · TV2: 15 giờ · TV3: [số] giờ
+
+## Tuần 4 (30/11 – 06/12/2026)
+**Đã làm gì**
+- TV1: [chờ TV1 cập nhật]
+- TV2: [chờ TV2 cập nhật]
+- TV3: Viết `scripts/sample_kappa_w4.py` lấy mẫu mù phân tầng 100 câu trả lời để đo lại κ (seed 20261201), xuất file Excel dùng chung `outputs/iaa_w4/kappa_w4_100_blank.xlsx` và khoá `kappa_w4_100_key.csv`, kèm `tests/test_sample_kappa_w4.py`; sửa CI (import `openpyxl` khi cần). Gán nhãn độc lập đủ 100 câu của mẫu này (`outputs/iaa_w4/tv3_labels_100.jsonl`, `kappa_w4_100_tv3.xlsx`). Kiểm chéo 50 câu `P-T-*` của pilot (`docs/tv3_review_pilot_pt.md`) và áp 7 sửa câu `P-V-*` theo góp ý của TV1 (`docs/tv1_review_pilot_pv.md`), cập nhật `scripts/merge_benchmark_v03.py`. Chạy hiệu chuẩn giám khảo LLM trên 90 câu pilot có nhãn người bằng `notebooks/04_judge_colab.ipynb` của TV2 (Colab, Tesla T4 15 GB, vLLM 0.34.0) với 2 giám khảo họ Mistral, không trùng họ với mô hình được chấm: `mistral-nemo-12b` (AWQ) và `vistral-7b` (AWQ). Sửa lỗi `eval/judge.py`: file nhãn người `outputs/pilot_manual/*_labels.jsonl` không có `model_id` nên `--human-labels` không ghép được câu nào (`n = 0`); thêm `load_human_labels()` lấy `model_id` từ tên file, kèm 2 test. Có dùng AI (Claude) hỗ trợ gỡ lỗi, chạy notebook và soạn nhật ký, sẽ khai báo.
+
+**Kết quả**
+- TV3: Nhãn TV3 cho mẫu κ tuần 4: 100/100 câu (50 `CORRECT_CURRENT`, 37 `STALE`, 10 `OTHER_ERROR`, 3 `BLENDED`); chờ nhãn TV1 để tính κ người–người.
+- TV3: `benchmark_v0.3.jsonl` có **307/308 câu `verified = true`** (30/30 `P-V-*`, 49/50 `P-T-*`; còn `P-T-D05`). Commit `a87d066`, `28bacf4`, `e01a90b`, `17bb58d`.
+- TV3 (hiệu chuẩn giám khảo, n = 90 = 3 mô hình × 30 câu `P-V-*`, 90/90 nhãn giám khảo hợp lệ ở cả hai giám khảo):
+
+  | Giám khảo | Khớp | κ (5 nhãn) | κ `STALE` vs còn lại | κ `STALE∣BLENDED` vs còn lại |
+  |---|---|---|---|---|
+  | `mistral-nemo-12b` | 72,2% (65/90) | **0,534** | 0,703 | 0,561 |
+  | `vistral-7b` | 47,8% (43/90) | **0,251** | 0,011 | 0,614 |
+
+  Cả hai dưới ngưỡng đề xuất κ ≥ 0,6. Mistral-Nemo chấm khắt hơn người: 13 câu người gán `CORRECT_CURRENT` bị chấm `BLENDED` (8) hoặc `STALE` (5). Vistral gần như không tách được `STALE` với `BLENDED` (27 câu người gán `STALE` bị chấm `BLENDED`). Tính lại κ từ file đã đẩy bằng `judge.py` mới cho đúng số trên. Kết quả: `results/judge_w4/calib_pilot90_<giám khảo>.jsonl` và `_kappa.json`. Commit `9670d81` (sửa `judge.py`), `baebfd7` (kết quả); toàn bộ **152 test `pytest` đạt** (1 bỏ qua).
+
+**Khó khăn**
+- TV3: Kaggle xếp hàng GPU T4 x2 không chạy được, phải chuyển sang Colab. Lần chạy đầu ra `n = 0` do lỗi ghép nhãn trong `judge.py` (đã sửa); số κ ở trên tính bằng ô sửa tạm trên Colab, trùng với kết quả của `judge.py` sau khi sửa. Không giám khảo mở nào đạt κ ≥ 0,6, nên **chưa dùng nhãn giám khảo** cho số liệu chính và chưa chạy chấm `NEEDS_JUDGE` trên đầu ra v0.3 (`RUN_ALL = False`); số liệu tuần 3 vẫn là số liệu nháp luật tự động. Hiệu chuẩn chỉ có 90 câu trả lời của 3 mô hình nên khoảng tin cậy của κ rộng (chưa tính bootstrap). `P-T-D05` chưa xác minh xong.
+
+**Kế hoạch tuần tới**
+- TV3: Đọc `rationale` của 13 ca Mistral-Nemo chấm khắt hơn người, làm rõ ranh giới `BLENDED`/`CORRECT_CURRENT` trong `eval/judge_prompt_v1.txt` rồi hiệu chuẩn lại; tính bootstrap CI cho κ giám khảo–người. Chốt phương án dự phòng cho câu `NEEDS_JUDGE` cùng nhóm (người chấm trên mẫu hoặc báo cáo SR cận dưới/cận trên). Hoàn tất `P-T-D05`; khi TV1 gán xong mẫu 100 câu, chạy `eval.compute_iaa` để đo lại κ người–người (mục tiêu ≥ 0,75).
+
+**Số giờ làm việc**
+- TV1: [số] giờ · TV2: [số] giờ · TV3: [số] giờ
