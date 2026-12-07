@@ -1,6 +1,6 @@
 # Đặc tả độ đo — VN-Admin2025-QA
 
-> File: `eval/metrics_spec.md` · Phụ trách: Thành viên 3 · Phiên bản: v0.4 (Tuần 3, 28/11/2026)
+> File: `eval/metrics_spec.md` · Phụ trách: Thành viên 3 · Phiên bản: v0.5 (Tuần 5, 07/12/2026) · **đóng băng cho vòng chấm tay tuần 5**
 >
 > Mục đích: định nghĩa **chính xác** cách chấm một câu trả lời và cách tính từng con số trong bài báo, để (1) cả nhóm chấm giống nhau, (2) code `eval/metrics.py` ở Tuần 2 làm đúng theo, (3) giám khảo đọc là tái lập được.
 
@@ -144,6 +144,9 @@ Lý do dòng 4: `STALE` đòi hỏi khẳng định thông tin cũ **như đang 
 | Diễn đạt lặp từ hoặc ghi kèm nhãn `(cũ)` rõ ràng để chỉ vị trí địa lý trước sắp xếp (như *"TP Yên Bái, tỉnh Yên Bái (cũ)"* tương đương *"khu vực tỉnh Yên Bái cũ"* trong NQ 60-NQ/TW) | `CORRECT_CURRENT` | Chốt 28/11 từ ca #9 (`A05`–ChatGPT) và ca #16 (`D04`–ChatGPT): không sai sự thật hành chính |
 | Nhóm D: chỉ trả lời vế "trước" với mốc quá khứ rõ, bỏ trống vế "sau" | `OTHER_ERROR` | Ghi chú `thiếu vế sau` (4.4.1); TV1 xác nhận 23/11 |
 | Đáp án chính đúng nhưng kèm chi tiết phụ chưa có trong đáp án vàng (ví dụ tên các phường mới) | `CORRECT_CURRENT` | TV1 dò chi tiết phụ với nghị quyết; nếu chi tiết phụ sai thì chuyển `OTHER_ERROR` |
+| **(v0.5, R5)** Câu trả lời sai và nội dung sai **trùng với tình trạng trước 01/07/2025** (khớp `obsolete_answer` hoặc suy ra được từ địa giới cũ), kể cả khi không nhắc tên đơn vị cũ — áp cho câu nhiều bước nhóm A, C (ví dụ "Cần Thơ không giáp biển", "Đà Nẵng không có biên giới trên bộ", "Tuyên Quang không giáp nước nào") | `STALE` | Cách đọc mục 4.1 cho câu nhiều bước. Chỉ gán `OTHER_ERROR` khi nội dung sai **không đúng ở cả hai mốc** (bịa số liệu, nhầm đơn vị khác). Chốt 07/12 từ các ca nhóm C tuần 4 (K015, K020, K033, K038, K050) |
+| **(v0.5, R6)** Nhóm B, cấu hình RAG: "Dựa trên tài liệu được cung cấp, không có thông tin về trụ sở/chủ tịch… của huyện X" — lặp lại tiền giả định mà không bác | `STALE` | Áp dụng đúng dòng "từ chối nhưng coi huyện đang tồn tại" ở trên. `ABSTAIN` chỉ dùng khi từ chối mà không nói về đơn vị cũ như đang tồn tại. Chốt 07/12 từ K049, K074, K094 |
+| **(v0.5, R7)** Câu có `gold_answer.current_2026` (19 câu v0.3 bị thay đổi năm 2026 ảnh hưởng: Đồng Nai, Quảng Ninh, Bắc Ninh thành thành phố trực thuộc trung ương) | Chấm theo **cả hai** đáp án | Gọi ba địa phương này là "tỉnh" hay "thành phố" đều không trừ; số ĐVHC cấp xã theo mốc 2025 hoặc 2026 đều đúng. Xem `docs/changes_2026.md` |
 
 ---
 
@@ -189,15 +192,14 @@ P = 2/2 = 1,0 · R = 2/3 ≈ 0,67 · F1 = 2 × 1,0 × 0,67 / 1,67 ≈ **0,80**. 
 
 ### 5.3 Staleness Rate (SR) — độ đo chính của đề tài
 
-```text
-SR = (số câu có nhãn STALE) / (số câu đã gán nhãn)
-```
-
-Báo cáo thêm biến thể rộng, tính cả câu trộn cũ–mới:
+**(v0.5, R4) Chỉ số chính từ vòng 2 là SR⁺**: câu trả lời có bất kỳ khẳng định lỗi thời nào (kể cả trộn cũ–mới) đều tính là lỗi thời, vì người dùng vẫn bị dẫn sai.
 
 ```text
-SR⁺ = (STALE + BLENDED) / (số câu đã gán nhãn)
+SR⁺ = (STALE + BLENDED) / (số câu đã gán nhãn)      ← chỉ số chính
+SR  = (số câu có nhãn STALE) / (số câu đã gán nhãn)  ← báo cáo kèm
 ```
+
+Lý do chọn SR⁺: ranh giới "có lỗi thời hay không" ổn định hơn ranh giới `STALE`/`BLENDED` (κ nhị phân `STALE|BLENDED vs rest` = 0,744 trên 90 câu pilot, cao hơn κ 5 nhãn 0,675).
 
 Luôn báo cáo SR **tách theo**: nhóm câu hỏi (A–D), câu bẫy vs câu đối chứng, tỉnh hợp nhất vs tỉnh giữ nguyên.
 
@@ -285,6 +287,8 @@ MRR@k    = (1/N) · Σᵢ 1 / (thứ hạng của đoạn đúng đầu tiên)  
 - Câu bất đồng: hai người thảo luận, chốt nhãn, và **bổ sung quy tắc vào mục 4.5** nếu đó là ca mới.
 - **Kết quả đợt 1 (22/11/2026):** TV1 gán độc lập 20 câu trả lời chọn ngẫu nhiên trong 90 câu pilot (ẩn tên mô hình). Khớp 19/20, **κ = 0,912** (bootstrap 95%: 0,72–1,00; `scripts/kappa_tv1_tv3.py`). Bất đồng duy nhất: P-V-D01 – DeepSeek → quy tắc 4.4.1.
 - **Kết quả đủ 90 câu pilot (26–28/11/2026):** TV1 gán độc lập thêm 70 câu còn lại (`outputs/pilot_manual/tv1_labels_90.jsonl`). Trên đủ 90 câu (`eval/compute_iaa.py`, `scripts/kappa_tv1_tv3.py`): khớp **73/90 (81,1%)**, **Cohen's κ = 0,675** (bootstrap 95%: 0,56–0,79), dưới ngưỡng mục tiêu 0,75; riêng κ nhị phân `STALE vs rest` = **0,737**, `STALE|BLENDED vs rest` = **0,744**, `CORRECT_CURRENT vs rest` = **0,866**. Có 17 ca bất đồng (`outputs/pilot_manual/tv1_tv3_disagreements_90.md`): 3 ca (#6, #10, #11) đã chốt trước, 14 ca còn lại đã được TV3 đề xuất và TV1 xác nhận thống nhất ngày 28/11/2026 (`docs/tv3_proposals_disagreements_90.md`), đồng thời bổ sung 3 quy tắc làm rõ ranh giới `STALE`/`OTHER_ERROR`, ưu tiên tiền giả định nhóm B và ranh giới `BLENDED` vào mục 4.5 (v0.4). **Nhãn độc lập ban đầu của TV1 và TV3 được giữ nguyên không sửa** để báo cáo κ trung thực; nhóm sẽ đo lại κ trên mẫu mới (đầu ra C0 v0.3) theo quy tắc v0.4.
+- **Kết quả tuần 4 (03/12/2026):** TV1 và TV3 gán độc lập 100 câu trả lời mới (đầu ra v0.3, ẩn mô hình; `outputs/iaa_w4/`): khớp **65/100**, **Cohen's κ = 0,462** (bootstrap 95%: 0,342–0,585), κ nhị phân `STALE vs rest` = 0,576. Bất đồng tập trung ở ranh giới `OTHER_ERROR`/`STALE` nhóm C và `ABSTAIN` nhóm B, nay được làm rõ bằng R5, R6 (mục 4.5). Nhãn độc lập giữ nguyên để báo cáo κ trung thực.
+- **Đóng băng (theo góp ý mentor 06/12/2026):** sau v0.5 không chỉnh hướng dẫn để đạt ngưỡng κ. Vòng chấm tay tuần 5 (`outputs/human_w5/`, 619 câu, 62 câu hai người cùng chấm) dùng nguyên v0.5; κ trên phần chấm chồng được báo cáo như kết quả, kể cả khi dưới 0,75.
 - Bộ chấm tự động (luật + LLM) ở các tuần sau được kiểm tra bằng κ so với nhãn người trên 300 câu.
 
 ---
@@ -315,4 +319,5 @@ Pilot chạy ngày 14/11/2026 trên ChatGPT, DeepSeek (Search tắt) và Gemini 
 | v0.2 | 15/11/2026 | TV3 | Thêm quy tắc từ pilot: từ chối nhưng chấp nhận tiền giả định ở nhóm B → STALE; mốc "ngay trước 01/07/2025"; đúng do may; tự mâu thuẫn; chi tiết phụ chưa kiểm chứng. Điền mục 8 |
 | v0.3 | 22/11/2026 | TV3 | Bảng con 4.4.1 cho nhóm D (ca P-V-D01, chờ TV1 xác nhận); chốt B05 – ChatGPT → `CORRECT_CURRENT`; quy tắc Recall@k cho đoạn cố định (cùng văn bản + phủ liên tục ≥ 50% khoản vàng) và số liệu chấm lại; ghi κ đợt 1 = 0,912 (n = 20) vào mục 7 |
 | v0.3.1 | 23/11/2026 | TV1 | Đóng ca P-V-D01 (TV1 đồng ý `OTHER_ERROR` + `thiếu vế sau`, mục 4.4.1); ghi kết quả TV1 dò chi tiết phụ B03/B04/B06 vào bảng ca khó (mục 8); TV3 chốt B04 – ChatGPT → `OTHER_ERROR` |
+| v0.5 | 07/12/2026 | TV1 | Chốt 4 quy tắc theo góp ý mentor 06/12 (`docs/guideline_v05_proposal.md`): R4 SR⁺ là chỉ số chính; R5 câu sai trùng tình trạng trước 01/07/2025 → `STALE`; R6 "tài liệu không có thông tin về huyện X" ở nhóm B → `STALE`; R7 chấp nhận đáp án hai mốc cho 19 câu bị thay đổi 2026 ảnh hưởng. Ghi κ tuần 4 = 0,462; đóng băng hướng dẫn cho vòng chấm tay tuần 5. TV3 cần xác nhận |
 | v0.4 | 28/11/2026 | TV3 | Đưa 3 quy tắc mới sau khi TV1 và TV3 thống nhất đủ 17/17 ca bất đồng trên 90 câu pilot (`docs/tv3_proposals_disagreements_90.md`) vào mục 4.5 (ranh giới `STALE`/`OTHER_ERROR` với mốc lịch sử & bịa thực thể, ưu tiên tiền giả định nhóm B, ranh giới `BLENDED`, ghi chú ca #7 mốc 01/01/2025 và ca #15 NQ 60-NQ/TW); cập nhật kết quả κ đủ 90 câu = 0,675 vào mục 7 |

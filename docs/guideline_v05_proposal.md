@@ -1,4 +1,6 @@
-# Đề xuất hướng dẫn gán nhãn v0.5 (chờ TV1 và TV3 chốt)
+# Hướng dẫn gán nhãn v0.5 — đã chốt (TV1, 07/12/2026; TV3 cần xác nhận)
+
+> R4–R7 dưới đây đã được đưa vào `eval/metrics_spec.md` (mục 4.5, 5.3, 7, 9). Việc chốt lại 35 ca bất đồng tuần 4 theo từng quy tắc do TV1 và TV3 làm tay.
 
 Soạn 07/12/2026 theo góp ý mentor (06/12): chốt hướng dẫn sau vòng 100 câu, **không chỉnh tiếp để đạt
 ngưỡng κ**, quy định rõ `BLENDED` có tính là lỗi thời không. Đây là bản đề xuất; nội dung chỉ có hiệu lực khi

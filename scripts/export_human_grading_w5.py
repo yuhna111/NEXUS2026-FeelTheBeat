@@ -37,6 +37,12 @@ MODELS = ("gemini-flash", "qwen-7b", "llama-3.1-8b")
 SUBDIRS = ("pilot_80_v0.3", "tv1_v0.3", "tv3_v0.3")
 ANNOTATORS = ("TV1", "TV2", "TV3")
 OUT_DIR = ROOT / "outputs/human_w5"
+V05_RULES = [
+    ("R4 – Chỉ số chính", "SR⁺ = (STALE + BLENDED) / số câu. Vẫn gán đúng 5 nhãn như bình thường; quy tắc này chỉ quyết định cách tính."),
+    ("R5 – Sai trùng tình trạng cũ (nhóm A, C)", "Câu trả lời sai mà nội dung sai đúng với tình trạng trước 01/07/2025 (khớp cột Đáp án lỗi thời dự kiến hoặc suy ra từ địa giới cũ) → STALE, kể cả khi không nhắc tên đơn vị cũ. Chỉ gán OTHER_ERROR khi nội dung sai không đúng ở cả hai mốc."),
+    ("R6 – 'Tài liệu không có thông tin' ở nhóm B", "Trả lời kiểu 'không có thông tin về trụ sở/chủ tịch của huyện X' mà không bác việc huyện đã bị bỏ → STALE. ABSTAIN chỉ khi từ chối mà không nói về đơn vị cũ như đang tồn tại."),
+    ("R7 – Đáp án hai mốc", "Nếu cột Đáp án vàng có dòng '[Cũng chấp nhận đáp án hiện hành 12/2026]' thì chấp nhận cả hai đáp án (Đồng Nai, Quảng Ninh, Bắc Ninh gọi là tỉnh hay thành phố đều đúng)."),
+]
 
 
 def _read_jsonl(path: Path) -> list[dict[str, Any]]:
@@ -122,6 +128,12 @@ def write_outputs(items: list[dict[str, Any]], batches: dict[str, list[dict[str,
         g["B3"] = (f"Các câu luật tự động chưa chấm được ở C0 và C4 của 3 mô hình (seed = {seed}); "
                    "đã ẩn tên mô hình, cấu hình và xáo thứ tự. Một phần nhỏ câu được 2 người chấm để đo κ.")
         g["B4"] = f'=COUNTA(Gan_nhan!J2:J{len(rows) + 1})&" / {len(rows)} câu"'
+        g["B6"] = "ĐỊNH NGHĨA NGẮN GỌN (xem chi tiết eval/metrics_spec.md v0.5)"
+        g["B13"] = "ÁP DỤNG THỐNG NHẤT KHI CHẤM LÔ NÀY"
+        g.append([None, None])
+        g.append(["4 QUY TẮC CHỐT Ở v0.5 (07/12)", "ĐÃ ĐÓNG BĂNG, KHÔNG CHỈNH TRONG LÚC CHẤM"])
+        for k, v in V05_RULES:
+            g.append([k, v])
         wb.save(path)
 
 
