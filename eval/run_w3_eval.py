@@ -1,7 +1,7 @@
 """Week 3 evaluation runner (TV3): score TV2's C0–C4 outputs with bootstrap CI and McNemar tests.
 
 Scores all Week 3 benchmark subsets (`pilot_80_v0.3`, `pilot_30_vinh`, `tv1_v0.3`, `tv3_v0.3`,
-and combined `benchmark_v0.3` 308 questions) for both `gemini-flash` and `qwen-7b` across C0–C4.
+and combined `benchmark_v0.3` 308 questions) for `gemini-flash`, `qwen-7b` (C0–C4) and `llama-3.1-8b` (C0, C3, C4).
 
 Reads prediction JSONLs from `--outputs-dir` (default: `outputs`), or optionally from a git ref
 via `--git-ref <ref>`.
@@ -562,7 +562,7 @@ def main() -> int:
             also_sub: tuple[str, dict[str, dict[str, Any]], list[dict[str, Any]]] | None = None,
             run_mcnemar: bool = True,
         ) -> None:
-            for model in ("gemini-flash", "qwen-7b"):
+            for model in ("gemini-flash", "qwen-7b", "llama-3.1-8b"):
                 preds_by_cfg: dict[str, list[dict[str, Any]]] = {}
                 for cfg in ("C0", "C2", "C3", "C4"):
                     paths = [outputs_dir / sd / cfg / f"{model}.jsonl" for sd in subdirs]
