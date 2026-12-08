@@ -305,6 +305,9 @@ def answer_match(output: str | None, q: Mapping[str, Any], vocab: Iterable[str] 
         target = nums[0] if nums else next(iter(extract_numbers(g.get("text"))), None)
         return target in extract_numbers(out) if target else None
     if atype == "yes_no":
+        # "Không đủ thông tin." bắt đầu bằng "Không" nhưng là từ chối, không phải trả lời "Không".
+        if is_abstention(re.split(r"[.!?\n]", out.strip(), maxsplit=1)[0]):
+            return None
         want, got = yes_no_polarity(g.get("text")), yes_no_polarity(out)
         return None if want is None or got is None else want == got
     if atype == "premise_rejection":
