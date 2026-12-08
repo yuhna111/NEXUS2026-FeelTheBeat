@@ -46,6 +46,6 @@ Phân bố nhãn C4 trên 29 câu B bị trượt, tách theo việc ngữ cản
 ## 4. Lưu ý về số "trả lời đúng hiện hành" ở C4
 
 Luật tự động đang chấm câu "Không đủ thông tin." là CORRECT_CURRENT khi đáp án vàng của câu có/không bắt đầu bằng "Không"
-(`yes_no_polarity` chỉ đọc từ đầu tiên). Bản sửa ở nhánh `fix/yesno-abstain` (chờ TV1/TV3 duyệt): **SR, SR⁺ và tập 619 câu chấm tay
-không đổi**, chỉ tỷ lệ đúng ở C4 giảm (Gemini 64,6 → 63,3%, Qwen 59,1 → 56,5%, Llama 41,6 → 30,8%). Bảng ở mục 2 dùng nhãn hiện hành,
+(`yes_no_polarity` chỉ đọc từ đầu tiên). Đã sửa ở PR #34 (merge 08/12): **SR, SR⁺ và tập 619 câu chấm tay
+không đổi**, chỉ tỷ lệ đúng ở C4 giảm (Gemini 64,6 → 63,3%, Qwen 59,1 → 56,5%, Llama 41,6 → 30,8%; Qwen sau phân xử lại H0180 là 56,8%). Bảng ở mục 2 dùng nhãn hiện hành,
 không đổi vì các câu B không phải dạng có/không.

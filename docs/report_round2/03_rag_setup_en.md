@@ -115,7 +115,7 @@ C2 and C3 are not covered by human labels. For these configurations we report SR
 (Mistral-Nemo-12B-Instruct, AWQ, chosen outside every evaluated model family) as a secondary result, together
 with the judge's agreement with the human labels on the C0 and C4 answers, which were never used to tune
 the judge prompt. The judge labelled all 1,315 remaining answers with no unparseable output. Its agreement
-with the human labels is moderate (Cohen's κ = 0.48 [0.43–0.53] over five labels and 0.46 [0.38–0.53] on the
+with the human labels is moderate (Cohen's κ = 0.48 [0.43–0.53] over five labels and 0.45 [0.38–0.53] on the
 binary SR⁺ decision, n = 619), below our 0.6 threshold, so we treat judge-based numbers as indicative only.
 Aggregate rates are closer than item-level agreement suggests: on the six C0/C4 cells the judge's SR⁺ is
 within 5.8 points of the human SR⁺. Under the judge, SR⁺ falls from C0 to C2 (Gemini 56.5% → 21.8%, Qwen
