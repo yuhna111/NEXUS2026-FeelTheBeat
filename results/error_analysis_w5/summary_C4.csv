@@ -1,0 +1,5 @@
+model,config,k,n_with_gold,recall_at_k,all_gold_at_k,n_labelled,n_pending,n_disagree,n_hit,staleish_when_hit,PBER,n_miss,staleish_when_miss,stale_rate_when_miss,share_staleish_from_retrieval,correct_when_hit,correct_when_miss
+gemini-flash,C4,5,287,0.8467,0.7456,227,60,0,186,12,0.0645,41,2,0.0488,0.1429,122,14
+qwen-7b,C4,5,287,0.8467,0.7456,198,89,0,168,24,0.1429,30,13,0.4333,0.3514,115,6
+llama-3.1-8b,C4,5,287,0.8467,0.7456,255,32,0,215,0,0.0,40,0,0.0,,100,2
+ALL,C4,5,861,0.8467,0.7456,680,181,0,569,36,0.0633,111,15,0.1351,0.2941,337,22
