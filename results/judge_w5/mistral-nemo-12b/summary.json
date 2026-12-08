@@ -4,9 +4,9 @@
       "n": 619,
       "agree": 399,
       "kappa5": {
-        "kappa": 0.483,
-        "ci_lo": 0.434,
-        "ci_hi": 0.533
+        "kappa": 0.482,
+        "ci_lo": 0.433,
+        "ci_hi": 0.532
       },
       "kappa_SR": {
         "kappa": 0.47,
@@ -14,9 +14,9 @@
         "ci_hi": 0.551
       },
       "kappa_SRplus": {
-        "kappa": 0.456,
-        "ci_lo": 0.38,
-        "ci_hi": 0.53
+        "kappa": 0.452,
+        "ci_lo": 0.375,
+        "ci_hi": 0.525
       }
     },
     "gemini-flash": {
@@ -80,9 +80,9 @@
       "n": 267,
       "agree": 171,
       "kappa5": {
-        "kappa": 0.488,
-        "ci_lo": 0.414,
-        "ci_hi": 0.561
+        "kappa": 0.487,
+        "ci_lo": 0.411,
+        "ci_hi": 0.56
       },
       "kappa_SR": {
         "kappa": 0.493,
@@ -90,18 +90,18 @@
         "ci_hi": 0.608
       },
       "kappa_SRplus": {
-        "kappa": 0.455,
-        "ci_lo": 0.338,
-        "ci_hi": 0.575
+        "kappa": 0.445,
+        "ci_lo": 0.327,
+        "ci_hi": 0.562
       }
     },
     "C4": {
       "n": 303,
       "agree": 193,
       "kappa5": {
-        "kappa": 0.297,
-        "ci_lo": 0.22,
-        "ci_hi": 0.376
+        "kappa": 0.294,
+        "ci_lo": 0.216,
+        "ci_hi": 0.374
       },
       "kappa_SR": {
         "kappa": 0.082,
@@ -109,9 +109,9 @@
         "ci_hi": 0.214
       },
       "kappa_SRplus": {
-        "kappa": 0.136,
-        "ci_lo": 0.006,
-        "ci_hi": 0.264
+        "kappa": 0.117,
+        "ci_lo": -0.007,
+        "ci_hi": 0.245
       }
     }
   },
@@ -124,11 +124,11 @@
     "STALE->ABSTAIN": 27,
     "OTHER_ERROR->STALE": 25,
     "STALE->OTHER_ERROR": 23,
-    "CORRECT_CURRENT->STALE": 21,
+    "CORRECT_CURRENT->STALE": 22,
     "BLENDED->CORRECT_CURRENT": 19,
     "STALE->CORRECT_CURRENT": 14,
     "STALE->BLENDED": 12,
-    "BLENDED->STALE": 9,
+    "BLENDED->STALE": 8,
     "OTHER_ERROR->BLENDED": 7,
     "CORRECT_CURRENT->OTHER_ERROR": 7,
     "CORRECT_CURRENT->BLENDED": 7,
@@ -313,8 +313,8 @@
       "judge_correct_ci_lo": 0.5779,
       "judge_correct_ci_hi": 0.6851,
       "human_SR": 0.1201,
-      "human_SRplus": 0.1688,
-      "bias_SRplus_pp": -6.2
+      "human_SRplus": 0.1656,
+      "bias_SRplus_pp": -5.8
     },
     {
       "model": "llama-3.1-8b",

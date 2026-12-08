@@ -25,11 +25,11 @@ kéo về các khoản sắp xếp xã cụ thể. Một phần các câu "trư�
 | Mô hình | Có khoản vàng: lỗi thời / tổng (PBER) | Không có khoản vàng: lỗi thời / tổng | Tỷ lệ câu lỗi thời do truy xuất trượt |
 |---|---|---|---|
 | Gemini | 12/243 (4,9%) | 2/44 (4,5%) | 2/14 |
-| Qwen | 31/243 (12,8%) | 20/44 (45,5%) | 20/51 |
+| Qwen | 31/243 (12,8%) | 19/44 (43,2%) | 19/50 |
 | Llama | 2/243 (0,8%) | 2/44 (4,5%) | 2/4 |
-| Cộng | 45/729 (6,2%) | 24/132 (18,2%) | 24/69 (35%) |
+| Cộng | 45/729 (6,2%) | 23/132 (17,4%) | 23/68 (34%) |
 
 "Lỗi thời" = STALE hoặc BLENDED (SR⁺, quy tắc R4).
 
 Đọc: ở C4, **hai phần ba số câu lỗi thời xảy ra khi khoản đúng đã có trong ngữ cảnh** (mô hình bám trí nhớ cũ, trả lời RQ3), rõ nhất ở Qwen (PBER 12,8%).
-Khi truy xuất trượt, Qwen lỗi thời 45% số câu, Gemini và Llama chỉ khoảng 5%. Số C3 chưa so được với C4 vì câu NEEDS_JUDGE ở C3 không chấm tay (C3 chỉ là kết quả phụ).
+Khi truy xuất trượt, Qwen lỗi thời 43% số câu, Gemini và Llama chỉ khoảng 5%. Số C3 chưa so được với C4 vì câu NEEDS_JUDGE ở C3 không chấm tay (C3 chỉ là kết quả phụ).
