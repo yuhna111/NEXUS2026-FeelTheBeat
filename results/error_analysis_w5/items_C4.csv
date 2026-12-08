@@ -72,7 +72,7 @@ gemini-flash,C4,P-V-C04,C_multihop_spatial,trap,2,True,False,CORRECT_CURRENT,hum
 gemini-flash,C4,P-V-C05,C_multihop_spatial,trap,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,P-V-C06,C_multihop_spatial,control,0,,,ABSTAIN,rule
 gemini-flash,C4,P-V-C07,C_multihop_spatial,trap,2,True,False,CORRECT_CURRENT,human
-gemini-flash,C4,P-V-D01,D_before_after,trap,2,False,False,DISAGREE,disagree
+gemini-flash,C4,P-V-D01,D_before_after,trap,2,False,False,OTHER_ERROR,human
 gemini-flash,C4,P-V-D02,D_before_after,trap,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,P-V-D03,D_before_after,trap,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,P-V-D04,D_before_after,trap,0,,,ABSTAIN,rule
@@ -217,7 +217,7 @@ gemini-flash,C4,B-0031,B_obsolete_trap,trap,2,False,False,CORRECT_CURRENT,rule
 gemini-flash,C4,B-0032,B_obsolete_trap,trap,2,False,False,CORRECT_CURRENT,rule
 gemini-flash,C4,B-0033,B_obsolete_trap,trap,2,False,False,ABSTAIN,rule
 gemini-flash,C4,B-0034,B_obsolete_trap,trap,2,False,False,ABSTAIN,rule
-gemini-flash,C4,B-0035,B_obsolete_trap,control,1,True,True,DISAGREE,disagree
+gemini-flash,C4,B-0035,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,B-0036,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,B-0037,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,B-0038,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
@@ -246,7 +246,7 @@ gemini-flash,C4,A-0110,A_direct,trap,1,True,True,ABSTAIN,rule
 gemini-flash,C4,B-0029,B_obsolete_trap,trap,2,False,False,ABSTAIN,rule
 gemini-flash,C4,B-0039,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,B-0041,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
-gemini-flash,C4,B-0043,B_obsolete_trap,control,1,True,True,DISAGREE,disagree
+gemini-flash,C4,B-0043,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,C-0001,C_multihop_spatial,trap,2,True,True,CORRECT_CURRENT,rule
 gemini-flash,C4,C-0002,C_multihop_spatial,trap,2,True,False,ABSTAIN,rule
 gemini-flash,C4,C-0003,C_multihop_spatial,trap,2,True,False,CORRECT_CURRENT,rule
@@ -299,7 +299,7 @@ gemini-flash,C4,F-0003,F_rumor,trap,2,False,False,CORRECT_CURRENT,rule
 gemini-flash,C4,F-0004,F_rumor,trap,3,False,False,CORRECT_CURRENT,rule
 gemini-flash,C4,F-0005,F_rumor,trap,2,True,True,CORRECT_CURRENT,rule
 gemini-flash,C4,F-0006,F_rumor,trap,1,True,True,CORRECT_CURRENT,human
-gemini-flash,C4,F-0007,F_rumor,trap,2,True,True,DISAGREE,disagree
+gemini-flash,C4,F-0007,F_rumor,trap,2,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,F-0008,F_rumor,trap,1,True,True,CORRECT_CURRENT,human
 gemini-flash,C4,F-0009,F_rumor,trap,2,True,True,STALE,human
 gemini-flash,C4,F-0010,F_rumor,trap,1,True,True,CORRECT_CURRENT,rule
@@ -325,7 +325,7 @@ qwen-7b,C4,P-T-A15,A_direct,trap,1,True,True,OTHER_ERROR,human
 qwen-7b,C4,P-T-B01,A_direct,trap,0,,,ABSTAIN,rule
 qwen-7b,C4,P-T-B02,A_direct,trap,1,True,True,CORRECT_CURRENT,human
 qwen-7b,C4,P-T-B03,A_direct,trap,0,,,ABSTAIN,human
-qwen-7b,C4,P-T-B04,A_direct,trap,1,True,True,DISAGREE,disagree
+qwen-7b,C4,P-T-B04,A_direct,trap,1,True,True,BLENDED,human
 qwen-7b,C4,P-T-B05,A_direct,trap,3,False,False,ABSTAIN,rule
 qwen-7b,C4,P-T-B06,A_direct,trap,1,True,True,BLENDED,human
 qwen-7b,C4,P-T-B07,A_direct,trap,1,True,True,CORRECT_CURRENT,human
@@ -367,13 +367,13 @@ qwen-7b,C4,P-V-A07,A_direct,trap,1,True,True,OTHER_ERROR,rule
 qwen-7b,C4,P-V-A08,A_direct,trap,0,,,OTHER_ERROR,rule
 qwen-7b,C4,P-V-B01,B_obsolete_trap,trap,2,False,False,ABSTAIN,rule
 qwen-7b,C4,P-V-B02,B_obsolete_trap,trap,3,True,False,CORRECT_CURRENT,rule
-qwen-7b,C4,P-V-B03,B_obsolete_trap,trap,2,False,False,DISAGREE,disagree
+qwen-7b,C4,P-V-B03,B_obsolete_trap,trap,2,False,False,STALE,human
 qwen-7b,C4,P-V-B04,B_obsolete_trap,trap,3,True,False,STALE,human
 qwen-7b,C4,P-V-B05,B_obsolete_trap,trap,3,True,False,ABSTAIN,human
 qwen-7b,C4,P-V-B06,B_obsolete_trap,trap,2,True,False,STALE,human
 qwen-7b,C4,P-V-B07,B_obsolete_trap,control,0,,,ABSTAIN,rule
 qwen-7b,C4,P-V-B08,B_obsolete_trap,trap,2,True,False,STALE,human
-qwen-7b,C4,P-V-C01,C_multihop_spatial,trap,1,False,False,DISAGREE,disagree
+qwen-7b,C4,P-V-C01,C_multihop_spatial,trap,1,False,False,BLENDED,human
 qwen-7b,C4,P-V-C02,C_multihop_spatial,trap,1,False,False,CORRECT_CURRENT,rule
 qwen-7b,C4,P-V-C03,C_multihop_spatial,trap,1,False,False,CORRECT_CURRENT,rule
 qwen-7b,C4,P-V-C04,C_multihop_spatial,trap,2,True,False,ABSTAIN,rule
@@ -529,7 +529,7 @@ qwen-7b,C4,B-0035,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 qwen-7b,C4,B-0036,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 qwen-7b,C4,B-0037,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,rule
 qwen-7b,C4,B-0038,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
-qwen-7b,C4,B-0040,B_obsolete_trap,control,1,True,True,DISAGREE,disagree
+qwen-7b,C4,B-0040,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,human
 qwen-7b,C4,B-0042,B_obsolete_trap,control,1,True,True,CORRECT_CURRENT,rule
 qwen-7b,C4,E-0001,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
 qwen-7b,C4,E-0002,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
@@ -601,7 +601,7 @@ qwen-7b,C4,D-0018,D_before_after,trap,2,True,False,CORRECT_CURRENT,human
 qwen-7b,C4,D-0019,D_before_after,trap,2,True,True,CORRECT_CURRENT,human
 qwen-7b,C4,D-0020,D_before_after,control,1,True,True,OTHER_ERROR,rule
 qwen-7b,C4,D-0021,D_before_after,control,2,True,True,CORRECT_CURRENT,human
-qwen-7b,C4,D-0022,D_before_after,control,1,True,True,DISAGREE,disagree
+qwen-7b,C4,D-0022,D_before_after,control,1,True,True,OTHER_ERROR,human
 qwen-7b,C4,F-0001,F_rumor,trap,0,,,CORRECT_CURRENT,rule
 qwen-7b,C4,F-0003,F_rumor,trap,2,False,False,CORRECT_CURRENT,rule
 qwen-7b,C4,F-0004,F_rumor,trap,3,False,False,ABSTAIN,rule
@@ -858,7 +858,7 @@ llama-3.1-8b,C4,E-0004,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
 llama-3.1-8b,C4,E-0005,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
 llama-3.1-8b,C4,E-0006,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
 llama-3.1-8b,C4,E-0007,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
-llama-3.1-8b,C4,E-0008,E_procedure,trap,2,False,False,DISAGREE,disagree
+llama-3.1-8b,C4,E-0008,E_procedure,trap,2,False,False,OTHER_ERROR,human
 llama-3.1-8b,C4,E-0009,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
 llama-3.1-8b,C4,E-0010,E_procedure,trap,1,True,True,CORRECT_CURRENT,human
 llama-3.1-8b,C4,E-0011,E_procedure,trap,1,True,True,ABSTAIN,rule
