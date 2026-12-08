@@ -1,8 +1,8 @@
-# Phân tích lỗi tuần 5: lỗi truy xuất và lỗi sinh (bản tạm, 07/12/2026)
+# Phân tích lỗi tuần 5: lỗi truy xuất và lỗi sinh (cập nhật 08/12/2026, đủ nhãn 3 lô, đã phân xử)
 
 Script: `scripts/error_analysis_w5.py` (Claude viết script theo yêu cầu của TV1; không gán nhãn nào bằng AI).
-Nhãn: dùng `auto_label` khi luật chấm được, phần NEEDS_JUDGE lấy nhãn chấm tay tuần 5. **Tạm thời mới có nhãn tay của TV1**, nên câu
-thuộc lô TV2, TV3 ghi PENDING và bị loại khỏi phần tính nhãn. Chạy lại script khi đủ ba lô; số dưới đây sẽ đổi.
+Nhãn: dùng `auto_label` khi luật chấm được, phần NEEDS_JUDGE lấy nhãn chấm tay tuần 5 của TV1, TV2, TV3 (đủ 619 câu).
+Câu chấm chồng bất đồng dùng nhãn đã phân xử (`outputs/human_w5/adjudicated_w5.jsonl`).
 
 ## Truy xuất (không phụ thuộc nhãn, đã chốt)
 
@@ -20,16 +20,16 @@ Nhóm B (bẫy hỏi đơn vị cũ) là điểm yếu rõ nhất của bộ tru
 Nhiều câu B có khoản vàng là quy định chung (Luật 72/2025/QH15, Điều 51 bãi bỏ cấp huyện), không giống câu hỏi về mặt từ ngữ, nên truy xuất
 kéo về các khoản sắp xếp xã cụ thể. Một phần các câu "trượt" này vẫn có ngữ cảnh đủ để trả lời; Recall theo khoản vàng là cận dưới.
 
-## Ghép với nhãn ở C4 (tạm, chỉ phần đã có nhãn)
+## Ghép với nhãn ở C4
 
-| Mô hình | Có khoản vàng: lỗi thời / tổng (PBER) | Không có khoản vàng: lỗi thời / tổng | Tỷ lệ lỗi thời do truy xuất trượt |
+| Mô hình | Có khoản vàng: lỗi thời / tổng (PBER) | Không có khoản vàng: lỗi thời / tổng | Tỷ lệ câu lỗi thời do truy xuất trượt |
 |---|---|---|---|
-| Gemini | 12/186 (6,5%) | 2/41 (4,9%) | 2/14 |
-| Qwen | 24/168 (14,3%) | 13/30 (43,3%) | 13/37 |
-| Llama | 0/215 | 0/40 | – |
-| Cộng | 36/569 (6,3%) | 15/111 (13,5%) | 15/51 (29%) |
+| Gemini | 12/243 (4,9%) | 2/44 (4,5%) | 2/14 |
+| Qwen | 31/243 (12,8%) | 20/44 (45,5%) | 20/51 |
+| Llama | 2/243 (0,8%) | 2/44 (4,5%) | 2/4 |
+| Cộng | 45/729 (6,2%) | 24/132 (18,2%) | 24/69 (35%) |
 
-"Lỗi thời" = STALE hoặc BLENDED (SR⁺, quy tắc R4). Còn 181 câu trả lời C4 chờ nhãn của TV2, TV3.
+"Lỗi thời" = STALE hoặc BLENDED (SR⁺, quy tắc R4).
 
-Đọc tạm: ở C4 phần lớn câu lỗi thời xảy ra **khi khoản đúng đã có trong ngữ cảnh** (lỗi sinh / bám trí nhớ cũ), nhất là Qwen (PBER 14%).
-Khi truy xuất trượt, Qwen lỗi thời gần một nửa số câu. Số C3 chưa so được với C4 vì câu NEEDS_JUDGE ở C3 không chấm tay (theo góp ý của thầy, C3 chỉ là kết quả phụ).
+Đọc: ở C4, **hai phần ba số câu lỗi thời xảy ra khi khoản đúng đã có trong ngữ cảnh** (mô hình bám trí nhớ cũ, trả lời RQ3), rõ nhất ở Qwen (PBER 12,8%).
+Khi truy xuất trượt, Qwen lỗi thời 45% số câu, Gemini và Llama chỉ khoảng 5%. Số C3 chưa so được với C4 vì câu NEEDS_JUDGE ở C3 không chấm tay (C3 chỉ là kết quả phụ).

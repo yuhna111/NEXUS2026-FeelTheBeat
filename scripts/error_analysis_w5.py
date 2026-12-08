@@ -60,6 +60,10 @@ def load_human(labels_dir: Path) -> dict[tuple[str, str, str], list[str]]:
     for p in sorted(labels_dir.glob("TV*.jsonl")):
         for r in load_jsonl(p):
             out[(r["question_id"], r["model_id"], r["config"])].append(r["label"])
+    adj = labels_dir.parent / "adjudicated_w5.jsonl"  # nhãn đã phân xử cho câu chấm chồng bất đồng
+    if adj.exists():
+        for r in load_jsonl(adj):
+            out[(r["question_id"], r["model_id"], r["config"])] = [r["label"]]
     return out
 
 

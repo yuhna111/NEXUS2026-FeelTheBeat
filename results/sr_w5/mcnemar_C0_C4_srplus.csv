@@ -1,0 +1,4 @@
+model,n_pairs,staleplus_C0_only,staleplus_C4_only,p_value
+gemini-flash,308,178,4,1.475682890876291e-47
+qwen-7b,308,120,7,1.1142593600922467e-27
+llama-3.1-8b,308,110,2,2.437842123605363e-30
