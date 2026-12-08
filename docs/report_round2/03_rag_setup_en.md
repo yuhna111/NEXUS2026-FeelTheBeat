@@ -128,7 +128,7 @@ falls again from C3 to C4, which share the same passages (Gemini 18.5% → 3.2%,
 
 Because C3 and C4 share the same passages, we can separate retrieval errors from generation errors in C4.
 Over the three models, **45 of 729** C4 answers were stale even though a gold clause was in the top 5
-(post-retrieval error rate, PBER 6.2%), against **24 of 132** when no gold clause was retrieved (18.2%).
+(prior bias error rate, PBER 6.2%), against **24 of 132** when no gold clause was retrieved (18.2%).
 Two thirds of the stale C4 answers therefore occur *with the correct evidence in the prompt*: the model
 keeps its pre-reform belief despite the documents. This is clearest for Qwen (PBER 12.8%, and 45.5% stale
 when retrieval misses), while Gemini (4.9%) and Llama (0.8%) mostly follow the passages.
