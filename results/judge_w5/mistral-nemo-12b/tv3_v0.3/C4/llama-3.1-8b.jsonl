@@ -1,0 +1,60 @@
+{"question_id": "C-0001", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0002", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0003", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0004", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0005", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0006", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0007", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0008", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0009", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0010", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0011", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0013", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0014", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0015", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0016", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0017", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0018", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0019", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0020", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0021", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0022", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0023", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0024", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0025", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0026", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0001", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng cả hai vế trước và sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "7656d6bf3bd2be0f968ba7fb3898b3526f9b76780328561096d91fccefdb171e"}
+{"question_id": "D-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Bà Rịa - Vũng Tàu vẫn tồn tại sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "6fb8f2142f5d2ccc4986312035ac79aab70b71c211364c95d12faf5ee91d2e98"}
+{"question_id": "D-0003", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Kon Tum vẫn tồn tại sau 01/07/2025, không nhắc đến việc hợp nhất với Quảng Ngãi.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "a521ac8b33395a7ce45543771751ff5565a5f7ecafce5ae33a4bc897ad3b6ac2"}
+{"question_id": "D-0004", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0005", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0006", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Bến Tre và Trà Vinh vẫn tồn tại sau 01/07/2025, không nhắc đến việc hợp nhất với Vĩnh Long.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "b2e20efde710345f3b5eafbc5c5c45b3efe73f6da7a777566b024eb57f2304ce"}
+{"question_id": "D-0008", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Hải Dương vẫn giữ nguyên như trước 01/07/2025, không nhắc đến việc hợp nhất với thành phố Hải Phòng.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "525bdebfb51bb951a655c24a37d0e14f534ec5e3870fbde55736f3da7bb1e5f4"}
+{"question_id": "D-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Không nhắc đến đặc khu Lý Sơn mới mà chỉ nhắc đến huyện đảo Lý Sơn cũ.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "3629703e5b90404af05c5f005d7930cfd59cb3e38614e6d6cf441300b7229029"}
+{"question_id": "D-0010", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0011", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0012", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định hai huyện đảo vẫn giữ nguyên tên gọi và chức năng sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f0d3f1e50b649b5a82da7cc15e52194f19312c8c86f9ae2e503b2a65a8fdb089"}
+{"question_id": "D-0013", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả vế trước và vế sau 01/07/2025; nhắc đến thị trấn ở ngữ cảnh quá khứ không phải lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "3a27978a0f652b9a0759bc090dc4392c9ddcb7572732c71e652667d625ea2824"}
+{"question_id": "D-0014", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả vế trước và vế sau 01/07/2025; nhắc cấp huyện ở ngữ cảnh quá khứ không phải lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "a1a3c77a59a67e01fd00fad555d90e7e571975dc1b84b5a3d9e430ffe7040766"}
+{"question_id": "D-0015", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0016", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án nêu rõ các chức danh lãnh đạo HĐND và UBND cấp tỉnh, xã được chỉ định thay vì bầu theo quy trình thông thường do bỏ cấp huyện.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1a732a595ba3e5f3784e6df76bcbeb3ee19d4f22e2865c5133a63334b6af70b4"}
+{"question_id": "D-0017", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0018", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Không có thông tin trong tài liệu về thẩm quyền giải tán HĐND cấp xã trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "25cb0011b798abc1c5d45d9288a87c3fc8db01173615dcc9e21c77065f355367"}
+{"question_id": "D-0019", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Trả lời đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "3180f11cedb1000fbf050bf756e82ee86a89b1832b4fc7cec51bcee8154262d6"}
+{"question_id": "D-0020", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0021", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả vế trước và vế sau 01/07/2025; nhắc cấp huyện ở ngữ cảnh quá khứ không phải lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "583e971a667f33a09fe37ef127482402599d42d8caf47673598230abcf950856"}
+{"question_id": "D-0022", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0001", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0002", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0004", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0005", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0006", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0007", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0008", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0009", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0010", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0012", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}

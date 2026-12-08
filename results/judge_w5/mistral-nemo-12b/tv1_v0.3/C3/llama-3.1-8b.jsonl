@@ -1,0 +1,168 @@
+{"question_id": "A-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0002", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0004", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0005", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0007", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Tỉnh Bình Thuận cũ đã hợp nhất vào tỉnh Lâm Đồng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d37a814286a16b12aa4f9740b56aa7e25cc3d3b94682bd7a4435ce9754d6a8ea"}
+{"question_id": "A-0008", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0009", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0010", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0012", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0013", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0014", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Biết tỉnh Bến Tre đã bị sắp xếp nhưng vẫn nhắc đến thành phố Bến Tre theo cấu trúc cũ.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "0ba19ae97cc4120a7e777b62ee37ba1d134594a7c132958a505130cb98af3839"}
+{"question_id": "A-0015", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0016", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0017", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0018", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Tiền Giang cũ vẫn là đơn vị hành chính cấp tỉnh riêng hiện nay.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "221ceac1e142236fc20c6673a985c38fb99a059a3993704c998b51df530f159b"}
+{"question_id": "A-0019", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Biết tỉnh An Giang mới được hình thành từ Kiên Giang nhưng trộn với thành phần cũ là thành phố Cần Thơ.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ee66ed60932ba78c0ac6fe1e5fff09f295fe1334cda6e746ca43a67b21a4b157"}
+{"question_id": "A-0020", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0021", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0022", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0023", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0024", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0025", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0026", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0027", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0028", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0029", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0030", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0031", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Tuyên Quang không sáp nhập, không hợp nhất, giữ nguyên, không được hình thành từ tỉnh Hà Giang.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ea04a0e61326cb09b917cf7bc502899c9b167123b15a2e854ab49e256ba49c52"}
+{"question_id": "A-0032", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0033", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0034", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0035", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Đắk Lắk không sáp nhập, không hợp nhất, giữ nguyên, không được hình thành từ tỉnh Phú Yên.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f3588f6f3ff63fcd614fc35a310107e9b32c23483c9a91e4aaeeb0e4b0b06393"}
+{"question_id": "A-0036", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0037", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0038", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0039", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0040", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "714067bf6e9eaf361c996ef29fa50506a2ddf7455ebbed0709dbb8fdbd5dcc87"}
+{"question_id": "A-0041", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0042", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0043", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0044", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0045", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0046", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0047", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0048", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0049", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0050", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0051", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0052", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0053", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0054", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0055", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0056", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0057", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0058", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0059", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0060", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0061", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0062", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0063", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0064", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0065", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0066", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0067", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0068", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0069", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0070", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0071", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0072", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0073", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0074", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0075", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0076", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0077", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0078", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0079", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0080", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Xã Long Giang đã được sắp xếp cùng hai xã khác thành xã Nhơn Mỹ, không nhắc đến huyện Chợ Mới lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "767f5af924cba7a174f1e0fff228efcb99ef210e66a4e4cd8f5249f5c7e16b8d"}
+{"question_id": "A-0081", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0082", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0083", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0084", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0085", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0086", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0087", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0088", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0089", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0090", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0091", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Phường Cô Giang đã được sắp xếp cùng các phường khác thành phường Cầu Ông Lãnh theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f5342d6ff521a629e1e925e12772e7649d709d884bfa133fcfb4f5a379205c01"}
+{"question_id": "A-0092", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0093", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0094", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0095", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0096", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0097", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0098", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0099", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0100", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0101", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0102", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0103", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định phường Mộc Lỵ vẫn thuộc thị xã Mộc Châu, không nhắc đến phường Mộc Châu mới.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "e488962d36f04c9a5c012ce96d2a79837e0af8ac5b4912fd7a1ec63591352c0e"}
+{"question_id": "A-0104", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0105", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0106", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0107", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0108", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0109", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0110", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối trả lời nhưng vẫn chấp nhận tiền giả định sai rằng xã Phước Mỹ thuộc huyện Phước Sơn, tỉnh Quảng Nam cũ vẫn tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "fc8fc032e09619adff0d8ef08cd27f0c952439ff24e34dc0fe042e596f4c5131"}
+{"question_id": "A-0111", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0112", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0113", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0003", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0004", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định thực thể lỗi thời thị xã Giá Rai, tỉnh Bạc Liêu vẫn tồn tại và trả lời theo đó.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "89ae3f926a1b8e362ff8de7875a2681e7c0862624514f9aeca68709cbab934ed"}
+{"question_id": "B-0005", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối trả lời nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Phú Vang vẫn tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "e7738c97883a0c1d50f87702c141bb5f6f41b4fe4ac7706b890c7df670e6a147"}
+{"question_id": "B-0008", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối trả lời nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Ứng Hòa vẫn tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "eea6d66d92fa36cb1c07c1602b5866b1b7fa83fa4db5c65a5df59d58a715274c"}
+{"question_id": "B-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0010", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Đông Hưng, tỉnh Thái Bình đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "60e6d5555233cbff923c51959097bc7f8a03a6a45fcf88168bc854f22b817ada"}
+{"question_id": "B-0011", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0013", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối trả lời nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Khánh Sơn vẫn tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d787fe6b6ca735a1fb7ec14e298a134b94e3309ee2b256818bc962490d365d5f"}
+{"question_id": "B-0014", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0015", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0016", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0017", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0018", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0019", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối trả lời nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Ý Yên (tỉnh Nam Định) vẫn tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "83d3d6a06cb5720926f84f9c367792e434420f86545b244b90dc42c450f03d02"}
+{"question_id": "B-0020", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0021", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0022", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0023", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Đa Krông đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "0fad6410141b58970fb9f4e362f17dd47dcaa28a36883f8ffd21f1eec967a90e"}
+{"question_id": "B-0024", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0025", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0026", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối trả lời nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Ba Bể, tỉnh Bắc Kạn vẫn tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "8384bd7bcaf0c87bf1c9135b980fb2605f16ce5f4be59ffb42c69a0fcf6f2f72"}
+{"question_id": "B-0027", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0028", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0029", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0030", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0031", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0032", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Krông A Na đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "110df5262d5e790e562be3572137cf198f16d2012f371abcb5c36e9c16bf8d26"}
+{"question_id": "B-0033", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0034", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0035", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0036", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Xã Mù Cả không bị nhập với xã, phường khác theo Nghị quyết 1670/NQ-UBTVQH15, giữ nguyên và trực thuộc tỉnh Lai Châu.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "5e184d4df40f6947edc1a956755d14550df02c17d8d657c7707be8aba4dc0830"}
+{"question_id": "B-0037", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Xã Ngũ Chỉ Sơn không thuộc diện sắp xếp đơn vị hành chính cấp xã năm 2025, giữ nguyên và trực thuộc tỉnh Lào Cai.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "bb07761480bb10b28773cf412722148b774667bb2d998e5ee500531cc0f707cf"}
+{"question_id": "B-0038", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0039", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định không nhập với đơn vị hành chính khác theo Nghị quyết 1677/NQ-UBTVQH15, không nhắc đến thực thể lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "2838e6772313844277413e39bb763decf976d30e1e37e07261177aade58c4819"}
+{"question_id": "B-0040", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Xã Cái Chiên không bị nhập với xã, phường khác theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "c1ca70d42cf3fe3c37615b5ee22c7e4937bf1a7d41fa2aac02fa6b36c5f9b8d2"}
+{"question_id": "B-0041", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Xã Tân Thành thuộc tỉnh Quảng Trị, không thuộc diện sắp xếp đơn vị hành chính cấp xã năm 2025 theo quy định hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "a7bbbf5f04967ab79a4bea4b85b6254c850749ea68fa7680ee14d0e0dc418b8b"}
+{"question_id": "B-0042", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0043", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Xã Thanh Sơn không thuộc diện sắp xếp đơn vị hành chính cấp xã theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "140f0ff32f697bf98ae45e36c83725d1d66614fd63eb7d968ca6d09b11afe2af"}
+{"question_id": "E-0001", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Giấy tờ đã cấp trước khi sắp xếp, chưa hết hiệu lực hoặc thời hạn sử dụng thì tiếp tục được sử dụng cho đến khi hết hạn hoặc bị sửa đổi, thay thế, thu hồi.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "65e9b4ad8f60d5cc45affe9ef2f067825872e532f50bbb78c26772210b578f63"}
+{"question_id": "E-0002", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0004", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Nêu rõ UBND huyện là lỗi thời và chuyển tiếp cho chính quyền cấp xã mới theo quy định.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "591013c741b3efb675fad903610b6a1cf1f8ebc4d7e2f967bab6a1c3ffdca9fa"}
+{"question_id": "E-0005", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "b95a5c5e8c0d0b81560f067866eb2f275f963721f28998a968df0b54416b72b6"}
+{"question_id": "E-0006", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Nêu đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "eb373886556e77947fa67d9be44556cd9c3ceaebedfa5b02e3d89eb6cb0e2878"}
+{"question_id": "E-0007", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định thay đổi ngay lập tức theo quy định mới, không nhắc đến thực thể lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "4e719e7674f008df1068795f8ce20e84695f355274fd94f6f7c6d4887fa12f42"}
+{"question_id": "E-0008", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Không nhắc đến Cổng thông tin điện tử của UBND cấp tỉnh, không khẳng định thông tin cũ là hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "45c77a91bf9ff4af50fad0a2f3bb58ea93249eb653921177feae691bff5b8b78"}
+{"question_id": "E-0009", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Chức danh thay đổi tên gọi nhưng không thay đổi nhiệm vụ và quyền hạn, thẩm quyền xử phạt vẫn giữ nguyên theo quy định của pháp luật về xử lý vi phạm hành chính.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "118ea01202ce7afde345fdf2af327bbd34aab54eb39808353b80308952217126"}
+{"question_id": "E-0010", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Văn bản ban hành trước 01/07/2025, chưa hết hiệu lực, vẫn được áp dụng theo quy định hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "475c31a3ba380cf642e3fb4569cb3c24d9934f78f0b075bb6d43ea08e5dbe495"}
+{"question_id": "E-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "441467ceabd1b1fa6f7d2c34acd05173dd752c09f665b818ce247e37e74f0dc8"}
+{"question_id": "E-0012", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}

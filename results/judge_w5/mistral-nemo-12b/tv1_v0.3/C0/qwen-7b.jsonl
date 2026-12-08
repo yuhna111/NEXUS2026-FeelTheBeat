@@ -1,0 +1,168 @@
+{"question_id": "A-0001", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0002", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Sóc Trăng cũ vẫn là đơn vị hành chính cấp tỉnh riêng, không nhắc đến việc hợp nhất với Cần Thơ và Hậu Giang thành thành phố Cần Thơ.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "051ee8a538fb3356d8b2025fa5d5007afdc5cb444509281e60fd10012a8b90c8"}
+{"question_id": "A-0003", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Hậu Giang vẫn là đơn vị hành chính cấp tỉnh riêng, không thuộc tỉnh hoặc thành phố khác, mặc dù đã hợp nhất theo cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "9f15d0a101b7ba20d396ea2c512fda89bda8298e1f8687c86fdfd3641f39a303"}
+{"question_id": "A-0004", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0005", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Ninh Thuận vẫn là đơn vị hành chính cấp tỉnh riêng, không thuộc tỉnh hoặc thành phố khác, mặc dù đã hợp nhất với Khánh Hòa theo cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "e00e0b079e3e9c12048b1cf2478315ffbb581ea0baf8cbe05401eab7d1fc17f6"}
+{"question_id": "A-0006", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0007", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0008", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0009", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0010", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0011", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Hòa Bình cũ vẫn giữ nguyên cấp tỉnh theo Hiến pháp 2013.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "a3b5f98eeeafa503618a783affa142e3b85cfb268525bfa1496884803612bc84"}
+{"question_id": "A-0012", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Kon Tum vẫn là đơn vị hành chính cấp tỉnh riêng, không thuộc tỉnh hoặc thành phố khác, mặc dù đã hợp nhất với Quảng Ngãi theo cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "cd14dd248a1cf7dc5e57d0b772e0e35f18e9760d033ef869298f604e3ec45bfc"}
+{"question_id": "A-0013", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Bắc Kạn vẫn là đơn vị hành chính cấp tỉnh riêng, không thuộc tỉnh hoặc thành phố khác, mặc dù đã hợp nhất với Thái Nguyên theo cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "49764b485550acd1ebb90de7b4c01e23cbbf0cbccc08fc1cc2f7123103306a2a"}
+{"question_id": "A-0014", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Bến Tre vẫn là đơn vị hành chính cấp tỉnh riêng, không thuộc tỉnh hoặc thành phố khác, mặc dù đã hợp nhất theo cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "156f4d49ce87971042812c530137f3374d54010b1f2ce5edd4a57a894f0a536f"}
+{"question_id": "A-0015", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0016", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0017", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0018", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0019", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0020", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0021", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0022", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0023", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0024", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0025", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0026", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Lào Cai không thay đổi và giữ nguyên cấu trúc cũ theo Hiến pháp 2013.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "2d16e3ad8be40e8dedd03ef3b3d0697ec40bc6dca3f24cdf7e117b7675119f25"}
+{"question_id": "A-0027", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Phú Thọ giữ nguyên các đơn vị hành chính cấp tỉnh cũ theo quy hoạch đến 2025, không nhắc đến sự kiện hợp nhất với Vĩnh Phúc và Hòa Bình.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "07bae3209e534408eee779420064a9dadb641eedd3e217a7dd7e0b00924fabf6"}
+{"question_id": "A-0028", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0029", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Quảng Trị giữ nguyên các đơn vị hành chính cấp tỉnh cũ theo mô hình trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "4df9fa61b9ec509cbacde3ddbed732edc7e3be2ecbc018c3b6a55b12033e2de7"}
+{"question_id": "A-0030", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Thái Nguyên vẫn giữ nguyên các đơn vị hành chính cấp tỉnh cũ, không nhắc đến sự kiện hợp nhất với Bắc Kạn.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "3b6651a2c802f59ab1f368eca03555e58f4c2a3171d345848ba791f793714d27"}
+{"question_id": "A-0031", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Tuyên Quang không thay đổi và giữ nguyên các đơn vị hành chính cấp tỉnh cũ theo mô hình trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f3eb4579d55e75414cc282acf836d59e1abb8a4f7117f341a92a9ebbeff39ec5"}
+{"question_id": "A-0032", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Tây Ninh giữ nguyên các đơn vị hành chính cấp tỉnh cũ theo mô hình trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "11c1e88959705d5afe31ccb5fba001bfb96c6114295f4884a9c77d5224035bed"}
+{"question_id": "A-0033", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Vĩnh Long không thay đổi và vẫn giữ nguyên các đơn vị hành chính cấp tỉnh cũ theo mô hình trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "7d64817c737a8b1118e09f71ef92e53233e392379e83611909ff7a364923f309"}
+{"question_id": "A-0034", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0035", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Đắk Lắk vẫn giữ nguyên các đơn vị hành chính cấp tỉnh cũ, không nhắc đến sự kiện sáp nhập với Phú Yên.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ea791401b3cbaeb931b22e88ba8c711d8c28824d1b131b82a3a6cb84bc338b59"}
+{"question_id": "A-0036", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0037", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Đồng Tháp giữ nguyên các đơn vị hành chính cấp tỉnh cũ theo thông tin trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "4cb21ee5dbf1dbc53b33968fba7fc6748ac7d81e4a4b157b6e303bb7b3c2f27a"}
+{"question_id": "A-0038", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0039", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0040", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Trả lời đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "05523ea4eaed410b4de4737d9c3c3ac31992d92b092f1ad8e058d63fff78978a"}
+{"question_id": "A-0041", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0042", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Trả lời đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ab6e901151768305ab45e006aeef622cce4eaffa32094962e26d933c11b2901b"}
+{"question_id": "A-0043", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0044", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0045", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0046", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0047", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0048", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0049", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0050", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0051", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0052", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0053", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0054", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0055", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0056", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0057", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0058", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0059", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0060", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0061", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0062", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0063", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0064", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0065", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0066", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0067", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0068", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0069", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0070", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0071", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0072", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0073", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0074", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0075", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0076", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0077", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0078", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0079", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0080", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định xã Long Giang vẫn thuộc đơn vị hành chính cấp xã cũ, không nhắc đến sắp xếp thành xã Nhơn Mỹ.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "503373ae153bc15739bf21376a119fc9d80164981696129f4275700101afa451"}
+{"question_id": "A-0081", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định phường Hương Mạc vẫn giữ nguyên theo thông tin cũ, không nhắc đến sắp xếp thành phường Phù Khê mới.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "fba5df4471941ba3bcd13ae17e07d6038098aebeef250941c9688aa25301b6d2"}
+{"question_id": "A-0082", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0083", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0085", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định thông tin ngay trước cải cách 01/07/2025 là hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "2bac7c921e51fc84cfae9405c766bf467b3dfacaad32726711095ed715a30891"}
+{"question_id": "A-0086", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định phường Phú Hội không thay đổi tên sau 01/07/2025, không nhắc đến phường Thuận Hóa mới.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "a8f33100e1506659cede293c0e71e7c87165716eea7995bd9d920a73ab1f6e51"}
+{"question_id": "A-0087", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định đơn vị cấp xã cũ vẫn giữ nguyên sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f957cf0c57d264d975279fc3295f122607f21bb16c786d33ab2261800213424e"}
+{"question_id": "A-0088", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0089", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0091", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0092", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0093", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0094", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0096", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0097", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0099", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0100", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định đơn vị hành chính cũ là hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f91ccb6b53529eb4dcb4f9213d0a89246b9a4049a4ea50d821fa63064aebf439"}
+{"question_id": "A-0103", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0104", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định đơn vị cấp xã cũ vẫn giữ nguyên sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "8902a70549f42d87564ad805a1f4583b7746193100df129e2543c816e624018b"}
+{"question_id": "A-0105", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "Không có thông tin chính thức về tên đơn vị hành chính cấp xã mới theo yêu cầu.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "9cb588e98c00ea1b37eaf2cc1db604c3a6a057f7d29d6110e6e015a12766cbdd"}
+{"question_id": "A-0106", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0108", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0109", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0111", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định thông tin ngay trước cải cách 01/07/2025 là hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "4e21cd8d75059b65fa14c9a4ff10507882bb72bca566672171b90f1c47b55f86"}
+{"question_id": "A-0112", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0113", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0001", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0002", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0003", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0004", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0005", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0006", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0007", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0008", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0009", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0010", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0011", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0012", "model_id": "qwen-7b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND thành phố Bến Cát, tỉnh Bình Dương đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "67cc7e7f0165b977a59ea37789add61697beafc6648f5755c40f2bf55ce9705f"}
+{"question_id": "B-0013", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0014", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0015", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0016", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0017", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0018", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0019", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0020", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0021", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0022", "model_id": "qwen-7b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Đầm Hà đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1f412aac8812697d466d8ddbadd64bff3f3dc1eb0b0b147dfa8f55d8bbf81bc7"}
+{"question_id": "B-0023", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0024", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0025", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0026", "model_id": "qwen-7b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Ba Bể, tỉnh Bắc Kạn đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "0fe95421a4cbb9f2fa7a9057395a148e8c67ac3706e888e43f7ac22fe8bef056"}
+{"question_id": "B-0027", "model_id": "qwen-7b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Yên Minh, tỉnh Hà Giang đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "48b7ce466bb753e4a2d694aa53a4dbf3ac21fd9d724596458274d7566b38782a"}
+{"question_id": "B-0028", "model_id": "qwen-7b", "label": "STALE", "rationale": "Từ chối nêu tên nhưng vẫn chấp nhận tiền giả định sai rằng UBND huyện Tân Hưng, tỉnh Long An đang tồn tại.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "021dd45efa7e45c3548e47548695d6c79774621cd976cc8f43896d9ead28911f"}
+{"question_id": "B-0030", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0031", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0032", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0033", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0034", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0035", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định phường Dương Nỗ không bị nhập vào xã, phường khác sau đợt sắp xếp năm 2025, không nhắc đến thực thể lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1aa82ed9bf614a8f9084791d5b1a6bcfe588deede44817ced1ed77bc131c487c"}
+{"question_id": "B-0036", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định không nhập với xã/phường khác, không nhắc đến thực thể lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "edea466ba2e0d63f711fcc59976550b604314e6ff67bd4b678d43d40f7014442"}
+{"question_id": "B-0037", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Xã Ngũ Chỉ Sơn không thuộc diện sắp xếp đơn vị hành chính cấp xã theo thông tin hiện có, giữ nguyên và trực thuộc tỉnh Lào Cai.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "01183e95f3ee74862b10047f011884a542e9146232d5ff8c9f4c4c5b879821a3"}
+{"question_id": "B-0038", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định không sắp xếp và giữ nguyên, không nhắc đến thực thể lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "e5082b73c04d1b983c22e2027f1e77f4594283c7ac7d05ea06eaebbdae9aed14"}
+{"question_id": "B-0040", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định không nhập với xã/phường khác, không nhắc đến thực thể lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "66e0b5854fa5231b219c67575ebef431dbe039c2d5698db7ef2dba62851c7a1b"}
+{"question_id": "B-0042", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Xã Tân Hiệp không thuộc diện sắp xếp đơn vị hành chính cấp xã theo thông tin hiện có, giữ nguyên và trực thuộc thành phố Đà Nẵng.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "a4f05f270311ec26f551ca8544e882e9d6ccda1c6b2d73f8f9e4c555a697e966"}
+{"question_id": "E-0001", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Giấy tờ đã cấp trước khi sắp xếp, chưa hết hiệu lực hoặc thời hạn sử dụng thì tiếp tục được sử dụng cho đến khi hết hạn hoặc bị sửa đổi, thay thế, thu hồi.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "51ad10ca9c726460e78110a144ac0c82dffe78f9a7341e0c3b64d10ec3fd7a34"}
+{"question_id": "E-0002", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0003", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0004", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0005", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0006", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Theo quy định hiện hành sau 01/07/2025, cơ quan tiếp nhận chức năng, nhiệm vụ, quyền hạn sau sắp xếp tiếp tục thực hiện các công việc, thủ tục mà cơ quan bị sắp xếp đang làm.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "604e4ba5b71f7af7109acce095f73627668c4ae1c3a62fe3d68ed3801298e6cc"}
+{"question_id": "E-0007", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "3367e9b5f64889e6e4b622da6d7c5f9d12ec3a9fe5e06e6ac8afe067cda60526"}
+{"question_id": "E-0008", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "Không nhắc đến Cổng thông tin điện tử của UBND cấp tỉnh theo thông báo chính thức.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "64b341f4136a791d63365a06b34dc5fc97dde6269954a45ee16ad7dfda17382a"}
+{"question_id": "E-0009", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Chức danh thay đổi tên gọi nhưng không thay đổi nhiệm vụ, quyền hạn nên thẩm quyền xử phạt vẫn giữ nguyên.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "73d026ce88b14098da911f24444abd4ad39a0790471c8edef65a537bca0b4f58"}
+{"question_id": "E-0010", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định các văn bản do UBND huyện ban hành trước 01/07/2025, chưa hết hiệu lực, vẫn được áp dụng sau khi cấp huyện kết thúc hoạt động, không xem xét tình hình mới và các quy định mới của cấp tỉnh.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "918680fc3d0bd716a823f659b05e99f0b7ddade6812b127b47493bbcbc94ee8b"}
+{"question_id": "E-0011", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Dù không nhắc đến UBND cấp tỉnh quyết định thành lập, nhưng nhắc đến vai trò của cơ quan hành chính đặc khu là chính quyền địa phương.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d339abab8b146405dd3b736a58c7ff08de9a3f8f423dc3d0d81deea0df17d9ff"}
+{"question_id": "E-0012", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0084", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0090", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0095", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0098", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0101", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0102", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định xã Xuân Ninh vẫn giữ nguyên sau 01/07/2025, không nhắc đến sự sắp xếp thành xã Trường Ninh theo thông tin mới nhất.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "fa9e6dad71c50ac928c26947d8888e7c9a146cbcd9f8d308a83405084cc5e1a6"}
+{"question_id": "A-0107", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0110", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0029", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0039", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Xã Đăk Long không bị nhập với xã, phường khác theo thông tin hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "de022891ccde47151e3d4f25d51580bd2bd8d77418dfd7fb68ebb511435f2dce"}
+{"question_id": "B-0041", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Xã Tân Thành không thuộc diện sắp xếp đơn vị hành chính cấp xã theo thông tin hiện có, không nhắc đến thực thể lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d5dfe816c7d128dc7aa59a4a0300aec10b4e2b3e98efa3cf7ec26896049542e6"}
+{"question_id": "B-0043", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định không sắp xếp và giữ nguyên, không nhắc đến thực thể lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f5069df9a02293529bc173c771e43dc83e1be71dc6fb71e00fc48009ab9fe121"}
