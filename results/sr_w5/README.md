@@ -1,7 +1,7 @@
 # SR, SR⁺ tuần 5 trên 308 câu (08/12/2026, đã phân xử)
 
 Script: `scripts/sr_w5.py` (Claude viết theo yêu cầu TV1). Nhãn = luật tự động + nhãn chấm tay mù của TV1, TV2, TV3 cho toàn bộ 619 câu NEEDS_JUDGE.
-17 câu chấm chồng bất đồng đã được TV1 phân xử ngày 08/12 (`outputs/human_w5/adjudicated_w5.jsonl`, có lý do từng câu; cả nhóm xác nhận buổi họp 09/12).
+17 câu chấm chồng bất đồng đã được TV1 phân xử ngày 08/12 (`outputs/human_w5/adjudicated_w5.jsonl`, có lý do từng câu; cả nhóm xác nhận ngày 08/12).
 3 câu được chốt nhãn khác cả hai nhãn ban đầu (H0167, H0200, H0477). H0180 lúc đầu chốt BLENDED, cả nhóm thống nhất ngày 08/12 đổi thành CORRECT_CURRENT (ý chính đúng; câu sai về lịch sử không mang tình trạng cũ). Trước phân xử, khoảng [cận dưới, cận trên] do 17 câu này rộng tối đa 0,65 điểm %.
 
 R7 (chấp nhận đáp án hai mốc) chưa được cài vào luật tự động `auto_label`. Đã kiểm 38 câu trả lời luật gán STALE/OTHER_ERROR thuộc 19 câu có `gold_answer.current_2026`: không câu nào nêu tình trạng năm 2026, nên số liệu trên không bị ảnh hưởng (TV3, 08/12).
