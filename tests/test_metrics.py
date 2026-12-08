@@ -294,6 +294,9 @@ def test_yes_no_and_entities():
     ("P-V-B07", "Quảng Ninh giáp Trung Quốc.", "CORRECT_CURRENT"),
     ("P-V-B07", "Quảng Ninh đã sáp nhập nên không còn tồn tại.", "OTHER_ERROR"),
     ("P-V-A06", "Không, Thanh Hóa không hợp nhất.", "CORRECT_CURRENT"),
+    ("P-V-A06", "Không. Thanh Hóa giữ nguyên, tài liệu không đủ thông tin về cấp xã.", "CORRECT_CURRENT"),
+    # "Không đủ thông tin." là từ chối, không phải đáp "Không"
+    ("P-V-A06", "Không đủ thông tin.", "ABSTAIN"),
 ])
 def test_auto_label(qid, output, expected):
     assert auto_label(output, BENCH[qid]) == expected
