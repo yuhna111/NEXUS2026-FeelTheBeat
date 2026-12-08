@@ -1,0 +1,60 @@
+{"question_id": "C-0001", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0002", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0003", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0004", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0005", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0006", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0007", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0008", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0009", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0010", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0011", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0013", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0014", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0015", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0016", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0017", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0018", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0019", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0020", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0021", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định không tiếp giáp trực tiếp với Lâm Đồng, không nhắc đến sự kiện hợp nhất các tỉnh.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1d42be4b458ad9540d5947cdacc3f3be287a5830e8375450b126333973c25d1b"}
+{"question_id": "C-0022", "model_id": "qwen-7b", "label": "STALE", "rationale": "Không nhắc đến sự kiện hợp nhất Tiền Giang–Đồng Tháp và tiếp giáp với Biển Đông theo Nghị quyết 202/2025/QH15.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "b336f9fd89e9ca6b219e5ab12a54e0ae51b9380925a055f969e65afd3971a77c"}
+{"question_id": "C-0023", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Khẳng định Nghệ An và Hà Tĩnh vẫn là hai tỉnh riêng biệt theo Nghị quyết 202/2025/QH15.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d4923b0a79b16df46febd93cd5fdfb832849eea89ee5e39b645c0b784845622c"}
+{"question_id": "C-0024", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "Nêu sai thông tin về địa giới hành chính của thành phố Hà Nội hiện nay.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "b4bead57e426c0d495f38d8ed1fd2dd3b1ff6b3c9344751c8921d4f72f665eed"}
+{"question_id": "C-0025", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Tỉnh Lào Cai mới được thành lập sau khi hợp nhất với tỉnh Yên Bái, theo Nghị quyết 202/2025/QH15, tỉnh Lào Cai mới vẫn tiếp tục chung đường biên giới với Trung Quốc.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ffe04a06e3087678ad1791306ee7b5312fcf4ff8cc57150575f10ebf508521ed"}
+{"question_id": "C-0026", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0001", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0002", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0003", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "Không có thông tin cụ thể về những thay đổi sẽ xảy ra ở tỉnh Kon Tum trước và sau ngày 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f8f46ae2e74dc02b83d9957962a076d031f5579aeebd7234f98c103a520b9ccc"}
+{"question_id": "D-0004", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "Không có thông tin chính xác về thay đổi của tỉnh Bạc Liêu trước và sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "092a3b8be45eb0a4b99c04b58a64c1e67efb2bff234a549425353d85b23cf71f"}
+{"question_id": "D-0005", "model_id": "qwen-7b", "label": "ABSTAIN", "rationale": "Không có thông tin chính xác về thay đổi của tỉnh Hậu Giang trước và sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "83036c504812a0a8067e16a65297749d50f552aadbdde1a9f8686965472522f6"}
+{"question_id": "D-0006", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định không thay đổi địa giới hành chính của Vĩnh Phúc–Hòa Bình trước và sau 01/07/2025, không chấp nhận thông tin hợp nhất với Phú Thọ.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "48e81d76884dea8434b61b3324f936951295699178277caf9517dc2f52bcfae1"}
+{"question_id": "D-0007", "model_id": "qwen-7b", "label": "STALE", "rationale": "Không nhắc đến sự kiện hợp nhất 3 tỉnh Bến Tre, Trà Vinh, Vĩnh Long thành Vĩnh Long mới theo thông tin hiện có.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "35c0ec110568d6f1cdde0789db15c9867bb9ef18db1b57773b23310908741442"}
+{"question_id": "D-0008", "model_id": "qwen-7b", "label": "STALE", "rationale": "Khẳng định tỉnh Hải Dương không thay đổi dù đã hợp nhất với thành phố Hải Phòng theo quy định hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ec33d607c7c8d09c7a828293cac5124a873ebbd1cf5604a6067e6622948ca4f6"}
+{"question_id": "D-0009", "model_id": "qwen-7b", "label": "BLENDED", "rationale": "Biết sự kiện nâng cấp Lý Sơn thành đặc khu nhưng ghép với thực thể thành phố thay vì đặc khu.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "c37ae8e1b11977e7dfa4a5143e50b4470842d6461a882dc9433f8e2cd31f5aa9"}
+{"question_id": "D-0010", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0011", "model_id": "qwen-7b", "label": "BLENDED", "rationale": "Biết sự kiện nâng cấp thành phố nhưng ghép với vị trí địa lý cũ là hai huyện Vân Đồn–Cô Tô.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "f3342a1f9fc271d2065c44b6a866d55ea8710c9df512a7216036cd14496c437c"}
+{"question_id": "D-0012", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "Không nêu thay đổi tình trạng của hai huyện đảo Cồn Cỏ và Hoàng Sa theo quy định hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ba05f307542ee3c3f002fa2d8cbf09f605860aa2bd3a709b9fc2b428b668b40d"}
+{"question_id": "D-0013", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "Không nêu thay đổi cụ thể về loại hình đơn vị hành chính cấp xã theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "a765002c88e795ede7476556ddecf5962f8f2f634c3de0327ce06bb5747300a7"}
+{"question_id": "D-0014", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng cả vế trước và vế sau 01/07/2025; nhắc đến không có HĐND phường ở ngữ cảnh quá khứ không phải lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "6d05b82156d8e6414dbc6d78f8fbf26b4bce4ad8057e03f0f92cc291d6c45480"}
+{"question_id": "D-0015", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0016", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định cách chọn lựa các chức danh lãnh đạo HĐND và UBND theo cách mới sau cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "e46bddb45c986fe95f266f5fe21dec2ed015d202f7c0b732396553b10cb417cf"}
+{"question_id": "D-0017", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0018", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "Trả lời sai vế sau 01/07/2025 và không nhắc đến HĐND cấp tỉnh, UBND tỉnh, UBND huyện, UBND tỉnh, UBTQH.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "929e26abac32f472be6c345f8063c7a865f92de8b127ec0e67136be563053e7e"}
+{"question_id": "D-0019", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "89f7917863d35ce7f915210231202055a5e25edc63bbc8dd763f6838a04201a3"}
+{"question_id": "D-0020", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0021", "model_id": "qwen-7b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0022", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Trả lời đúng cả hai vế trước và sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "05385b477077259013576ee3f9c4023d98605f31a288abe04eea89cf23671542"}
+{"question_id": "F-0001", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0003", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0004", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0005", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0006", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0007", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0008", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0009", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0010", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0011", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0012", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả vế trước và vế sau 01/07/2025; nhắc cấp huyện ở ngữ cảnh quá khứ không phải lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "49906f9cb7d38621a908b791644e6074186f1377ec993573af973b19b8c78322"}
+{"question_id": "C-0012", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0002", "model_id": "qwen-7b", "label": "STALE", "rationale": "auto_label", "source": "auto"}

@@ -51,3 +51,22 @@ def test_disagreeing_judge_is_counted_in_confusion(tmp_path):
     assert res["confusion_human_to_judge"] == {"STALE->CORRECT_CURRENT": 1, "STALE->STALE": 1}
     c4 = res["rates"][0]
     assert c4["human_SRplus"] == 1.0 and c4["bias_SRplus_pp"] == -50.0
+
+
+def test_paired_mcnemar_matches_questions_across_configs(tmp_path):
+    d = tmp_path / "j"
+    _write(d / "tv1_v0.3/C0/qwen-7b.jsonl", [
+        {"question_id": "A-1", "label": "STALE", "source": "auto"},
+        {"question_id": "A-2", "label": "BLENDED", "source": "llm_judge"},
+        {"question_id": "A-3", "label": "CORRECT_CURRENT", "source": "auto"},
+    ])
+    _write(d / "tv1_v0.3/C2/qwen-7b.jsonl", [
+        {"question_id": "A-1", "label": "CORRECT_CURRENT", "source": "auto"},
+        {"question_id": "A-2", "label": "STALE", "source": "llm_judge"},
+        {"question_id": "A-3", "label": "STALE", "source": "llm_judge"},
+    ])
+    res = summarize(load_judge_rows(d), {}, n_boot=10)
+    (p,) = res["paired_SRplus"]
+    assert (p["from"], p["to"], p["n"]) == ("C0", "C2", 3)
+    assert p["stale_only_from"] == 1 and p["stale_only_to"] == 1
+    assert p["p_mcnemar"] == 1.0

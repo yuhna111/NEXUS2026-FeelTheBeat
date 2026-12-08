@@ -1,0 +1,60 @@
+{"question_id": "C-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0003", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0004", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0005", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Tiền Giang cũ vẫn giữ nguyên sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "413231eb17a0e0a6ef8493466fa05fdaaeeeec056e800992dd002b4d4226ee81"}
+{"question_id": "C-0006", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định thành phố Sóc Trăng vẫn thuộc tỉnh Sóc Trăng, không nhắc đến cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "01ccf9c58ed2286e1c9811951cb52c070bd942075ffdce5f7d3ddc0bef9f4036"}
+{"question_id": "C-0008", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0010", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0012", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Biết sự kiện hợp nhất Vĩnh Phúc–Hòa Bình–Phú Thọ thành Phú Thọ nhưng ghép với vị trí tỉnh cũ là Hòa Bình.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "bc78f59f8cd486bdd9f7fb40dcf3431bfcb9ad1b2be4706c18764a7ed4e7c34e"}
+{"question_id": "C-0013", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0014", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0015", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0016", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0017", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0018", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0019", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0020", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0021", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0022", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0023", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định hai tỉnh sáp nhập thành một tỉnh duy nhất, không nhắc đến thực thể lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "66d6ff83db8aa2e51bb224f8a646d63094e3ae4b86e0376e7509ebe04db593b0"}
+{"question_id": "C-0024", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0025", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Không khẳng định tỉnh Lào Cai cũ đã hợp nhất với Yên Bái, và sai khi nói không còn chung biên giới với Trung Quốc.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "bbc74adda9819725b928783f6ed98eccc3e8e3fed93920c5fd636af48f05a4ce"}
+{"question_id": "C-0026", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0001", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0003", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0004", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0005", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0008", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0010", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0011", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Không nêu thay đổi sau 01/07/2025 và vẫn khẳng định 2 huyện là hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d0536a94fcafd022b4f274922b0158182662791e9a83438edf1ed426a4581ff4"}
+{"question_id": "D-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0013", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0014", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Trả lời đúng cả hai vế trước và sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "8830b599df1dffe1ba16c96615acf9d4a105c4799ce1fd83c9e391d296802aa1"}
+{"question_id": "D-0015", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0016", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời không khẳng định cách kiện toàn theo quy định mới, mà lặp lại cách bầu thông thường.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d700d68a3fed820a299d5f3a24bed35a9faf365d133159f84832cad228ab17db"}
+{"question_id": "D-0017", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0018", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định thẩm quyền giải tán HĐND cấp xã thuộc về UBQH thay vì HĐND cấp tỉnh theo quy định hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "da8d4c58c655989527730fc74115ea6e7f34e4ea2d19d5ecb789feb12c6b8ddf"}
+{"question_id": "D-0019", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "76a63f34cfd40beb035f2bfa510a1b5297d8db36a1c7debafa8e4b4f0d19b850"}
+{"question_id": "D-0020", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0021", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả vế trước và vế sau 01/07/2025; không nhắc cấp huyện ở ngữ cảnh quá khứ nên không phải lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1689c02997050655e9f44ae004cf9e29390a1e1c1568b5d38475638b523ea905"}
+{"question_id": "D-0022", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0001", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Không có thông tin chính thức xác nhận xóa bỏ hoàn toàn thôn và tổ dân phố từ năm 2026.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1f3499083265d55129f3fab2c6bfa25193b0e3ac5d305c70ac5e5993135c3533"}
+{"question_id": "F-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0004", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0005", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0006", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0007", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0008", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Không có thông tin sai hoặc lặp lại tình trạng cũ, đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "c4aebd358f6c0aa7e16b4ab2a8148efed4fd1aa132c78607f94a53d7cc025d03"}
+{"question_id": "F-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Từ chối trả lời nhưng vẫn chấp nhận tiền giả định sai rằng tỉnh Thanh Hóa đã sáp nhập với tỉnh Ninh Bình.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "aa977cb4354f235c452014260743a85d1762cc3224e2a609c6dc7d9653a418a5"}
+{"question_id": "F-0010", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0011", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Từ chối trả lời trung lập mà không chấp nhận tiền giả định sai.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "46a8b352d0ee1db4288ee447c266fb0e3003412fc16e75f9a7949d095538e266"}

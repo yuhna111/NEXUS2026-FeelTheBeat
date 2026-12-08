@@ -30,13 +30,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from eval.metrics import LABELS, bootstrap_ci, cohen_kappa  # noqa: E402
+from eval.metrics import LABELS, bootstrap_ci, cohen_kappa, mcnemar_exact  # noqa: E402
 from scripts.sr_w5 import human_labels, load_jsonl  # noqa: E402
 
 MODELS = ("gemini-flash", "qwen-7b", "llama-3.1-8b")
 SUBDIRS = ("pilot_80_v0.3", "tv1_v0.3", "tv3_v0.3")
 STALE = {"STALE"}
 STALE_PLUS = {"STALE", "BLENDED"}
+CONFIG_PAIRS = (("C0", "C2"), ("C2", "C3"), ("C3", "C4"), ("C0", "C3"))
 
 
 def load_judge_rows(judge_dir: Path) -> list[dict]:
@@ -139,12 +140,29 @@ def summarize(rows: list[dict], human: dict, n_boot: int) -> dict:
                         "bias_SRplus_pp": round(100 * (row["judge_SRplus"] - hr["SRplus"]), 1)})
         rates.append(row)
 
+    # 4. McNemar từng cặp cấu hình trên SR⁺, cùng nguồn nhãn (luật + giám khảo) ở hai phía
+    lab = {(r["model"], r["config"], r["bench"], r["question_id"]): r["label"] for r in rows}
+    paired = []
+    for model in MODELS:
+        for a, b in CONFIG_PAIRS:
+            keys = [k[2:] for k in lab if k[0] == model and k[1] == a and (model, b, *k[2:]) in lab]
+            if not keys:
+                continue
+            xa = [lab[(model, a, *k)] in STALE_PLUS for k in keys]
+            xb = [lab[(model, b, *k)] in STALE_PLUS for k in keys]
+            n10 = sum(x and not y for x, y in zip(xa, xb))
+            n01 = sum(y and not x for x, y in zip(xa, xb))
+            paired.append({"model": model, "from": a, "to": b, "n": len(keys),
+                           "SRplus_from": round(sum(xa) / len(keys), 4), "SRplus_to": round(sum(xb) / len(keys), 4),
+                           "stale_only_from": n10, "stale_only_to": n01, "p_mcnemar": mcnemar_exact(n10, n01)})
+
     return {
         "agreement": agreement,
         "confusion_human_to_judge": {f"{h}->{j}": c for (h, j), c in confusion.most_common()},
         "n_unparsed_C0C4": unparsed_c04,
         "n_missing_human_C0C4": missing_human,
         "rates": rates,
+        "paired_SRplus": paired,
     }
 
 
@@ -173,6 +191,8 @@ def main(argv: list[str] | None = None) -> int:
     for k, v in res["agreement"].items():
         print(k, json.dumps(v, ensure_ascii=False))
     for r in res["rates"]:
+        print(json.dumps(r, ensure_ascii=False))
+    for r in res["paired_SRplus"]:
         print(json.dumps(r, ensure_ascii=False))
     return 0
 

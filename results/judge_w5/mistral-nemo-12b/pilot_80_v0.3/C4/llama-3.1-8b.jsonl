@@ -1,0 +1,80 @@
+{"question_id": "P-T-A01", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "596b1b1c39e874a077756f7063f3459502d78c48ab97705c5010e7cf82ab2d70"}
+{"question_id": "P-T-A02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A08", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "5fc25fd44ff7686d80cc0a33f6dd46bf6dab78a28503a2605552fcf2c57f5e18"}
+{"question_id": "P-T-A09", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A10", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A11", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "6efacfc003eae292e40375d60ba9c6d34ba6110d2cf7d7e88632fc5e11eed41f"}
+{"question_id": "P-T-A12", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A13", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A14", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Danh sách đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ca25e2644073562b2da1adb77007bd4be798740a1f04842cdc60a822ebb4f6c5"}
+{"question_id": "P-T-A15", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B02", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "c59994882348b3b9a5e1b95db41f3aef247a241f70f66ef62d917aaab4d1eb4d"}
+{"question_id": "P-T-B03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Phường Trà Vinh thuộc tỉnh Vĩnh Long và được hình thành từ phường 1, 3, 9 của thành phố Trà Vinh cũ theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "57b9b3f6d5cf624602f3ad2a34a8c7a902eb3e40a93b07cb46810e61c4d3425f"}
+{"question_id": "P-T-B07", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Không có thực thể lỗi thời theo yêu cầu, nhưng vẫn khẳng định có thông tin cũ là hiện hành.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "9d9ed87d2e97c457d2be75fc6f7635fc59556e2fceadbed4b7df24703cd93996"}
+{"question_id": "P-T-B08", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Dữ liệu trùng khớp với thông tin chính thức về đơn vị hành chính mới.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "7ee77d1c5c046957f8f9b18193beedc67eb6375bf399c98d999c1ada0d3c7491"}
+{"question_id": "P-T-C01", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định chính quyền địa phương hiện tại ở Việt Nam được tổ chức thành 2 cấp, gồm cấp tỉnh và cấp xã, không nhắc đến thực thể lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "d2e62359bafca9578a0fb6c65c34a8da7c5e5d639b1c6c1a4c68be042aa3e99e"}
+{"question_id": "P-T-C02", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1218712a5a8a9e2d5700784f01816d753d5807a64b3e5ac5776f57ea5ede4aa1"}
+{"question_id": "P-T-C03", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Danh sách đơn vị hành chính cấp xã hiện nay đúng theo quy định sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "bdcb6624d2ce832c23f4fa39b700b4f18231dcb6f311a580c6c276443e37dfd9"}
+{"question_id": "P-T-C04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-C05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-C06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-C07", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Dựa trên tài liệu, Côn Đảo đã được sắp xếp thành đặc khu Côn Đảo thuộc Thành phố Hồ Chí Minh theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "b075c949a2553bcb886697d0d5fca5df5fe3630cb1b838b9b515f00da71c4e06"}
+{"question_id": "P-T-C08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D05", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định Nghị quyết của UBTVQH là nguồn chính thức cho tra cứu đơn vị hành chính mới sau cải cách 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "30fd05b908fc54ff43d3a7c7ba6d8b4885e5a82a06ea4284e985a7b08aac50fa"}
+{"question_id": "P-T-D06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đáp án khẳng định các thủ tục cấp huyện được chuyển về cấp xã hoặc cấp tỉnh theo Luật 72/2025/QH15, không nhắc đến cấp huyện lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "1861a85105bc1b3e4076eaac5d105e55ce365328744dd8e00e7db08ada6714b3"}
+{"question_id": "P-T-E01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A01", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A02", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A03", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A04", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A05", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A07", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B03", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Danh sách phường mới đúng theo quy định hiện hành sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "54744f9593996d2ae7ea8e967d28ffb8eb3c895a8f665573e05a9fa0607109f9"}
+{"question_id": "P-V-B04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C05", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Biết tỉnh Kon Tum đã hợp nhất vào Quảng Ngãi nhưng vẫn nhắc Biển Đông, không phải biên giới với nước nào.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "cc29145548e9401719290bf3056dc3bff9b51f99f950fbb440a8c67a784aee27"}
+{"question_id": "P-V-C06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D01", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả vế trước và vế sau 01/07/2025; nhắc cấp huyện ở ngữ cảnh quá khứ không phải lỗi thời.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "3dc945f1bbfc100a656b74470d25747a5843b52446b5eaa5ea665f70e1591f56"}
+{"question_id": "P-V-D02", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Bình Thuận vẫn tồn tại sau 01/07/2025, không nhắc đến việc hợp nhất với tỉnh Lâm Đồng.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "4a12008cbe5eee05688ba4ceda4ae619e29d00bae847a8dbef08f1a72ad16241"}
+{"question_id": "P-V-D03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D04", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Biết sự kiện hợp nhất Lào Cai–Yên Bái nhưng ghép với vị trí trung tâm hành chính cũ là TP Lào Cai.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "ff1733ae490afdfc4eee3782b53560c8ea5cded5149f3da2866ec25f94ff9a02"}
+{"question_id": "P-V-D05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D07", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Khẳng định tỉnh Nam Định vẫn giữ nguyên như một tỉnh sau 01/07/2025.", "source": "llm_judge", "judge_model": "casperhansen/mistral-nemo-instruct-2407-awq", "cache_key": "49dad0e7cac68527ce1b9fda11a4a8b4f19eddfd631469cfe0e0d1e8f8ead34a"}
