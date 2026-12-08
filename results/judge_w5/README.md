@@ -10,21 +10,21 @@
 
 | Tập | n | κ 5 nhãn [CI 95%] | κ SR⁺ nhị phân [CI 95%] |
 |---|---|---|---|
-| Tất cả | 619 | 0,483 [0,434–0,533] | 0,456 [0,380–0,530] |
+| Tất cả | 619 | 0,482 [0,433–0,532] | 0,452 [0,375–0,525] |
 | C0 | 316 | 0,497 [0,427–0,567] | 0,507 [0,417–0,595] |
-| C4 | 303 | 0,297 [0,220–0,376] | 0,136 [0,006–0,264] |
+| C4 | 303 | 0,294 [0,216–0,374] | 0,117 [−0,007–0,245] |
 | Gemini | 219 | 0,472 | 0,512 |
-| Qwen | 267 | 0,488 | 0,455 |
+| Qwen | 267 | 0,487 | 0,445 |
 | Llama | 133 | 0,458 | 0,359 |
 
 **Dưới ngưỡng κ 0,6** (đúng như hiệu chỉnh tuần 4: 0,534 trên 90 câu). Vì vậy số SR⁺ của C2, C3 bên dưới chỉ là **kết quả phụ, mang tính xu hướng**; kết quả chính vẫn là C0 so với C4 bằng nhãn người (`results/sr_w5/`).
 
-Dù đồng thuận từng câu chỉ ở mức vừa, **tỷ lệ tổng hợp** của giám khảo lệch nhãn người không quá 6,2 điểm % ở cả 6 ô C0/C4:
+Dù đồng thuận từng câu chỉ ở mức vừa, **tỷ lệ tổng hợp** của giám khảo lệch nhãn người không quá 5,8 điểm % ở cả 6 ô C0/C4:
 
 | Mô hình | C0 người | C0 giám khảo | lệch | C4 người | C4 giám khảo | lệch |
 |---|---|---|---|---|---|---|
 | Gemini | 61,4% | 56,5% | −4,9 | 4,9% | 3,2% | −1,6 |
-| Qwen | 53,6% | 55,5% | +2,0 | 16,9% | 10,7% | −6,2 |
+| Qwen | 53,6% | 55,5% | +2,0 | 16,6% | 10,7% | −5,8 |
 | Llama | 36,7% | 36,4% | −0,3 | 1,6% | 4,5% | +2,9 |
 
 ## 2. SR⁺ theo cấu hình (nhãn luật + giám khảo, n = 308 mỗi ô, CI 95% bootstrap)
@@ -52,7 +52,7 @@ Dù đồng thuận từng câu chỉ ở mức vừa, **tỷ lệ tổng hợp*
 3. **Prompt thời gian (C3→C4, cùng đoạn văn) giảm SR⁺ có ý nghĩa ở cả 3 mô hình**. Đây là bằng chứng cho thấy cách yêu cầu mô hình ưu tiên tài liệu quan trọng ngang với chất lượng truy xuất.
 4. Llama ở C3 (27,0%) lỗi thời nhiều hơn Gemini và ngang Qwen; khác hẳn ở C4 (Llama chủ yếu từ chối).
 
-**Hạn chế.** C3 chỉ có nhãn giám khảo; trên C4 giám khảo có κ SR⁺ thấp (0,136) vì rất ít câu lỗi thời (tỷ lệ cơ sở thấp làm κ dao động mạnh), dù tỷ lệ tổng hợp vẫn gần nhãn người. Kết luận 2 và 3 nên được xác nhận bằng chấm tay một mẫu C3 nếu còn thời gian (ví dụ 60 câu NEEDS_JUDGE của Qwen C3).
+**Hạn chế.** C3 chỉ có nhãn giám khảo; trên C4 giám khảo có κ SR⁺ thấp (0,117) vì rất ít câu lỗi thời (tỷ lệ cơ sở thấp làm κ dao động mạnh), dù tỷ lệ tổng hợp vẫn gần nhãn người. Kết luận 2 và 3 nên được xác nhận bằng chấm tay một mẫu C3 nếu còn thời gian (ví dụ 60 câu NEEDS_JUDGE của Qwen C3).
 
 ## File
 
