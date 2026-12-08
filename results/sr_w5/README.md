@@ -2,7 +2,9 @@
 
 Script: `scripts/sr_w5.py` (Claude viết theo yêu cầu TV1). Nhãn = luật tự động + nhãn chấm tay mù của TV1, TV2, TV3 cho toàn bộ 619 câu NEEDS_JUDGE.
 17 câu chấm chồng bất đồng đã được TV1 phân xử ngày 08/12 (`outputs/human_w5/adjudicated_w5.jsonl`, có lý do từng câu; cả nhóm xác nhận buổi họp 09/12).
-4 câu được chốt nhãn khác cả hai nhãn ban đầu (H0167, H0180, H0200, H0477). Trước phân xử, chênh lệch do 17 câu này tối đa 0,65 điểm %.
+4 câu được chốt nhãn khác cả hai nhãn ban đầu (H0167, H0180, H0200, H0477). Trước phân xử, khoảng [cận dưới, cận trên] do 17 câu này rộng tối đa 0,65 điểm %. Vì 4 câu trên được chốt khác cả hai nhãn, số sau phân xử có thể nằm ngoài khoảng đó: Qwen C4 SR⁺ = 16,9% so với khoảng trước phân xử 15,9–16,6% (do H0180: CORRECT_CURRENT / ABSTAIN → BLENDED). H0180 đưa ra họp 09/12.
+
+R7 (chấp nhận đáp án hai mốc) chưa được cài vào luật tự động `auto_label`. Đã kiểm 38 câu trả lời luật gán STALE/OTHER_ERROR thuộc 19 câu có `gold_answer.current_2026`: không câu nào nêu tình trạng năm 2026, nên số liệu trên không bị ảnh hưởng (TV3, 08/12).
 Khoảng tin cậy 95%: bootstrap 1.000 lần, seed 0.
 
 | Mô hình | Cấu hình | SR | SR⁺ (chỉ số chính) | Trả lời đúng hiện hành | Nhãn người / luật |
@@ -22,12 +24,24 @@ Lưu ý khi đọc: Llama có SR thấp ở C0 nhưng tỷ lệ đúng cũng th�
 
 ## Độ đồng thuận trên 62 câu chấm chồng
 
-    n 62 agree 45 kappa 0.563 CI (0.386, 0.721)
-    bin STALE 0.724 bin STALE|BLENDED 0.757
-    ('TV1', 'TV2') 13 agree 8 kappa 0.449
-    ('TV1', 'TV3') 19 agree 12 kappa 0.427
-    ('TV2', 'TV3') 30 agree 25 kappa 0.712
-    [(('CORRECT_CURRENT', 'OTHER_ERROR'), 7), (('CORRECT_CURRENT', 'STALE'), 3), (('BLENDED', 'STALE'), 2), (('BLENDED', 'CORRECT_CURRENT'), 1), (('ABSTAIN', 'CORRECT_CURRENT'), 1), (('ABSTAIN', 'OTHER_ERROR'), 1), (('BLENDED', 'OTHER_ERROR'), 1), (('OTHER_ERROR', 'STALE'), 1)]
+Script: `scripts/iaa_w5.py` (test: `tests/test_iaa_w5.py`), kết quả đầy đủ ở `iaa_w5.json`. Nhãn độc lập trước phân xử; bootstrap 1.000 lần, seed 0.
 
-κ 5 nhãn = 0,563 (CI 0,39–0,72); κ nhị phân STALE+BLENDED (SR⁺) = 0,757. Hướng dẫn v0.5 không chỉnh theo kết quả này (theo góp ý của thầy).
+    n = 62, khớp 45/62, κ 5 nhãn = 0.5645 (bootstrap 95%: 0.3859–0.7192)
+      κ nhị phân STALE vs rest = 0.7232
+      κ nhị phân STALE|BLENDED vs rest = 0.7581
+      κ nhị phân CORRECT_CURRENT vs rest = 0.6157
+      TV1+TV2: n = 13, khớp 8, κ = 0.4538
+      TV1+TV3: n = 19, khớp 12, κ = 0.4504
+      TV2+TV3: n = 30, khớp 25, κ = 0.7093
+      bất đồng CORRECT_CURRENT / OTHER_ERROR: 7
+      bất đồng CORRECT_CURRENT / STALE: 3
+      bất đồng BLENDED / STALE: 2
+      bất đồng BLENDED / CORRECT_CURRENT: 1
+      bất đồng ABSTAIN / CORRECT_CURRENT: 1
+      bất đồng ABSTAIN / OTHER_ERROR: 1
+      bất đồng BLENDED / OTHER_ERROR: 1
+      bất đồng OTHER_ERROR / STALE: 1
+
+κ 5 nhãn = 0,564 (bootstrap 95%: 0,39–0,72); κ nhị phân STALE|BLENDED (SR⁺) = 0,758. Hướng dẫn v0.5 không chỉnh theo kết quả này (theo góp ý của thầy).
+Bản trước của README ghi κ = 0,563, SR⁺ nhị phân 0,757, TV1+TV3 = 0,427 nhưng không có script đi kèm; số khớp 45/62 giống nhau. TV3 tính lại 08/12 bằng `scripts/iaa_w5.py` trên nhãn hiện tại và thay bằng số trên.
 Nhãn H0249 của TV3 bị trống trong file gửi; TV1 điền theo lời Vinh ngày 08/12 (CORRECT_CURRENT), có ghi chú trong file Excel.
