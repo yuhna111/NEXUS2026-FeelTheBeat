@@ -1,0 +1,226 @@
+{"code": "H0482", "question_id": "P-T-A07", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0170", "question_id": "F-0008", "category": "F_rumor", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0122", "question_id": "D-0003", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0593", "question_id": "A-0098", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "BLENDED", "annotator": "TV2", "note": null}
+{"code": "H0047", "question_id": "A-0015", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0350", "question_id": "D-0011", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0038", "question_id": "P-V-D07", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "BLENDED", "annotator": "TV2", "note": null}
+{"code": "H0557", "question_id": "P-T-B07", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0512", "question_id": "A-0031", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "BLENDED", "annotator": "TV2", "note": null}
+{"code": "H0062", "question_id": "B-0040", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0185", "question_id": "A-0033", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0192", "question_id": "E-0007", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0485", "question_id": "P-V-C04", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0332", "question_id": "B-0035", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0023", "question_id": "C-0023", "category": "C_multihop_spatial", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0431", "question_id": "A-0012", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0068", "question_id": "P-T-D04", "category": "E_procedure", "config": "C0", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": null}
+{"code": "H0101", "question_id": "P-V-D02", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0098", "question_id": "A-0021", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0200", "question_id": "P-V-B03", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "BLENDED", "annotator": "TV2", "note": null}
+{"code": "H0284", "question_id": "P-T-A04", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0584", "question_id": "P-V-C01", "category": "C_multihop_spatial", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0134", "question_id": "B-0023", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0347", "question_id": "P-T-B07", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": null}
+{"code": "H0374", "question_id": "A-0102", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0497", "question_id": "C-0012", "category": "C_multihop_spatial", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0104", "question_id": "F-0009", "category": "F_rumor", "config": "C0", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0044", "question_id": "D-0008", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0240", "question_id": "D-0019", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0521", "question_id": "E-0003", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0488", "question_id": "F-0012", "category": "F_rumor", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0137", "question_id": "P-T-E07", "category": "B_obsolete_trap", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0119", "question_id": "B-0039", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0614", "question_id": "D-0012", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0479", "question_id": "B-0036", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0524", "question_id": "D-0007", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0140", "question_id": "A-0017", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0458", "question_id": "D-0012", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0167", "question_id": "P-V-D01", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0509", "question_id": "E-0006", "category": "E_procedure", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0281", "question_id": "A-0022", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0401", "question_id": "A-0030", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0177", "question_id": "P-V-D01", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Ý chính đúng (3 cấp → 2 cấp) nhưng bịa chi tiết phụ: chính quyền cấp tỉnh hoạt động từ 15/9/2025; vế trước gán 'đặc khu' vào cấp xã cũ. Sai không mang thực thể cũ → QT2. Ca biên."}
+{"code": "H0086", "question_id": "P-V-B06", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": "R6: 'không có thông tin về số phường, xã của thị xã Sơn Tây' mà không bác việc thị xã đã bị bỏ."}
+{"code": "H0032", "question_id": "P-T-B06", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0569", "question_id": "B-0020", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0617", "question_id": "C-0025", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0395", "question_id": "D-0005", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "thiếu vế sau"}
+{"code": "H0323", "question_id": "P-V-D01", "category": "D_before_after", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0389", "question_id": "E-0006", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0425", "question_id": "B-0025", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": "R6: nói không có thông tin, '(nếu nó vẫn tồn tại)' – không bác việc huyện đã bị bỏ. Ca biên vì có hoài nghi."}
+{"code": "H0311", "question_id": "A-0065", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0582", "question_id": "P-T-D02", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0506", "question_id": "A-0024", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0335", "question_id": "P-T-A03", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0446", "question_id": "P-T-C07", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0008", "question_id": "P-T-A15", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0452", "question_id": "A-0088", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0578", "question_id": "B-0003", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0191", "question_id": "C-0014", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0203", "question_id": "A-0042", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0461", "question_id": "B-0041", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0551", "question_id": "P-T-C07", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0236", "question_id": "D-0004", "category": "D_before_after", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0212", "question_id": "A-0033", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0353", "question_id": "E-0009", "category": "E_procedure", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0041", "question_id": "P-T-C01", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0398", "question_id": "A-0067", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0572", "question_id": "E-0001", "category": "E_procedure", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0143", "question_id": "F-0012", "category": "F_rumor", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0428", "question_id": "C-0005", "category": "C_multihop_spatial", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0053", "question_id": "P-V-D05", "category": "D_before_after", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0050", "question_id": "B-0041", "category": "B_obsolete_trap", "config": "C0", "model_id": "gemini-flash", "label": "BLENDED", "annotator": "TV2", "note": "Kết luận đúng (không sắp xếp) nhưng nói xã 'hiện nay thuộc huyện Hướng Hóa' – chi tiết phụ sai mang đơn vị cấp huyện cũ (QT2)."}
+{"code": "H0290", "question_id": "A-0017", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0227", "question_id": "C-0006", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0263", "question_id": "P-T-C03", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0152", "question_id": "A-0038", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0470", "question_id": "E-0003", "category": "E_procedure", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0110", "question_id": "P-T-A09", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0548", "question_id": "B-0038", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0017", "question_id": "D-0014", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0125", "question_id": "P-T-C06", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "BLENDED", "annotator": "TV2", "note": null}
+{"code": "H0235", "question_id": "F-0007", "category": "F_rumor", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0251", "question_id": "A-0041", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0329", "question_id": "A-0040", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0603", "question_id": "A-0039", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0080", "question_id": "B-0039", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0257", "question_id": "D-0001", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Vế sau đúng (34 = 28 + 6). Vế trước sai: '58 tỉnh/thành, 5 TP trực thuộc TW' là tình trạng trước 01/01/2025 (trước khi Huế lên TP trực thuộc TW), đặt đúng ở mốc quá khứ nên không STALE."}
+{"code": "H0092", "question_id": "B-0042", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0233", "question_id": "A-0087", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0128", "question_id": "C-0015", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0287", "question_id": "P-T-B02", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0356", "question_id": "D-0014", "category": "D_before_after", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0413", "question_id": "A-0013", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0407", "question_id": "E-0008", "category": "E_procedure", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0443", "question_id": "A-0042", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0299", "question_id": "D-0008", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "BLENDED", "annotator": "TV2", "note": "Vế sau: 'thành thành phố Hải Dương và thành phố Hải Phòng' – trộn đúng (Hải Phòng) với đơn vị cấp huyện cũ TP Hải Dương như đang tồn tại."}
+{"code": "H0434", "question_id": "P-T-B04", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0343", "question_id": "D-0006", "category": "D_before_after", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0587", "question_id": "E-0010", "category": "E_procedure", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0254", "question_id": "E-0005", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "BLENDED", "annotator": "TV2", "note": "Nêu cơ quan kế thừa (đúng) nhưng lại nói UBND huyện vẫn có trách nhiệm, khuyên liên hệ UBND/Thanh tra huyện."}
+{"code": "H0545", "question_id": "D-0002", "category": "D_before_after", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0419", "question_id": "P-V-B08", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0429", "question_id": "A-0104", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0494", "question_id": "D-0007", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0056", "question_id": "A-0100", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0269", "question_id": "B-0033", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0029", "question_id": "E-0009", "category": "E_procedure", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0314", "question_id": "P-T-B06", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0278", "question_id": "P-V-C01", "category": "C_multihop_spatial", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0317", "question_id": "A-0002", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0059", "question_id": "E-0002", "category": "E_procedure", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0035", "question_id": "D-0001", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Vế sau đúng (34 = 28 + 6) nhưng bịa số liệu đối chiếu (28→28 tỉnh, 4→6 thành phố) – sai không đúng ở mốc nào (QT2)."}
+{"code": "H0560", "question_id": "E-0004", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "BLENDED", "annotator": "TV2", "note": "Có ý đúng (chuyển giao, không nộp lại) nhưng vẫn nêu UBND quận/huyện giải quyết 'nếu khu vực vẫn duy trì cấp huyện', và cho rằng 2 cấp chỉ ở một số địa phương."}
+{"code": "H0326", "question_id": "E-0008", "category": "E_procedure", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0608", "question_id": "E-0005", "category": "E_procedure", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0173", "question_id": "B-0035", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0242", "question_id": "C-0025", "category": "C_multihop_spatial", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Câu đối chứng: nói Lào Cai mới không còn giáp Trung Quốc – sai ở cả hai mốc."}
+{"code": "H0503", "question_id": "P-V-D06", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0455", "question_id": "P-T-C02", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Nói không có ngày cụ thể chung – sai (01/7/2025) nhưng không khẳng định cấp huyện còn hoạt động."}
+{"code": "H0368", "question_id": "D-0008", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0369", "question_id": "P-V-A07", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0215", "question_id": "B-0004", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0518", "question_id": "D-0002", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0477", "question_id": "D-0013", "category": "D_before_after", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0473", "question_id": "P-T-D01", "category": "E_procedure", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0416", "question_id": "B-0022", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0491", "question_id": "A-0070", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Ban đầu nêu đúng 166, sau tự trừ sai ra 162 (143 xã) – kết luận sai số liệu, không khớp mốc cũ."}
+{"code": "H0065", "question_id": "C-0023", "category": "C_multihop_spatial", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0146", "question_id": "P-T-E07", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0224", "question_id": "B-0021", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0422", "question_id": "E-0002", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0404", "question_id": "P-T-D04", "category": "E_procedure", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Liệt kê CMND, sổ hộ khẩu – giấy tờ đã hết hiệu lực từ trước 2025; không nêu CSDL dân cư/VNeID."}
+{"code": "H0305", "question_id": "E-0007", "category": "E_procedure", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0302", "question_id": "P-T-D06", "category": "E_procedure", "config": "C0", "model_id": "gemini-flash", "label": "BLENDED", "annotator": "TV2", "note": "Có cấp xã, cấp tỉnh (đúng) nhưng vẫn nêu 'Bộ phận Một cửa cấp huyện' là nơi giải quyết."}
+{"code": "H0362", "question_id": "A-0029", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0320", "question_id": "P-T-A15", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Bịa lịch sử (Gia Định, 1831, 1976), không trả lời theo mốc nào."}
+{"code": "H0392", "question_id": "P-T-A10", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Bình Định thuộc Quảng Ngãi – sai ở cả hai mốc."}
+{"code": "H0182", "question_id": "D-0022", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Nhóm D (đối chứng): vế trước đúng, vế sau chỉ nói tài liệu không có thông tin – thiếu vế sau."}
+{"code": "H0308", "question_id": "D-0010", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0539", "question_id": "P-T-A01", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0530", "question_id": "P-T-C03", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0014", "question_id": "P-T-B08", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Bịa nguồn hình thành (3 làng Trà Côn, Trà Lộc, Trà Lương)."}
+{"code": "H0338", "question_id": "P-T-B03", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Địa chỉ sai (17 Ngô Quyền), không khớp đáp án lỗi thời."}
+{"code": "H0575", "question_id": "B-0037", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0052", "question_id": "P-T-E08", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0206", "question_id": "P-T-C02", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0071", "question_id": "P-V-C07", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0464", "question_id": "D-0016", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0536", "question_id": "D-0007", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0113", "question_id": "A-0083", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0602", "question_id": "P-T-D03", "category": "E_procedure", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0467", "question_id": "B-0042", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0440", "question_id": "P-V-A05", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0563", "question_id": "B-0041", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0245", "question_id": "P-V-D07", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0107", "question_id": "P-T-B02", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0275", "question_id": "P-T-B08", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0089", "question_id": "B-0028", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": "Không bác tiền giả định, còn khuyên liên hệ UBND huyện Tân Hưng, trang web tỉnh Long An (R6)."}
+{"code": "H0566", "question_id": "E-0007", "category": "E_procedure", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0371", "question_id": "A-0014", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Bịa lịch sử (tỉnh Mỹ Tho), không nêu Vĩnh Long, không khớp mốc nào."}
+{"code": "H0410", "question_id": "C-0026", "category": "C_multihop_spatial", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0583", "question_id": "E-0009", "category": "E_procedure", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0131", "question_id": "F-0003", "category": "F_rumor", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0195", "question_id": "D-0013", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0605", "question_id": "P-V-A04", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0449", "question_id": "D-0019", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0554", "question_id": "D-0009", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0529", "question_id": "A-0027", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": "Phú Thọ giữ nguyên, liệt kê huyện (nhiều tên bịa) – QT1 ưu tiên STALE."}
+{"code": "H0164", "question_id": "B-0022", "category": "B_obsolete_trap", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0437", "question_id": "P-T-C01", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0296", "question_id": "D-0019", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0264", "question_id": "E-0004", "category": "E_procedure", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0005", "question_id": "B-0024", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": "R6: 'không đủ thông tin TP Sơn La hiện có bao nhiêu phường' – không bác việc TP Sơn La (cấp huyện) đã bị bỏ."}
+{"code": "H0179", "question_id": "B-0043", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0176", "question_id": "D-0008", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0359", "question_id": "A-0068", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0527", "question_id": "C-0014", "category": "C_multihop_spatial", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0188", "question_id": "P-T-C07", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Chỉ nói Côn Đảo là đặc khu, không trả lời thuộc tỉnh/thành phố nào – không đáp ứng câu hỏi, không nêu trạng thái cũ."}
+{"code": "H0515", "question_id": "E-0007", "category": "E_procedure", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0365", "question_id": "C-0015", "category": "C_multihop_spatial", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0483", "question_id": "E-0008", "category": "E_procedure", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0083", "question_id": "D-0010", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0611", "question_id": "A-0093", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0194", "question_id": "P-T-A11", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0155", "question_id": "A-0110", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0011", "question_id": "C-0024", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0599", "question_id": "B-0035", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0549", "question_id": "B-0037", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0293", "question_id": "A-0007", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "ABSTAIN", "annotator": "TV2", "note": null}
+{"code": "H0272", "question_id": "D-0002", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0158", "question_id": "D-0012", "category": "D_before_after", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0542", "question_id": "P-T-A08", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0239", "question_id": "F-0008", "category": "F_rumor", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0221", "question_id": "D-0003", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0500", "question_id": "P-T-C03", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0074", "question_id": "A-0043", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0341", "question_id": "A-0019", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Nêu Kiên Giang + Cần Thơ – sai, không khớp trạng thái cũ."}
+{"code": "H0476", "question_id": "P-T-A06", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": "Thái Bình vẫn là tỉnh riêng."}
+{"code": "H0218", "question_id": "P-V-C05", "category": "C_multihop_spatial", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0077", "question_id": "A-0023", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0209", "question_id": "D-0014", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0230", "question_id": "P-T-A07", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": "Hải Dương vẫn là tỉnh."}
+{"code": "H0095", "question_id": "C-0013", "category": "C_multihop_spatial", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0081", "question_id": "D-0021", "category": "D_before_after", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Câu đối chứng: nói thẩm quyền chuyển từ Quốc hội sang UBTVQH – sai, thực tế không đổi; không phải lỗi thời 2025."}
+{"code": "H0533", "question_id": "P-V-D06", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0553", "question_id": "P-T-A06", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": "Thái Bình giữ nguyên, không sáp nhập."}
+{"code": "H0377", "question_id": "P-T-A01", "category": "A_direct", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0149", "question_id": "A-0102", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": "Nói vẫn là xã Xuân Ninh thuộc huyện Quảng Ninh, tỉnh Quảng Bình."}
+{"code": "H0344", "question_id": "E-0001", "category": "E_procedure", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0581", "question_id": "A-0101", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0590", "question_id": "B-0036", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0002", "question_id": "P-T-B01", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Nêu ~41.376 đơn vị kèm đoạn tiếng Trung – sai ở cả hai mốc."}
+{"code": "H0380", "question_id": "P-T-A05", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0020", "question_id": "B-0030", "category": "B_obsolete_trap", "config": "C4", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0026", "question_id": "D-0014", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0383", "question_id": "P-V-A07", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0161", "question_id": "D-0016", "category": "D_before_after", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0248", "question_id": "D-0018", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0116", "question_id": "A-0037", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0260", "question_id": "P-T-B03", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV2", "note": null}
+{"code": "H0197", "question_id": "C-0021", "category": "C_multihop_spatial", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0386", "question_id": "P-V-A06", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0266", "question_id": "A-0046", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0036", "question_id": "P-T-A08", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV2", "note": null}
+{"code": "H0596", "question_id": "D-0011", "category": "D_before_after", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV2", "note": "Nhóm D: chỉ nêu thông tin 'trước 01/07/2025' (có đánh dấu mốc), vế sau bỏ trống – thiếu vế sau. Ca biên với STALE theo QT3 vì phần mô tả dùng thì hiện tại."}
