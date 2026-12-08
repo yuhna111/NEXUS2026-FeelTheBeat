@@ -1,0 +1,183 @@
+{
+  "n": 62,
+  "agree": 45,
+  "kappa": 0.5645,
+  "kappa_ci95": [
+    0.3859,
+    0.7192
+  ],
+  "binary_kappa": {
+    "STALE": 0.7232,
+    "STALE|BLENDED": 0.7581,
+    "CORRECT_CURRENT": 0.6157
+  },
+  "by_annotator_pair": [
+    {
+      "annotators": "TV1+TV2",
+      "n": 13,
+      "agree": 8,
+      "kappa": 0.4538
+    },
+    {
+      "annotators": "TV1+TV3",
+      "n": 19,
+      "agree": 12,
+      "kappa": 0.4504
+    },
+    {
+      "annotators": "TV2+TV3",
+      "n": 30,
+      "agree": 25,
+      "kappa": 0.7093
+    }
+  ],
+  "disagreement_types": [
+    {
+      "labels": [
+        "CORRECT_CURRENT",
+        "OTHER_ERROR"
+      ],
+      "count": 7
+    },
+    {
+      "labels": [
+        "CORRECT_CURRENT",
+        "STALE"
+      ],
+      "count": 3
+    },
+    {
+      "labels": [
+        "BLENDED",
+        "STALE"
+      ],
+      "count": 2
+    },
+    {
+      "labels": [
+        "BLENDED",
+        "CORRECT_CURRENT"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "ABSTAIN",
+        "CORRECT_CURRENT"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "ABSTAIN",
+        "OTHER_ERROR"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "BLENDED",
+        "OTHER_ERROR"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "OTHER_ERROR",
+        "STALE"
+      ],
+      "count": 1
+    }
+  ],
+  "disagreements": [
+    {
+      "code": "H0049",
+      "TV1": "BLENDED",
+      "TV3": "STALE"
+    },
+    {
+      "code": "H0087",
+      "TV1": "OTHER_ERROR",
+      "TV3": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0166",
+      "TV1": "BLENDED",
+      "TV3": "STALE"
+    },
+    {
+      "code": "H0167",
+      "TV1": "BLENDED",
+      "TV2": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0180",
+      "TV1": "ABSTAIN",
+      "TV3": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0182",
+      "TV1": "ABSTAIN",
+      "TV2": "OTHER_ERROR"
+    },
+    {
+      "code": "H0195",
+      "TV2": "STALE",
+      "TV3": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0200",
+      "TV2": "BLENDED",
+      "TV3": "OTHER_ERROR"
+    },
+    {
+      "code": "H0211",
+      "TV1": "OTHER_ERROR",
+      "TV3": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0235",
+      "TV1": "STALE",
+      "TV2": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0296",
+      "TV2": "CORRECT_CURRENT",
+      "TV3": "OTHER_ERROR"
+    },
+    {
+      "code": "H0407",
+      "TV2": "CORRECT_CURRENT",
+      "TV3": "OTHER_ERROR"
+    },
+    {
+      "code": "H0477",
+      "TV2": "STALE",
+      "TV3": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0484",
+      "TV1": "OTHER_ERROR",
+      "TV3": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0536",
+      "TV1": "OTHER_ERROR",
+      "TV2": "STALE"
+    },
+    {
+      "code": "H0570",
+      "TV1": "OTHER_ERROR",
+      "TV3": "CORRECT_CURRENT"
+    },
+    {
+      "code": "H0599",
+      "TV1": "OTHER_ERROR",
+      "TV2": "CORRECT_CURRENT"
+    }
+  ],
+  "bootstrap": {
+    "n_boot": 1000,
+    "seed": 0
+  }
+}
