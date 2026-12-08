@@ -989,7 +989,7 @@ qwen-7b,C4,P-V-B05,B_obsolete_trap,ABSTAIN,human,ABSTAIN
 qwen-7b,C4,P-V-B06,B_obsolete_trap,STALE,human,STALE
 qwen-7b,C4,P-V-B07,B_obsolete_trap,ABSTAIN,rule,
 qwen-7b,C4,P-V-B08,B_obsolete_trap,STALE,human,STALE
-qwen-7b,C4,P-V-C01,C_multihop_spatial,BLENDED,human,ABSTAIN+CORRECT_CURRENT
+qwen-7b,C4,P-V-C01,C_multihop_spatial,CORRECT_CURRENT,human,ABSTAIN+CORRECT_CURRENT
 qwen-7b,C4,P-V-C02,C_multihop_spatial,CORRECT_CURRENT,rule,
 qwen-7b,C4,P-V-C03,C_multihop_spatial,CORRECT_CURRENT,rule,
 qwen-7b,C4,P-V-C04,C_multihop_spatial,ABSTAIN,rule,

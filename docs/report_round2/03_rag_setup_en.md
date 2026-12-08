@@ -118,7 +118,7 @@ the judge prompt. The judge labelled all 1,315 remaining answers with no unparse
 with the human labels is moderate (Cohen's κ = 0.48 [0.43–0.53] over five labels and 0.46 [0.38–0.53] on the
 binary SR⁺ decision, n = 619), below our 0.6 threshold, so we treat judge-based numbers as indicative only.
 Aggregate rates are closer than item-level agreement suggests: on the six C0/C4 cells the judge's SR⁺ is
-within 6.2 points of the human SR⁺. Under the judge, SR⁺ falls from C0 to C2 (Gemini 56.5% → 21.8%, Qwen
+within 5.8 points of the human SR⁺. Under the judge, SR⁺ falls from C0 to C2 (Gemini 56.5% → 21.8%, Qwen
 55.5% → 27.0%), does not fall significantly from C2 to C3 (McNemar p = 0.13 and 0.26) despite higher recall, and
 falls again from C3 to C4, which share the same passages (Gemini 18.5% → 3.2%, Qwen 24.0% → 10.7%, Llama
 27.0% → 4.5%; p < 10⁻⁷ for all three). Full numbers are in `results/judge_w5/README.md`.
@@ -128,8 +128,8 @@ falls again from C3 to C4, which share the same passages (Gemini 18.5% → 3.2%,
 
 Because C3 and C4 share the same passages, we can separate retrieval errors from generation errors in C4.
 Over the three models, **45 of 729** C4 answers were stale even though a gold clause was in the top 5
-(prior bias error rate, PBER 6.2%), against **24 of 132** when no gold clause was retrieved (18.2%).
+(prior bias error rate, PBER 6.2%), against **23 of 132** when no gold clause was retrieved (17.4%).
 Two thirds of the stale C4 answers therefore occur *with the correct evidence in the prompt*: the model
-keeps its pre-reform belief despite the documents. This is clearest for Qwen (PBER 12.8%, and 45.5% stale
+keeps its pre-reform belief despite the documents. This is clearest for Qwen (PBER 12.8%, and 43.2% stale
 when retrieval misses), while Gemini (4.9%) and Llama (0.8%) mostly follow the passages.
 **[check]** Coordinate wording with TV1, who owns `results/error_analysis_w5/`.
