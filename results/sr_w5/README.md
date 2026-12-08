@@ -7,14 +7,16 @@ Script: `scripts/sr_w5.py` (Claude viết theo yêu cầu TV1). Nhãn = luật t
 R7 (chấp nhận đáp án hai mốc) chưa được cài vào luật tự động `auto_label`. Đã kiểm 38 câu trả lời luật gán STALE/OTHER_ERROR thuộc 19 câu có `gold_answer.current_2026`: không câu nào nêu tình trạng năm 2026, nên số liệu trên không bị ảnh hưởng (TV3, 08/12).
 Khoảng tin cậy 95%: bootstrap 1.000 lần, seed 0.
 
+Chạy lại 08/12 sau PR #34 (`fix/yesno-abstain`): "Không đủ thông tin." ở câu có/không nay là ABSTAIN thay vì CORRECT_CURRENT. 45 câu trả lời C4 do luật chấm đổi nhãn (Gemini 4, Qwen 8, Llama 33). SR, SR⁺, McNemar và κ không đổi; chỉ cột "Trả lời đúng hiện hành" ở C4 giảm (Gemini 64,6 → 63,3%, Qwen 59,1 → 56,5%, Llama 41,6 → 30,8%).
+
 | Mô hình | Cấu hình | SR | SR⁺ (chỉ số chính) | Trả lời đúng hiện hành | Nhãn người / luật |
 |---|---|---|---|---|---|
 | Gemini 3.5 Flash-Lite | C0 | 57,8% (51,6–63,0) | **61,4% (55,5–66,6)** | 17,5% | 114 / 194 |
-| Gemini 3.5 Flash-Lite | C4 | 2,6% (1,0–4,5) | **4,9% (2,6–7,5)** | 64,6% | 105 / 203 |
+| Gemini 3.5 Flash-Lite | C4 | 2,6% (1,0–4,5) | **4,9% (2,6–7,5)** | 63,3% | 105 / 203 |
 | Qwen2.5-7B | C0 | 53,2% (47,4–59,1) | **53,6% (47,7–59,4)** | 16,9% | 114 / 194 |
-| Qwen2.5-7B | C4 | 12,0% (8,4–15,6) | **16,9% (12,7–21,1)** | 59,1% | 153 / 155 |
+| Qwen2.5-7B | C4 | 12,0% (8,4–15,6) | **16,9% (12,7–21,1)** | 56,5% | 153 / 155 |
 | Llama-3.1-8B | C0 | 36,7% (31,5–42,2) | **36,7% (31,5–42,2)** | 13,3% | 88 / 220 |
-| Llama-3.1-8B | C4 | 1,0% (0,0–2,3) | **1,6% (0,3–3,3)** | 41,6% | 45 / 263 |
+| Llama-3.1-8B | C4 | 1,0% (0,0–2,3) | **1,6% (0,3–3,3)** | 30,8% | 45 / 263 |
 
 McNemar chính xác hai phía, SR⁺ C0 so với C4 (cặp theo câu, 308 cặp):
 Gemini 178 câu chỉ lỗi ở C0 / 4 câu chỉ lỗi ở C4, p ≈ 1e-47; Qwen 120 / 7, p ≈ 1e-27; Llama 110 / 2, p ≈ 2e-30.
