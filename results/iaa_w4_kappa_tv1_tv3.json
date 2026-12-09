@@ -33,5 +33,15 @@
   "A_direct": 4,
   "F_rumor": 3,
   "D_before_after": 5
- }
+ },
+ "binary_kappa": {
+  "STALE": 0.5759,
+  "STALE|BLENDED": 0.5494,
+  "CORRECT_CURRENT": 0.68
+ },
+ "binary_kappa_srplus_ci95": [
+  0.3756,
+  0.709
+ ],
+ "binary_kappa_note": "scripts/iaa_w4_binary.py; bootstrap 5000 lần, seed 20261203; nhãn độc lập trước phân xử"
 }
