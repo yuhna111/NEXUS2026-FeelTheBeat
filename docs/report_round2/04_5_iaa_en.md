@@ -7,9 +7,9 @@ outputs/human_w5/cham_tay_w5_key.csv, scripts/sample_kappa_w4.py, docs/guideline
 
 ### 4.5 Inter-Annotator Agreement
 
-When the automatic rules could not decide a label (NEEDS_JUDGE), one of us labelled the answer by hand. We could not see which model or configuration produced the answer. To check how consistent our hand labels are, some answers were labelled by two people, and we measured agreement with Cohen's κ. We did this twice. Week 4 was a test round that we used to improve the guideline. Week 5 covers the labels behind all results in Sections 4.1–4.4. Table 5 shows both rounds.
+When the automatic rules could not decide a label (NEEDS_JUDGE), one of us labelled the answer by hand. We could not see which model or configuration produced the answer. To check how consistent our hand labels are, some answers were labelled by two people, and we measured agreement with Cohen's κ (Cohen, 1960). We did this twice. Week 4 was a test round that we used to improve the guideline. Week 5 covers the labels behind all results in Sections 4.1–4.4. Table 5 shows both rounds.
 
-**Table 5.** Agreement between two annotators, measured on their own labels before any disagreement was resolved. Numbers in brackets are 95% bootstrap intervals (week 4: 5,000 samples; week 5: 1,000 samples).
+**Table 5.** Agreement between two annotators, measured on their own labels before any disagreement was resolved. Numbers in brackets are 95% bootstrap intervals (Efron and Tibshirani, 1993; week 4: 5,000 samples; week 5: 1,000 samples).
 
 | | Week 4 (test round) | Week 5 (used for results) |
 |---|---|---|
