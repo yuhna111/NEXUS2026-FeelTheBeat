@@ -1,38 +1,39 @@
-# 4.5 Inter-Annotator Agreement (TV3)
+<!--
+§4.5 (TV3). Draft 09/12/2026, Claude-assisted; reviewed by Vinh.
+Sources: results/iaa_w4_kappa_tv1_tv3.json (incl. binary_kappa from scripts/iaa_w4_binary.py),
+results/sr_w5/iaa_w5.json, results/sr_w5/README.md, outputs/human_w5/adjudicated_w5.jsonl,
+outputs/human_w5/cham_tay_w5_key.csv, scripts/sample_kappa_w4.py, docs/guideline_v05_proposal.md.
+-->
 
-Draft 09/12/2026. Sources: `results/iaa_w4_kappa_tv1_tv3.json`, `results/sr_w5/iaa_w5.json`, `results/sr_w5/README.md`, `outputs/human_w5/adjudicated_w5.jsonl`, `docs/guideline_v05_proposal.md`.
+### 4.5 Inter-Annotator Agreement
 
----
+When the automatic rules could not decide a label (NEEDS_JUDGE), one of us labelled the answer by hand. We could not see which model or configuration produced the answer. To check how consistent our hand labels are, some answers were labelled by two people, and we measured agreement with Cohen's κ. We did this twice. Week 4 was a test round that we used to improve the guideline. Week 5 covers the labels behind all results in Sections 4.1–4.4. Table 5 shows both rounds.
 
-Every label in Sections 4.1–4.4 that the automatic rules could not assign (NEEDS_JUDGE) was graded by hand by the three authors, blind to model and configuration. We measured agreement between annotators in two rounds.
+**Table 5.** Agreement between two annotators, measured on their own labels before any disagreement was resolved. Numbers in brackets are 95% bootstrap intervals (week 4: 5,000 samples; week 5: 1,000 samples).
 
-**Calibration round (week 4).** TV1 and TV3 independently labelled 100 answers. The answers were sampled, stratified by group A–F, from earlier runs of Gemini and Qwen under C0 and C3 on benchmark v0.3, and labelled under guideline v0.4. The two annotators agreed on 65 of 100 items: κ = 0.462 (95% bootstrap CI 0.34–0.58) over five labels and κ = 0.576 for STALE vs. the rest. The largest group of disagreements (11 of 35) lay on the STALE/OTHER_ERROR boundary. These were mostly wrong answers that matched the pre-reform situation without naming an abolished unit, and group-B refusals that repeated the false premise. These cases led to rules R4–R7 of guideline v0.5 (Appendix A). On the mentor's advice, v0.5 was then frozen *before* the main grading round and was not changed after the week-5 labels were seen. Week-4 labels are not used in any number in Sections 4.1–4.4.
+| | Week 4 (test round) | Week 5 (used for results) |
+|---|---|---|
+| Answers labelled by two people | 100 | 62 |
+| Annotators | TV1, TV3 | three pairs from TV1, TV2, TV3 |
+| Guideline version | v0.4 | v0.5 (frozen) |
+| Same label | 65 / 100 | 45 / 62 |
+| κ, all five labels | 0.462 (0.34–0.58) | **0.564** (0.39–0.72) |
+| κ, SR⁺ (STALE or BLENDED vs. other) | 0.549 (0.38–0.71) | **0.758** |
+| κ, SR (STALE vs. other) | 0.576 | 0.723 |
+| κ, CORRECT_CURRENT vs. other | 0.680 | 0.616 |
 
-**Main grading round (week 5).** The 619 NEEDS_JUDGE answers from the reported runs (3 models × C0/C4) were split among the three annotators under guideline v0.5. A random 10% (62 answers) was given to two different annotators. Annotators did not know which items were double-graded. Table 5 reports agreement on these 62 items, computed on the independent labels before adjudication.
+**Week 4 (test round).** TV1 and TV3 each labelled the same 100 answers. These answers came from older runs of Gemini and Qwen (C0 and C3, benchmark v0.3). We took a fixed number of answers from each group A–F and left out the 30 pilot questions. They disagreed on 35 answers. The most common case (11 answers) was STALE vs. OTHER_ERROR, usually a wrong answer that matched the old map without naming an old unit. Another 3 were ABSTAIN vs. STALE: group-B answers that refused to answer but still talked about the abolished district as if it existed. We added rules R4–R7 to the guideline (v0.5, Appendix A) to handle these cases. Version v0.5 also makes SR⁺ the main metric, so an answer with any outdated claim counts as stale. Following our mentor's advice, we froze v0.5 before the week-5 labelling and did not change it after seeing the week-5 labels. Week-4 labels are not used in any result in Sections 4.1–4.4.
 
-**Table 5.** Agreement on the 62 double-graded answers, week 5 (bootstrap 1,000 resamples, seed 0).
+**Week 5 (used for results).** There were 619 NEEDS_JUDGE answers from the three models under C0 and C4, and we split them among the three of us. We randomly picked 10% of them (62 answers) to be labelled by two people. Annotators did not know which answers were shared. Agreement on all five labels is moderate (κ = 0.564). Agreement on SR⁺, our main metric, is higher (κ = 0.758): we agree more often on *whether* an answer contains outdated information than on its exact label. Of the 17 disagreements:
 
-| Measure | n | Agreed | κ |
-|---|---|---|---|
-| Five labels | 62 | 45 | **0.564** (95% CI 0.39–0.72) |
-| Binary SR⁺: STALE ∪ BLENDED vs. rest | 62 | | **0.758** |
-| Binary SR: STALE vs. rest | 62 | | 0.723 |
-| Binary: CORRECT_CURRENT vs. rest | 62 | | 0.616 |
-| Pair TV1 + TV2 | 13 | 8 | 0.454 |
-| Pair TV1 + TV3 | 19 | 12 | 0.450 |
-| Pair TV2 + TV3 | 30 | 25 | 0.709 |
+- **9 do not change SR or SR⁺.** Seven are CORRECT_CURRENT vs. OTHER_ERROR, one is ABSTAIN vs. CORRECT_CURRENT and one is ABSTAIN vs. OTHER_ERROR.
+- **2 change SR but not SR⁺.** Both are BLENDED vs. STALE.
+- **6 change SR⁺.** Three are CORRECT_CURRENT vs. STALE, and one each is BLENDED vs. CORRECT_CURRENT, BLENDED vs. OTHER_ERROR and OTHER_ERROR vs. STALE.
 
-Agreement is higher on the question that drives our main metric, whether an answer contains any obsolete claim (binary SR⁺ κ = 0.758), than on the full five-label scheme. The 17 disagreements break down as follows:
-- **9 do not change SR or SR⁺.** The largest type is CORRECT_CURRENT vs. OTHER_ERROR (7 items); the other two are ABSTAIN vs. CORRECT_CURRENT and ABSTAIN vs. OTHER_ERROR.
-- **2 change SR but not SR⁺** (BLENDED vs. STALE).
-- **6 change SR⁺:** CORRECT_CURRENT vs. STALE (3), BLENDED vs. CORRECT_CURRENT (1), BLENDED vs. OTHER_ERROR (1) and OTHER_ERROR vs. STALE (1).
+For each pair of annotators, κ is 0.454 for TV1 + TV2 (13 answers), 0.450 for TV1 + TV3 (19 answers) and 0.709 for TV2 + TV3 (30 answers). These groups are small, so we do not treat the gaps as real differences between people.
 
-The per-pair values range from 0.45 to 0.71, but each rests on only 13–30 items, so we do not read the difference as a difference between annotators.
+The two rounds use different answers, models, annotator pairs and guideline versions. So Table 5 does not show that our agreement "improved" from week 4 to week 5. Week 4 showed us where the guideline was unclear. Week 5 is the agreement that applies to our results.
 
-The double-graded sample was drawn at random from all NEEDS_JUDGE answers, so it follows their mix rather than the benchmark's. It contains 20 group-D and 19 group-A answers but only one from group F, and only 7 of the 62 answers come from Llama.
+**Resolving disagreements.** On 08/12, TV1 decided the final label for each of the 17 disagreements and wrote down a reason for each one. The whole team then checked and agreed with these decisions. TV1 had labelled 12 of these 17 answers, but the final label is TV1's own label in only 3 of the 12. In 8 it is the other person's label, and in 1 it is neither. Over all 17 answers, three final labels are different from both original labels (H0167, H0200, H0477). One answer (H0180) was first given BLENDED, but the team changed it to CORRECT_CURRENT: its main point is correct, and its one mistake about history does not claim that the old situation still holds. These 17 answers have very little effect on the results. Before they were resolved, the gap between the lowest and highest possible values of the reported rates was at most 0.65 percentage points.
 
-The two rounds are not directly comparable: they differ in items, annotator pairs and guideline version. We therefore report week 4 as calibration and week 5 as the agreement for the reported numbers, not as an improvement from 0.46 to 0.56. [TODO_VERIFY: binary SR⁺ κ for week 4 = 0.549, computed 09/12 from `outputs/iaa_w4/tv{1,3}_labels_100.jsonl`; it is not yet in `results/`. Add it to `results/iaa_w4_kappa_tv1_tv3.json` with a script before the freeze, or delete this note.]
-
-**Adjudication.** TV1 adjudicated all 17 disagreements on 08/12 and wrote a reason for each item (`outputs/human_w5/adjudicated_w5.jsonl`). The whole team then reviewed and confirmed them the same day. TV1 was one of the two original annotators on 12 of the 17 items. In only 3 of these 12 does the final label match TV1's own label; 8 follow the other annotator and 1 differs from both. Overall, 3 of the 17 final labels differ from both original labels (H0167, H0200, H0477). One item (H0180) was first adjudicated as BLENDED; the team changed it to CORRECT_CURRENT because the main claim is correct and the inaccurate historical remark does not assert a pre-reform state. The adjudication cannot change our conclusions: before it, the gap between the lower and upper bounds that these 17 items left on the reported rates was at most 0.65 percentage points (`results/sr_w5/README.md`).
-
-**Limitations.** The annotators are the authors, and one of them also adjudicated. Five-label agreement is moderate (κ = 0.56), mainly because of the CORRECT_CURRENT/OTHER_ERROR boundary, which does not enter SR or SR⁺. The agreement sample is 62 items, so the interval is wide (0.39–0.72).
+**Limitations.** The annotators are also the authors, and one of us both labelled answers and made the final decisions. The shared sample is small (62 answers, so the five-label interval is wide: 0.39–0.72). It was drawn at random from the NEEDS_JUDGE answers, so its mix of groups and models is not balanced. It has 20 answers from group D and 19 from group A but only 1 from group F, and only 7 of the 62 answers come from Llama. We discuss these points again in Section 6.
