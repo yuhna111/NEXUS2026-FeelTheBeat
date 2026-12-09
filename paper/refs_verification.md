@@ -28,3 +28,23 @@ Trên arXiv đã có bài **ViAdminShift** (arXiv:2611.03171, nộp ngày 03/11/
 
 - `bibtex` (style `plain`, `\citation{*}`) chạy không lỗi, ra 14 mục: 13 bài đã xác minh và ViAdminShift (chạy lại ngày 23/11 sau khi TV1 xác nhận mục 13).
 - Cite key theo dạng `họ + năm + từ khoá`, viết thường. Tên riêng và từ viết tắt trong `title` được bọc ngoặc nhọn: `{RAGAs}`, `{ARES}`, `{LLMs}`, `{NLP}`, `{Vietnamese}`.
+
+## Bổ sung 09/12/2026: phương pháp thống kê và hệ thống RAG (9 mục)
+
+TV3 đối chiếu ngày 09/12/2026 cho báo cáo vòng 2 (§3, §4). Lý do bổ sung: §3 và §4 dùng Cohen's κ, bootstrap, McNemar, BM25, RRF, BGE-M3, bge-reranker-v2-m3, vLLM và AWQ nhưng `refs.bib` chưa có các mục này. Danh mục định dạng ACL ở `docs/report_round2/06_references_en.md`.
+
+| STT | Cite key | Tài liệu | Trạng thái | Sai lệch / ghi chú | Nguồn đã đối chiếu |
+|---|---|---|---|---|---|
+| 14 | `cohen1960kappa` | Cohen, A Coefficient of Agreement for Nominal Scales | Khớp | *Educational and Psychological Measurement* 20(1), trang 37–46, 1960, DOI 10.1177/001316446002000104. | https://doi.org/10.1177/001316446002000104 · Scilit (SAGE) |
+| 15 | `mcnemar1947note` | McNemar, Note on the Sampling Error of the Difference between Correlated Proportions or Percentages | Khớp | *Psychometrika* 12(2), trang 153–157, 1947, DOI 10.1007/BF02295996. | https://link.springer.com/doi/10.1007/BF02295996 · PubMed 20254758 |
+| 16 | `efron1993bootstrap` | Efron & Tibshirani, An Introduction to the Bootstrap | Khớp | Chapman & Hall, New York, 1993; Monographs on Statistics and Applied Probability, vol. 57; ISBN 9780412042317. DOI 10.1201/9780429246593 là của bản điện tử Chapman and Hall/CRC (một số nơi ghi năm 1994), nên bib trích bản in 1993 và **không ghi DOI** để tránh lệch năm. | Thư mục thư viện (ECU, TAMU) · https://www.routledge.com/An-Introduction-to-the-Bootstrap/Efron-Tibshirani/p/book/9780412042317 |
+| 17 | `robertson2009bm25` | Robertson & Zaragoza, The Probabilistic Relevance Framework: BM25 and Beyond | Khớp | *Foundations and Trends in Information Retrieval* 3(4), trang 333–389, 2009, DOI 10.1561/1500000019. | https://nowpublishers.com/article/Details/INR-019 · dblp `journals/ftir/RobertsonZ09` |
+| 18 | `cormack2009rrf` | Cormack, Clarke & Büttcher, Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods | Khớp | SIGIR 2009, trang 758–759, ACM, Boston, DOI 10.1145/1571941.1572114. Một số nơi viết "Buettcher"; bib theo bản PDF tác giả và dblp ("Büttcher"). | https://research.google/pubs/pub36196/ · https://ir.webis.de/anthology/2009.sigirconf_conference-2009.146/ |
+| 19 | `chen2024bgem3` | Chen et al., M3-Embedding (BGE-M3) | Khớp | Findings of ACL 2024, trang 2318–2335, DOI 10.18653/v1/2024.findings-acl.137, 6 tác giả. Tên tác giả đầu: ACL Anthology ghi "Jianlyu", arXiv ghi "Jianlv"; bib theo ACL Anthology. | https://aclanthology.org/2024.findings-acl.137/ |
+| 20 | `baai2024bgererankerv2m3` | BAAI, bge-reranker-v2-m3 (model card) | Khớp (model card) | Không có bài báo riêng cho reranker. Model card liệt kê hai bài ở mục Citation (arXiv 2312.15503 và 2402.03216) nhưng không chỉ định bài nào cho reranker, nên trích model card và nêu reranker dựng trên BGE-M3. Năm 2024 theo lịch sử commit đầu tiên (03/2024). | https://huggingface.co/BAAI/bge-reranker-v2-m3 |
+| 21 | `kwon2023vllm` | Kwon et al., Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM) | Khớp | SOSP '23, Koblenz, trang 611–626, DOI 10.1145/3600006.3613165, 9 tác giả. Không mở được ACM DL (lỗi truy cập), số trang đối chiếu qua dblp. | https://dblp.org/rec/conf/sosp/KwonLZ0ZY0ZS23.html · https://arxiv.org/abs/2309.06180 |
+| 22 | `lin2024awq` | Lin et al., AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration | Khớp | MLSys 2024 (Proceedings of Machine Learning and Systems 6), trang 87–100, 10 tác giả. Tiêu đề bản kỷ yếu có "On-Device", khác bản arXiv v1–v2; bib theo kỷ yếu. | https://proceedings.mlsys.org/paper_files/paper/2024/hash/42a452cbafa9dd64e9ba4aa95cc1ef21-Abstract-Conference.html |
+
+Chưa đưa vào: báo cáo kỹ thuật của Qwen2.5, Llama 3.1 và model card Gemini. §3.5 hiện chỉ nêu tên mô hình và model card, TV2 không yêu cầu trích; nếu cần thì đối chiếu trước khi thêm.
+
+`bibtex` (style `plain`, `\nocite{*}`) chạy lại ngày 09/12/2026: 23 mục, không lỗi.
