@@ -1,9 +1,10 @@
-# 3. RAG System and Experimental Setup (draft, TV2, 08/12/2026)
+# 3. RAG System and Experimental Setup (draft v2, TV2, 09/12/2026)
 
-> Draft for the Round 2 progress report. Numbers are taken from the repository at the date above
-> (`configs/`, `results/retrieval_w3/`, `results/error_analysis_w5/`, `results/sr_w5/`); check them again
-> before submission. Citations (BGE-M3, bge-reranker, BM25, RRF, vLLM, AWQ) to be added from `refs.bib` by TV3.
-> Items marked **[check]** need a decision or a second look before the final version.
+> Draft for the Round 2 progress report, restructured to the agreed outline (`00_outline_en.md`):
+> the failure analysis moved to §4.4 (`04_4_failure_analysis_material_en.md`), and the LLM-judge numbers moved to
+> Appendix B (`appendix_b_llm_judge_en.md`). Numbers come from `main` (`configs/`, `results/index/`,
+> `results/retrieval_w3/`, `results/error_analysis_w5/`). Citations (BGE-M3, bge-reranker, BM25, RRF, vLLM, AWQ)
+> to be added from `refs.bib` by TV3.
 
 ## 3.1 Overview
 
@@ -19,9 +20,10 @@ sees exactly the same passages, and generation can be repeated without touching 
 texts: one chunk per clause (*khoản*), prefixed with its article heading (`Điều N. <title>`), or one chunk per
 article when the article has no clauses. This gives **3,891 chunks** whose identifiers
 (`<doc>#D<article>.K<clause>`) match the gold clause ids of the benchmark, so retrieval can be scored
-against the gold evidence directly. **[check]** Section 2 counts 3,888 clauses; the 3 extra chunks come from
-clause ids that occur twice because a resolution quotes another law (kept as separate points, see
-`rag/retriever.py`). *Fixed chunking* (512-token windows, 64-token overlap) gives 413 chunks and is used only
+against the gold evidence directly. The count differs slightly from the 3,888 clauses of Section 2 because the
+chunker works on the raw text: each of the 4 articles without clauses becomes one chunk, and 5 clause identifiers
+repeat where an article of NQ 203/2025/QH15 (Art. 1) or Law 72/2025/QH15 (Art. 30) amends or quotes another text,
+so its clause numbering restarts. *Fixed chunking* (512-token windows, 64-token overlap) gives 413 chunks and is used only
 as a baseline in the retrieval study (C1 was not carried into generation). No chunk exceeds the
 1,024-token embedding limit.
 
@@ -67,8 +69,7 @@ top 5; MRR over the same list). On the 61 pilot questions with gold clauses in t
 
 Legal chunking beats fixed windows for every retriever, and re-ranking is what makes the hybrid useful:
 plain RRF is below dense retrieval on legal chunks, as BM25 ranks are much weaker (0.557) and RRF gives them
-equal weight. **[check]** A plausible cause is that many clauses share the same place names; not yet verified
-item by item. A fixed chunk counts as a hit when it covers at least half of a gold clause.
+equal weight. A fixed chunk counts as a hit when it covers at least half of a gold clause.
 
 On the full benchmark (287 of 308 questions have gold clauses), Recall@5 is **0.697 for C2** and
 **0.847 for C3/C4**; all gold clauses are retrieved for 61.7% and 74.6% of questions respectively.
@@ -100,36 +101,27 @@ and regenerated (14 questions, 28/11/2026).
 **Run-to-run variation.** We repeated Qwen on the 80 pilot questions three times at temperature 0 (run 1 without a seed, runs 2 and 3 with seeds 2 and 3).
 Runs 2 and 3 matched run 1 on 74–80 of 80 answers per configuration, so repeated runs at temperature 0 say
 little about variance; Gemini repeats were skipped because of the free-tier quota (500 calls/day).
-**[check]** Whether to add a temperature-0.7 subset for variance, as in the proposal, or report this as a limitation.
+We therefore report a single run per configuration and discuss this in Section 6.
 
 ## 3.6 Scoring
 
 Each answer receives one of five labels (CORRECT_CURRENT, STALE, BLENDED, OTHER_ERROR, ABSTAIN) under
-guideline v0.5 (Section **[5]**). A rule-based scorer labels answers that name only current or only
-pre-reform units; the remaining 619 answers of C0 and C4 were labelled blind by the three authors (model and
-configuration hidden, order shuffled), with 62 answers labelled twice to measure agreement. The main metric is
-SR⁺, the share of answers labelled STALE or BLENDED, reported with 95% bootstrap intervals (1,000 resamples)
-and McNemar's exact test for C0 against C4 (Section **[6]**, Results).
+guideline v0.5 (Appendix A), which was frozen before the week-5 labels were collected. Labelling has two stages.
 
-C2 and C3 are not covered by human labels. For these configurations we report SR⁺ with an LLM judge
-(Mistral-Nemo-12B-Instruct, AWQ, chosen outside every evaluated model family) as a secondary result, together
-with the judge's agreement with the human labels on the C0 and C4 answers, which were never used to tune
-the judge prompt. The judge labelled all 1,315 remaining answers with no unparseable output. Its agreement
-with the human labels is moderate (Cohen's κ = 0.48 [0.43–0.53] over five labels and 0.45 [0.38–0.53] on the
-binary SR⁺ decision, n = 619), below our 0.6 threshold, so we treat judge-based numbers as indicative only.
-Aggregate rates are closer than item-level agreement suggests: on the six C0/C4 cells the judge's SR⁺ is
-within 5.8 points of the human SR⁺. Under the judge, SR⁺ falls from C0 to C2 (Gemini 56.5% → 21.8%, Qwen
-55.5% → 27.0%), does not fall significantly from C2 to C3 (McNemar p = 0.13 and 0.26) despite higher recall, and
-falls again from C3 to C4, which share the same passages (Gemini 18.5% → 3.2%, Qwen 24.0% → 10.7%, Llama
-27.0% → 4.5%; p < 10⁻⁷ for all three). Full numbers are in `results/judge_w5/README.md`.
-**[check]** Whether to put the C2/C3 judge table in Results as a secondary table or in the appendix.
+1. **Rules.** A rule-based scorer first looks for the pre-reform and current unit names linked to the question.
+   An answer that names only pre-reform units is STALE; an answer that names both is left for a human, since it may
+   be BLENDED. Otherwise the answer is compared with the gold answer by type (unit names, numbers, yes/no
+   polarity, premise rejection, dates): a match is CORRECT_CURRENT, a refusal is ABSTAIN, a clear mismatch is
+   OTHER_ERROR. Every case the rules cannot decide is marked NEEDS_JUDGE.
+2. **Hand grading.** All NEEDS_JUDGE answers of C0 and C4 (619 answers) were labelled by the three authors,
+   blind to model and configuration and in shuffled order. 62 answers were labelled by two authors to measure
+   agreement (Section 4.5); disagreements were adjudicated with written reasons.
 
-## 3.7 Failure analysis by retrieval outcome
+The main metric is **SR⁺**, the share of answers labelled STALE or BLENDED; we also report SR (STALE only) and
+the correct-current rate. All rates use 95% bootstrap intervals (1,000 resamples), and C0 is compared with C4 by
+McNemar's exact test on paired answers.
 
-Because C3 and C4 share the same passages, we can separate retrieval errors from generation errors in C4.
-Over the three models, **45 of 729** C4 answers were stale even though a gold clause was in the top 5
-(prior bias error rate, PBER 6.2%), against **23 of 132** when no gold clause was retrieved (17.4%).
-Two thirds of the stale C4 answers therefore occur *with the correct evidence in the prompt*: the model
-keeps its pre-reform belief despite the documents. This is clearest for Qwen (PBER 12.8%, and 43.2% stale
-when retrieval misses), while Gemini (4.9%) and Llama (0.8%) mostly follow the passages.
-**[check]** Coordinate wording with TV1, who owns `results/error_analysis_w5/`.
+C2 and C3 were not graded by hand. For these two configurations an LLM judge (Mistral-Nemo-12B-Instruct, AWQ,
+chosen outside every evaluated model family, prompt fixed in week 4) labelled the NEEDS_JUDGE answers. Its
+agreement with the human labels on C0 and C4 stayed below our threshold of κ = 0.6, so judge-based numbers are
+not used in the main results; they are reported in Appendix B.
