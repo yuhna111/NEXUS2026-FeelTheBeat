@@ -22,7 +22,7 @@ TV3 đối chiếu ngày 22/11/2026. Kết quả ghi vào `paper/refs.bib`.
 
 ## Phát hiện ngoài danh mục: ảnh hưởng tới tính mới của đề tài
 
-Trên arXiv đã có bài **ViAdminShift** (arXiv:2611.03171, nộp ngày 03/11/2026). Đây là benchmark tiếng Việt xây từ chính đợt sắp xếp ĐVHC 2025, có thử nhiều LLM, có cả phần truy xuất (RAG) và đo tỷ lệ câu trả lời lỗi thời. Vì vậy **không được viết "đầu tiên"** trong bài. Mục 3 phải định vị lại so với bài này (khác biệt có thể nêu: căn cứ là văn bản pháp luật cấp Điều–Khoản, nhãn `BLENDED`, tách Recall@k với PBER, câu bẫy cấp huyện). Mình đã thêm bài này vào bib (`phan2026viadminshift`). Thứ tự họ/tên tác giả chưa chắc nên ghi `TODO_VERIFY`. Nhóm cần đọc toàn văn trước khi so sánh.
+Trên arXiv đã có bài **ViAdminShift** (arXiv:2611.03171, nộp ngày 03/11/2026). Đây là benchmark tiếng Việt xây từ chính đợt sắp xếp ĐVHC 2025, có thử nhiều LLM, có cả phần truy xuất (RAG) và đo tỷ lệ câu trả lời lỗi thời. Vì vậy **không được viết "đầu tiên"** trong bài. Mục 3 phải định vị lại so với bài này (khác biệt có thể nêu: căn cứ là văn bản pháp luật cấp Điều–Khoản, nhãn `BLENDED`, tách Recall@k với PBER, câu bẫy cấp huyện). Mình đã thêm bài này vào bib (`phan2026viadminshift`). Tên tác giả: arXiv ghi "Phan Binh Nguyen Lam, Nguyen Thai Anh"; trang đầu bài không ghi thêm tên có dấu hay chi tiết nào khác. Chốt ngày 09/12/2026 (TV3): giữ đúng như arXiv, không thêm dấu; hiểu theo thứ tự kiểu Việt (họ trước), trích trong bài là "Phan and Nguyen (2026)". Chưa có nơi công bố chính thức (chỉ có arXiv v1). Nhóm cần đọc toàn văn trước khi so sánh.
 
 ## Kiểm tra file
 
