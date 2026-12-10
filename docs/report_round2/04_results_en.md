@@ -1,10 +1,9 @@
-# 4. Results (draft §4.1–4.4 by Claude for TV3, 10/12/2026)
+# 4. Results
 
-> Draft written by Claude from the frozen files on `main`, at TV1's request, for TV3 to edit and rewrite.
-> All labels are rule labels plus adjudicated human labels; no AI labels.
-> Sources: `results/sr_w5/README.md` (Table 1, McNemar), `results/sr_w5/breakdown.md` (groups, label mix, controls, H1),
-> `results/error_analysis_w5/README.md` and `04_4_failure_analysis_material_en.md` (Table 2), `slide_assets_w5.md` (examples).
-> **[check]** marks points the team should decide at the 11/12 meeting. §4.5 is in `04_5_iaa_en.md`.
+<!-- Draft by Claude at TV1's request (10/12/2026), checked against the frozen files on 10/12. All labels are rule labels
+plus adjudicated human labels; no AI labels. Sources: results/sr_w5/README.md (Table 1, McNemar), results/sr_w5/breakdown.md
+(groups, label mix, controls, H1), results/error_analysis_w5/README.md and 04_4_failure_analysis_material_en.md (Table 2),
+slide_assets_w5.md (examples). §4.5 is in 04_5_iaa_en.md. Wording decisions: docs/report_round2/decisions_1012.md. -->
 
 We report results for the three models under C0 (no retrieval) and C4 (article-level hybrid RAG with the
 date-aware prompt) on all 308 questions. Every answer has a label: 1,229 of the 1,848 answers were labelled by the
@@ -52,7 +51,7 @@ province-level ones (H1). The data do not support this. Among C0 trap questions,
 73.1% for provinces with Gemini (Fisher p = 0.25), 52.0% and 80.8% with Qwen (p = 0.001, the opposite direction),
 and 22.7% and 19.2% with Llama (p = 0.67). The difference is in what happens instead of staleness: commune
 questions get far more OTHER_ERROR answers (Qwen 32/75 vs. 8/52), meaning the models often do not know the commune
-at all, so they cannot give an outdated answer either. **[check]** Report H1 as not supported, with this explanation.
+at all, so they cannot give an outdated answer either. H1 is therefore not supported.
 
 ## 4.2 What kinds of errors occur? (RQ2)
 
@@ -77,8 +76,8 @@ and use SR⁺ as the main metric.
 **Obsolete premises are rarely rejected.** Group B questions presuppose a unit that no longer exists (for example,
 "Who is the chairman of the People's Committee of district X?"). Under C0, 45, 35 and 45 of the 59 B answers
 (Gemini, Qwen, Llama) are outdated: the model answers as if the district still existed instead of pointing out
-that the district level was abolished. **[check]** Wording: these are SR⁺ counts on group B, not a separate
-"premise accepted" label.
+that the district level was abolished. (These are SR⁺ counts on group B; we did not use a separate
+"premise accepted" label.)
 
 **Rumours (group F, exploratory).** On the 17 officially denied claims, outdated answers are rare under C0
 (3, 5 and 1). Most errors there are OTHER_ERROR, where the model neither confirms the official denial nor gives the
@@ -93,7 +92,7 @@ on review they are refusals and were relabelled ABSTAIN on 10/12, see `results/s
 
 Figure 1 (`figures/sr_plus_c0_vs_rag_en.png`) shows SR⁺ under C0 and C4. Retrieval with the date-aware prompt
 reduces SR⁺ for all three models: Gemini from 61.4% to 4.9%, Qwen from 53.6% to 16.6%, and Llama from 35.7% to 1.6%.
-The 95% intervals do not overlap for any model. The paired McNemar test on the 308 questions confirms this.
+The 95% intervals do not overlap for any model. The paired McNemar test (McNemar, 1947) on the 308 questions confirms this.
 The number of questions stale only under C0, against those stale only under C4, is 178 vs. 4 for Gemini
 (p ≈ 10⁻⁴⁷), 121 vs. 7 for Qwen (p ≈ 10⁻²⁷) and 107 vs. 2 for Llama (p ≈ 10⁻²⁹).
 Hypothesis H2 is supported. The correct rate rises from 13–18% to 31–63%.
@@ -144,10 +143,3 @@ states the same fact. Counting it, B recall would be 38/57, so gold-clause recal
 error is the model's prior: two thirds of the remaining outdated answers occur with the right evidence in context.
 This is concentrated in one model (Qwen) and one question type (obsolete premises).
 
----
-
-### Notes for TV3 (delete before submission)
-- Check every number against the source files listed at the top; they win if anything differs.
-- Decide at the 11/12 meeting: H1 wording (§4.1), "premise accepted" wording (§4.2), whether to keep Table 1c in
-  the main text or move it to an appendix.
-- Rewrite in your own words. If you keep Claude's wording, say so in the Research Log (AI use disclosure).
