@@ -13,13 +13,15 @@ Khoảng tin cậy 95%: bootstrap 1.000 lần, seed 0.
 | Gemini 3.5 Flash-Lite | C4 | 2,6% (1,0–4,5) | **4,9% (2,6–7,5)** | 63,3% | 105 / 203 |
 | Qwen2.5-7B | C0 | 53,2% (47,4–59,1) | **53,6% (47,7–59,4)** | 16,9% | 114 / 194 |
 | Qwen2.5-7B | C4 | 12,0% (8,4–15,6) | **16,6% (12,7–20,8)** | 56,8% | 153 / 155 |
-| Llama-3.1-8B | C0 | 36,7% (31,5–42,2) | **36,7% (31,5–42,2)** | 13,3% | 88 / 220 |
+| Llama-3.1-8B | C0 | 35,7% (30,5–41,2) | **35,7% (30,5–41,2)** | 13,3% | 88 / 220 |
 | Llama-3.1-8B | C4 | 1,0% (0,0–2,3) | **1,6% (0,3–3,3)** | 30,8% | 45 / 263 |
 
 Cột "Trả lời đúng hiện hành" tính lại 08/12 sau bản sửa `fix/yesno-abstain` (PR #34: câu "Không đủ thông tin." ở câu có/không không còn bị chấm đúng); SR, SR⁺ không đổi.
 
 McNemar chính xác hai phía, SR⁺ C0 so với C4 (cặp theo câu, 308 cặp):
-Gemini 178 câu chỉ lỗi ở C0 / 4 câu chỉ lỗi ở C4, p ≈ 1e-47; Qwen 121 / 7, p ≈ 6e-28; Llama 110 / 2, p ≈ 2e-30.
+Gemini 178 câu chỉ lỗi ở C0 / 4 câu chỉ lỗi ở C4, p ≈ 1e-47; Qwen 121 / 7, p ≈ 6e-28; Llama 107 / 2, p ≈ 2e-29.
+
+Ngày 10/12, TV1 tự sửa 3 nhãn của mình (H0280, H0286, H0382; Llama C0, câu đối chứng B-0037, B-0038, B-0041) từ STALE sang ABSTAIN khi đọc lại: câu trả lời là từ chối, không nêu đơn vị cũ, xã vẫn tồn tại nên R6 không áp dụng. Việc sửa diễn ra trước khi đóng băng 11/12 nhưng sau khi đã thấy kết quả; nhãn gốc giữ trong `label_original` của `outputs/human_w5/labels/TV1.jsonl`. Ba câu này không thuộc phần chấm chồng nên κ không đổi.
 
 
 Lưu ý khi đọc: Llama có SR thấp ở C0 nhưng tỷ lệ đúng cũng thấp nhất (13%); phần còn lại chủ yếu là OTHER_ERROR và ABSTAIN, không phải "ít lỗi thời hơn" theo nghĩa hiểu biết tốt hơn.

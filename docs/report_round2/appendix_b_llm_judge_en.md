@@ -14,8 +14,8 @@ It labelled all 1,315 such answers (619 in C0/C4, 696 in C2/C3) with no unparsea
 
 | Subset | n | κ, 5 labels [95% CI] | κ, binary SR⁺ [95% CI] |
 |---|---|---|---|
-| All | 619 | 0.48 [0.43–0.53] | 0.45 [0.38–0.53] |
-| C0 | 316 | 0.50 [0.43–0.57] | 0.51 [0.42–0.60] |
+| All | 619 | 0.49 [0.44–0.54] | 0.46 [0.38–0.53] |
+| C0 | 316 | 0.51 [0.44–0.58] | 0.53 [0.44–0.61] |
 | C4 | 303 | 0.29 [0.22–0.37] | 0.12 [−0.01–0.25] |
 
 Agreement is below our κ = 0.6 threshold, as in the week-4 calibration (κ = 0.53 on 90 items), so these numbers are

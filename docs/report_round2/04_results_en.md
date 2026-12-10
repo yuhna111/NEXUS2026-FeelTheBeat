@@ -21,13 +21,13 @@ Confidence intervals are 95% bootstrap intervals over questions (1,000 resamples
 | | C4 | 2.6% [1.0–4.5] | **4.9%** [2.6–7.5] | 63.3% |
 | Qwen2.5-7B | C0 | 53.2% [47.4–59.1] | **53.6%** [47.7–59.4] | 16.9% |
 | | C4 | 12.0% [8.4–15.6] | **16.6%** [12.7–20.8] | 56.8% |
-| Llama-3.1-8B | C0 | 36.7% [31.5–42.2] | **36.7%** [31.5–42.2] | 13.3% |
+| Llama-3.1-8B | C0 | 35.7% [30.5–41.2] | **35.7%** [30.5–41.2] | 13.3% |
 | | C4 | 1.0% [0.0–2.3] | **1.6%** [0.3–3.3] | 30.8% |
 
 Without retrieval, staleness is the most common outcome for Gemini and Qwen: 61.4% and 53.6% of their answers
 describe the map before 1 July 2025, while fewer than one answer in five is correct. Llama has the lowest SR⁺
-(36.7%), but this does not mean it knows more. It also has the lowest correct rate (13.3%), and most of its other
-answers are wrong in other ways (126 OTHER_ERROR) or refusals (28 ABSTAIN). A model that knows little about
+(35.7%), but this does not mean it knows more. It also has the lowest correct rate (13.3%), and most of its other
+answers are wrong in other ways (126 OTHER_ERROR) or refusals (31 ABSTAIN). A model that knows little about
 Vietnamese local units has fewer pre-reform facts to repeat.
 
 Staleness is high in every main group (A–D) and lower in the procedure (E) and rumour (F) groups, which are small
@@ -41,7 +41,7 @@ itself uses "special zone", a unit type that exists only after the reform.
 | Group | n | Gemini C0 → C4 | Qwen C0 → C4 | Llama C0 → C4 |
 |---|---|---|---|---|
 | A. Direct lookup | 152 | 93 → 2 | 89 → 12 | 33 → 0 |
-| B. Obsolete-premise trap | 59 | 45 → 4 | 35 → 27 | 48 → 2 |
+| B. Obsolete-premise trap | 59 | 45 → 4 | 35 → 27 | 45 → 2 |
 | C. Multi-hop spatial | 33 | 21 → 2 | 20 → 6 | 17 → 0 |
 | D. Before/after | 29 | 21 → 2 | 13 → 2 | 13 → 2 |
 | E. Procedure (exploratory) | 18 | 6 → 4 | 3 → 3 | 1 → 1 |
@@ -64,7 +64,7 @@ at all, so they cannot give an outdated answer either. **[check]** Report H1 as 
 | Gemini | C4 | 195 | 8 | 7 | 34 | 64 |
 | Qwen | C0 | 52 | 164 | 1 | 77 | 14 |
 | Qwen | C4 | 175 | 37 | 14 | 28 | 54 |
-| Llama | C0 | 41 | 113 | 0 | 126 | 28 |
+| Llama | C0 | 41 | 110 | 0 | 126 | 31 |
 | Llama | C4 | 95 | 3 | 2 | 14 | 194 |
 
 **Pure staleness dominates without retrieval; blending appears with it.** Under C0, almost all outdated answers are
@@ -75,7 +75,7 @@ correct/incorrect scorer would count some of these answers as correct. This is w
 and use SR⁺ as the main metric.
 
 **Obsolete premises are rarely rejected.** Group B questions presuppose a unit that no longer exists (for example,
-"Who is the chairman of the People's Committee of district X?"). Under C0, 45, 35 and 48 of the 59 B answers
+"Who is the chairman of the People's Committee of district X?"). Under C0, 45, 35 and 45 of the 59 B answers
 (Gemini, Qwen, Llama) are outdated: the model answers as if the district still existed instead of pointing out
 that the district level was abolished. **[check]** Wording: these are SR⁺ counts on group B, not a separate
 "premise accepted" label.
@@ -86,16 +86,16 @@ pre-reform state. With 17 items we do not draw conclusions from this group.
 
 **Controls.** On the 28 control questions, where the answer did not change, Gemini and Qwen answer 20 and 23
 correctly under C0. Under C4, more control questions are refused (3, 8 and 26 ABSTAIN), so the temporal prompt makes
-the models more cautious even when nothing changed. **[check]** Llama C0 has 3 STALE labels on control items; TV3
-to look at these 3 before the final version.
+the models more cautious even when nothing changed. (Three Llama C0 control answers were first labelled STALE;
+on review they are refusals and were relabelled ABSTAIN on 10/12, see `results/sr_w5/README.md`.)
 
 ## 4.3 Does RAG reduce staleness? (RQ3)
 
 Figure 1 (`figures/sr_plus_c0_vs_rag_en.png`) shows SR⁺ under C0 and C4. Retrieval with the date-aware prompt
-reduces SR⁺ for all three models: Gemini from 61.4% to 4.9%, Qwen from 53.6% to 16.6%, and Llama from 36.7% to 1.6%.
+reduces SR⁺ for all three models: Gemini from 61.4% to 4.9%, Qwen from 53.6% to 16.6%, and Llama from 35.7% to 1.6%.
 The 95% intervals do not overlap for any model. The paired McNemar test on the 308 questions confirms this.
 The number of questions stale only under C0, against those stale only under C4, is 178 vs. 4 for Gemini
-(p ≈ 10⁻⁴⁷), 121 vs. 7 for Qwen (p ≈ 10⁻²⁷) and 110 vs. 2 for Llama (p ≈ 10⁻³⁰).
+(p ≈ 10⁻⁴⁷), 121 vs. 7 for Qwen (p ≈ 10⁻²⁷) and 107 vs. 2 for Llama (p ≈ 10⁻²⁹).
 Hypothesis H2 is supported. The correct rate rises from 13–18% to 31–63%.
 
 For item P-V-B08, Gemini under C4 retrieves Resolution 1685/NQ-UBTVQH15, Art. 1, cl. 163 as its top passage and
@@ -109,7 +109,7 @@ Two cautions apply.
 
 **Secondary result (LLM judge, Appendix B).** On the intermediate settings C2 and C3, labelled by the
 Mistral-Nemo judge, better retrieval alone (C2 → C3) does not reduce SR⁺ significantly, but adding the temporal
-prompt (C3 → C4) does. Because the judge agrees only moderately with human labels (κ = 0.48), we report this as a
+prompt (C3 → C4) does. Because the judge agrees only moderately with human labels (κ = 0.49), we report this as a
 trend only.
 
 ## 4.4 Retrieval failure or prior bias?

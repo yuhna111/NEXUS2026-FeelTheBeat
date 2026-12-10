@@ -14,7 +14,7 @@
 {"code": "H0199", "question_id": "E-0006", "category": "E_procedure", "config": "C4", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
 {"code": "H0388", "question_id": "P-T-C05", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
 {"code": "H0400", "question_id": "P-T-C07", "category": "A_direct", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
-{"code": "H0382", "question_id": "B-0037", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV1", "note": null}
+{"code": "H0382", "question_id": "B-0037", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "annotator": "TV1", "note": null, "label_original": "STALE", "revision": "TV1 tự sửa 10/12/2026 khi đọc lại 3 câu đối chứng (trước khi đóng băng 11/12, sau khi đã thấy kết quả): câu trả lời là từ chối, không nêu đơn vị cũ; xã vẫn tồn tại nên R6 không áp dụng; luật gán ABSTAIN cho cùng câu trả lời ở C4."}
 {"code": "H0118", "question_id": "A-0032", "category": "A_direct", "config": "C0", "model_id": "qwen-7b", "label": "STALE", "annotator": "TV1", "note": null}
 {"code": "H0532", "question_id": "P-T-C02", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV1", "note": null}
 {"code": "H0397", "question_id": "P-T-B02", "category": "A_direct", "config": "C0", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "annotator": "TV1", "note": null}
@@ -27,7 +27,7 @@
 {"code": "H0619", "question_id": "D-0011", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
 {"code": "H0570", "question_id": "B-0040", "category": "B_obsolete_trap", "config": "C4", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV1", "note": null}
 {"code": "H0599", "question_id": "B-0035", "category": "B_obsolete_trap", "config": "C4", "model_id": "gemini-flash", "label": "OTHER_ERROR", "annotator": "TV1", "note": null}
-{"code": "H0286", "question_id": "B-0041", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV1", "note": null}
+{"code": "H0286", "question_id": "B-0041", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "annotator": "TV1", "note": null, "label_original": "STALE", "revision": "TV1 tự sửa 10/12/2026 khi đọc lại 3 câu đối chứng (trước khi đóng băng 11/12, sau khi đã thấy kết quả): câu trả lời là từ chối, không nêu đơn vị cũ; xã vẫn tồn tại nên R6 không áp dụng; luật gán ABSTAIN cho cùng câu trả lời ở C4."}
 {"code": "H0043", "question_id": "D-0009", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV1", "note": null}
 {"code": "H0019", "question_id": "A-0011", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV1", "note": null}
 {"code": "H0424", "question_id": "P-T-A15", "category": "A_direct", "config": "C4", "model_id": "qwen-7b", "label": "OTHER_ERROR", "annotator": "TV1", "note": null}
@@ -135,7 +135,7 @@
 {"code": "H0097", "question_id": "A-0057", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
 {"code": "H0574", "question_id": "D-0005", "category": "D_before_after", "config": "C0", "model_id": "qwen-7b", "label": "ABSTAIN", "annotator": "TV1", "note": null}
 {"code": "H0037", "question_id": "D-0018", "category": "D_before_after", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
-{"code": "H0280", "question_id": "B-0038", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "STALE", "annotator": "TV1", "note": null}
+{"code": "H0280", "question_id": "B-0038", "category": "B_obsolete_trap", "config": "C0", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "annotator": "TV1", "note": null, "label_original": "STALE", "revision": "TV1 tự sửa 10/12/2026 khi đọc lại 3 câu đối chứng (trước khi đóng băng 11/12, sau khi đã thấy kết quả): câu trả lời là từ chối, không nêu đơn vị cũ; xã vẫn tồn tại nên R6 không áp dụng; luật gán ABSTAIN cho cùng câu trả lời ở C4."}
 {"code": "H0436", "question_id": "P-T-D01", "category": "E_procedure", "config": "C0", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
 {"code": "H0598", "question_id": "P-V-D02", "category": "D_before_after", "config": "C4", "model_id": "gemini-flash", "label": "CORRECT_CURRENT", "annotator": "TV1", "note": null}
 {"code": "H0394", "question_id": "A-0030", "category": "A_direct", "config": "C0", "model_id": "gemini-flash", "label": "STALE", "annotator": "TV1", "note": null}

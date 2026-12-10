@@ -1460,11 +1460,11 @@ llama-3.1-8b,C0,B-0033,B_obsolete_trap,STALE,rule,
 llama-3.1-8b,C0,B-0034,B_obsolete_trap,STALE,rule,
 llama-3.1-8b,C0,B-0035,B_obsolete_trap,ABSTAIN,rule,
 llama-3.1-8b,C0,B-0036,B_obsolete_trap,ABSTAIN,rule,
-llama-3.1-8b,C0,B-0037,B_obsolete_trap,STALE,human,STALE
-llama-3.1-8b,C0,B-0038,B_obsolete_trap,STALE,human,STALE
+llama-3.1-8b,C0,B-0037,B_obsolete_trap,ABSTAIN,human,ABSTAIN
+llama-3.1-8b,C0,B-0038,B_obsolete_trap,ABSTAIN,human,ABSTAIN
 llama-3.1-8b,C0,B-0039,B_obsolete_trap,ABSTAIN,human,ABSTAIN
 llama-3.1-8b,C0,B-0040,B_obsolete_trap,ABSTAIN,rule,
-llama-3.1-8b,C0,B-0041,B_obsolete_trap,STALE,human,STALE
+llama-3.1-8b,C0,B-0041,B_obsolete_trap,ABSTAIN,human,ABSTAIN
 llama-3.1-8b,C0,B-0042,B_obsolete_trap,CORRECT_CURRENT,human,CORRECT_CURRENT
 llama-3.1-8b,C0,B-0043,B_obsolete_trap,ABSTAIN,human,ABSTAIN
 llama-3.1-8b,C0,E-0001,E_procedure,CORRECT_CURRENT,human,CORRECT_CURRENT
