@@ -68,7 +68,7 @@ Every ViAdminShift cell must be re-checked against the paper itself before it go
 ## 7. Conclusion and Next Steps to the Final (TV1)
 Three findings in one paragraph. Plan to 20/12: what will be added (no new experiments unless they are ready by 14/12).
 
-## References (TV3)
+## References (TV3, `08_references_en.md`)
 From `paper/refs.bib`, verified entries only (`paper/refs_verification.md`).
 
 ## Appendices

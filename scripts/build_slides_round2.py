@@ -325,7 +325,7 @@ notes(s, "Trả lời RQ3. C3 và C4 dùng cùng ngữ cảnh nên tách đượ
 
 # 10. Limitations ------------------------------------------------------------
 s = prs.slides.add_slide(BLANK); bg(s)
-title(s, "Limitations and next steps")
+title(s, "Limitations and future work")
 text(s, M, Inches(1.85), Inches(5.9), Inches(4.8), [
     [("Limitations", {"bold": True, "color": BLUE, "size": 18})],
     "• Three models; chatbots with built-in web search not tested",
@@ -334,13 +334,13 @@ text(s, M, Inches(1.85), Inches(5.9), Inches(4.8), [
     "• Gold-clause recall is a lower bound",
 ], size=16, bullets=False, spacing=1.35)
 text(s, Inches(6.9), Inches(1.85), Inches(5.8), Inches(4.8), [
-    [("Next steps (to confirm 11/12)", {"bold": True, "color": BLUE, "size": 18})],
+    [("Future work", {"bold": True, "color": BLUE, "size": 18})],
     "• Query expansion, or always adding the clause that abolishes districts, for district questions",
     "• Hand-grade a sample of C3 to measure the prompt effect with human labels",
     "• Extend to the 2026 changes (Đồng Nai, Quảng Ninh, Bắc Ninh)",
 ], size=16, spacing=1.35)
 footer(s, 10)
-notes(s, "Nói thẳng các hạn chế, nhất là chưa thử chatbot có tìm kiếm web như đã đăng ký ở vòng 1. Việc tiếp theo chốt trong buổi họp 11/12. "
+notes(s, "Nói thẳng các hạn chế, nhất là chưa thử chatbot có tìm kiếm web như đã đăng ký ở vòng 1. Hướng phát triển là việc sau vòng 2, không phải cam kết trước 20/12. "
          "(1:00; thiếu giờ chỉ đọc 2 hạn chế đầu)")
 
 # 11. Conclusion -------------------------------------------------------------
