@@ -13,7 +13,7 @@
 | 4 | 308 câu hỏi, mỗi câu gắn với một khoản luật | 1:00 |
 | 5 | So sánh trả lời từ trí nhớ (C0) với RAG theo điều khoản (C4) | 1:00 |
 | 6 | Chấm 5 nhãn, phần khó chấm tay mù | 0:45 |
-| 7 | Không có truy xuất: 37–61% câu trả lời lỗi thời | 1:15 |
+| 7 | Không có truy xuất: 36–61% câu trả lời lỗi thời | 1:15 |
 | 8 | Có RAG: lỗi thời giảm còn 2–17% | 1:15 |
 | 9 | Hai phần ba lỗi còn lại xảy ra khi tài liệu đúng đã nằm trong prompt | 1:15 |
 | 10 | Hạn chế và việc đến báo cáo cuối | 1:00 |
@@ -82,10 +82,10 @@
 
 **Lời nói:** BLENDED là đóng góp riêng: mô hình biết có sáp nhập nhưng vẫn ghép với thông tin cũ, ví dụ tỉnh mới nhưng trung tâm hành chính cũ.
 
-## Slide 7. Không có truy xuất: 37–61% câu trả lời lỗi thời
+## Slide 7. Không có truy xuất: 36–61% câu trả lời lỗi thời
 
-- Cột C0 của biểu đồ (hoặc bảng): Gemini **61,4%**, Qwen **53,6%**, Llama **36,7%**.
-- **Bẫy tiền đề cũ (nhóm B):** mô hình chấp nhận đơn vị đã bị bỏ ở 45/59 (Gemini), 35/59 (Qwen), 48/59 (Llama) câu.
+- Cột C0 của biểu đồ (hoặc bảng): Gemini **61,4%**, Qwen **53,6%**, Llama **35,7%**.
+- **Bẫy tiền đề cũ (nhóm B):** lỗi thời ở 45/59 (Gemini), 35/59 (Qwen), 45/59 (Llama) câu: mô hình trả lời như thể huyện vẫn còn, không chỉ ra cấp huyện đã bị bỏ.
 - Ví dụ thật: Gemini, câu P-V-B08. *"Côn Đảo hiện thuộc tỉnh Bà Rịa - Vũng Tàu."* → STALE, dù chính câu hỏi đã dùng chữ "đặc khu".
 - Lưu ý: Llama thấp nhất **không** có nghĩa là hiểu biết tốt hơn. Chỉ 13% câu C0 của Llama đúng, phần còn lại sai kiểu khác hoặc từ chối.
 
@@ -103,7 +103,7 @@
 ## Slide 9. Hai phần ba lỗi còn lại xảy ra khi tài liệu đúng đã nằm trong prompt
 
 - Bảng 2 rút gọn: khi khoản vàng nằm trong top-5, vẫn lỗi thời **45/729 (PBER 6,2%)**; khi truy xuất trượt, lỗi thời 23/132 (17,4%).
-- **45/68 câu lỗi thời ở C4** có căn cứ đúng trong ngữ cảnh, tức mô hình bám trí nhớ cũ.
+- Trong 68 câu lỗi thời ở C4 có khoản vàng, **45 câu xảy ra khi khoản đúng đã nằm trong top-5**, tức mô hình bám trí nhớ cũ. (C4 có tổng 71 câu lỗi thời; 3 câu không có khoản vàng.)
 - Qwen rõ nhất: PBER **12,8%**; ở nhóm B, Qwen vẫn lỗi thời 27/59 câu dù có RAG.
 - Điểm yếu truy xuất: nhóm B chỉ 28/57. Khoản vàng là quy định chung "kết thúc cấp huyện", ít trùng từ với câu hỏi về một huyện cụ thể.
 
@@ -122,7 +122,7 @@
 
 ## Slide 11. Kết luận
 
-1. Không có truy xuất, **37–61%** câu trả lời của LLM về địa giới hành chính mới là lỗi thời.
+1. Không có truy xuất, **36–61%** câu trả lời của LLM về địa giới hành chính mới là lỗi thời.
 2. RAG theo điều khoản kèm prompt thời gian giảm lỗi thời xuống **2–17%**.
 3. Lỗi còn lại chủ yếu do mô hình **bám trí nhớ cũ dù đã có tài liệu đúng**, chứ không phải do truy xuất.
 

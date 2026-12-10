@@ -15,7 +15,7 @@ After the 11/12 meeting, labels and numbers do not change. If a number in a draf
 - Data: 308 verified questions grounded in 39 legal documents (3,888 clauses).
 - Method: 3 open and commercial LLMs, no retrieval (C0) vs. article-level RAG with a date-aware prompt (C4); 5-label scheme; all non-rule cases graded by hand.
 - Headline:
-  - Stale-or-blended rate (SR⁺) without retrieval: 36.7–61.4%. With RAG: 1.6–16.6%. McNemar p < 10⁻²⁷ for all three models.
+  - Stale-or-blended rate (SR⁺) without retrieval: 35.7–61.4%. With RAG: 1.6–16.6%. McNemar p < 10⁻²⁷ for all three models.
   - Two thirds of the stale RAG answers occur when the correct clause is already in the prompt.
 
 ## 1. Introduction (TV1)
@@ -44,7 +44,7 @@ Decisions:
 ## 4. Results (TV3; Claude drafts 4.1–4.4 from the frozen files, Vinh edits)
 - **4.1 Staleness without retrieval (RQ1).** Table 1: SR, SR⁺ and correct-current rate with 95% CI, 3 models × C0/C4 (`results/sr_w5/README.md`). Per-group breakdown (A–D); H1 (commune vs. province), computed from `results/sr_w5/items.csv`.
 - **4.2 Error types (RQ2).** Label distribution; BLENDED as a distinct failure; obsolete-premise acceptance in group B; rumours in group F (exploratory). Use one real example per type (`slide_assets_w5.md`).
-- **4.3 Effect of RAG (RQ3).** Figure 1: `figures/sr_plus_c0_vs_rag_en.png`. McNemar C0 vs. C4: Gemini 178/4, Qwen 121/7, Llama 110/2. Note that Llama's low C0 SR comes with the lowest correct rate (more OTHER_ERROR and ABSTAIN), so it does not mean better knowledge.
+- **4.3 Effect of RAG (RQ3).** Figure 1: `figures/sr_plus_c0_vs_rag_en.png`. McNemar C0 vs. C4: Gemini 178/4, Qwen 121/7, Llama 107/2. Note that Llama's low C0 SR comes with the lowest correct rate (more OTHER_ERROR and ABSTAIN), so it does not mean better knowledge.
 - **4.4 Retrieval failure vs. prior bias.** Moved from 3.7. Recall@5 = 0.847 overall, but group B only 28/57. PBER 6.2% overall; Qwen 12.8%. 23/132 stale when retrieval misses. Table 2 from `results/error_analysis_w5/README.md`.
 - **4.5 Inter-annotator agreement (TV3).**
   - Week 4: 100 items, κ = 0.462.

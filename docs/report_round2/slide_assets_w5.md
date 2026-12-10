@@ -12,10 +12,10 @@ Nội dung: SR⁺ của 3 mô hình ở C0 (không truy xuất) và C4 (RAG lai 
 |---|---|---|
 | Gemini 3.5 Flash-Lite | 61,4% (55,5–66,6) | 4,9% (2,6–7,5) |
 | Qwen2.5-7B | 53,6% (47,7–59,4) | 16,6% (12,7–20,8) |
-| Llama-3.1-8B | 36,7% (31,5–42,2) | 1,6% (0,3–3,3) |
+| Llama-3.1-8B | 35,7% (30,5–41,2) | 1,6% (0,3–3,3) |
 
 Ý nói kèm khi trình bày:
-- Có RAG, tỷ lệ lỗi thời giảm từ 37–61% xuống 2–17%. McNemar p < 1e-27 ở cả 3 mô hình.
+- Có RAG, tỷ lệ lỗi thời giảm từ 36–61% xuống 2–17%. McNemar p < 1e-27 ở cả 3 mô hình.
 - Llama C0 thấp **không** có nghĩa là hiểu biết tốt hơn: chỉ 13% câu C0 đúng, phần còn lại sai kiểu khác hoặc từ chối. Ở C4, Llama từ chối rất nhiều.
 - Qwen còn 16,6% ở C4. 2/3 số câu lỗi thời ở C4 xảy ra khi khoản đúng **đã có** trong ngữ cảnh: mô hình vẫn bám trí nhớ cũ.
 
