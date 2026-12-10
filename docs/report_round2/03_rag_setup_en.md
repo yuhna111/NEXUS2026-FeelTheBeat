@@ -3,8 +3,7 @@
 > Draft for the Round 2 progress report, restructured to the agreed outline (`00_outline_en.md`):
 > the failure analysis moved to §4.4 (`04_4_failure_analysis_material_en.md`), and the LLM-judge numbers moved to
 > Appendix B (`appendix_b_llm_judge_en.md`). Numbers come from `main` (`configs/`, `results/index/`,
-> `results/retrieval_w3/`, `results/error_analysis_w5/`). Citations (BGE-M3, bge-reranker, BM25, RRF, vLLM, AWQ)
-> to be added from `refs.bib` by TV3.
+> `results/retrieval_w3/`, `results/error_analysis_w5/`). Citations follow `08_references_en.md` (list from TV3, 10/12).
 
 ## 3.1 Overview
 
@@ -27,10 +26,10 @@ so its clause numbering restarts. *Fixed chunking* (512-token windows, 64-token 
 as a baseline in the retrieval study (C1 was not carried into generation). No chunk exceeds the
 1,024-token embedding limit.
 
-**Embeddings and store.** Chunks are embedded with BGE-M3 (dense vectors, fp16, max length 1,024)
+**Embeddings and store.** Chunks are embedded with BGE-M3 (Chen et al., 2024) (dense vectors, fp16, max length 1,024)
 and stored in Qdrant (embedded mode) with cosine similarity. Indexing ran on a single GTX 1660 Ti (6 GB).
 
-**Lexical index.** For BM25, Vietnamese text is word-segmented with `underthesea`; place names from the
+**Lexical index.** For BM25 (Robertson and Zaragoza, 2009), Vietnamese text is word-segmented with `underthesea`; place names from the
 lineage table are added as fixed multi-syllable words so that, for example, *Bà Rịa – Vũng Tàu* stays one token.
 
 ## 3.3 Retrieval configurations
@@ -39,7 +38,7 @@ lineage table are added as fixed multi-syllable words so that, for example, *Bà
 |---|---|---|
 | C0 | none (closed-book) | neutral |
 | C2 | dense BGE-M3 over legal chunks, top-5 | use-context |
-| C3 | hybrid: BM25 and dense, top-20 each, fused with Reciprocal Rank Fusion (k = 60), re-ranked with bge-reranker-v2-m3, top-5 | use-context |
+| C3 | hybrid: BM25 and dense, top-20 each, fused with Reciprocal Rank Fusion (Cormack et al., 2009) (k = 60), re-ranked with bge-reranker-v2-m3 (BAAI, 2024), top-5 | use-context |
 | C4 | same passages as C3 | temporal |
 
 C4 differs from C3 only in the prompt, which isolates the effect of the instruction from the effect of
@@ -87,8 +86,8 @@ lower bound, since some of these passages still let the model answer correctly.
 | Qwen2.5-7B-Instruct | vLLM, AWQ 4-bit | `Qwen/Qwen2.5-7B-Instruct-AWQ` | not published |
 | Llama-3.1-8B-Instruct | vLLM, AWQ INT4 | `hugging-quants/Meta-Llama-3.1-8B-Instruct-AWQ-INT4`, rev `db1f81a` | December 2023 (model card) |
 
-The two open models were served with vLLM 0.34.0 on a single Tesla T4 (16 GB; Colab or Kaggle),
-fp16 activations, maximum context 4,096 tokens. All runs use temperature 0 and at most 512 output tokens.
+The two open models were quantised to 4-bit weights with AWQ (Lin et al., 2024) and served with vLLM 0.34.0
+(Kwon et al., 2023) on a single Tesla T4 (16 GB; Colab or Kaggle), fp16 activations, maximum context 4,096 tokens. All runs use temperature 0 and at most 512 output tokens.
 Gemini cannot be pinned to a dated snapshot, so every cached call stores the `model_version` that answered.
 Each call is cached by a hash of model, prompt and parameters; the cache files are kept with the outputs,
 so every number can be traced to the exact prompt and response.
@@ -118,8 +117,8 @@ guideline v0.5 (Appendix A), which was frozen before the week-5 labels were coll
    agreement (Section 4.5); disagreements were adjudicated with written reasons.
 
 The main metric is **SR⁺**, the share of answers labelled STALE or BLENDED; we also report SR (STALE only) and
-the correct-current rate. All rates use 95% bootstrap intervals (1,000 resamples), and C0 is compared with C4 by
-McNemar's exact test on paired answers.
+the correct-current rate. All rates use 95% bootstrap intervals (Efron and Tibshirani, 1993; 1,000 resamples), and C0 is
+compared with C4 by McNemar's exact test (McNemar, 1947) on paired answers.
 
 C2 and C3 were not graded by hand. For these two configurations an LLM judge (Mistral-Nemo-12B-Instruct, AWQ,
 chosen outside every evaluated model family, prompt fixed in week 4) labelled the NEEDS_JUDGE answers. Its
