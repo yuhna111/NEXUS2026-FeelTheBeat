@@ -6,21 +6,75 @@ from pptx.enum.shapes import MSO_SHAPE, MSO_CONNECTOR
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.util import Inches, Pt, Emu
 
+import os
 import pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FIG = str(ROOT / "figures/sr_plus_c0_vs_rag_en.png")
-OUT = str(ROOT / "docs/report_round2/FeelTheBeat_Round2_slides.pptx")
+OUT = os.environ.get("DECK_OUT", str(ROOT / "docs/report_round2/FeelTheBeat_Round2_slides.pptx"))
 
-BG = RGBColor(0xFA, 0xFA, 0xFA)
-INK = RGBColor(0x19, 0x19, 0x19)
-MUTED = RGBColor(0x66, 0x66, 0x66)
-LINE = RGBColor(0xE0, 0xE0, 0xE0)
-BLUE = RGBColor(0x25, 0x7D, 0xE0)    # C0 / pre-reform, same as the chart
-ORANGE = RGBColor(0xF4, 0x72, 0x30)  # RAG, same as the chart
-BLUE_TINT = RGBColor(0xE6, 0xF0, 0xFB)
-ORANGE_TINT = RGBColor(0xFD, 0xEC, 0xE3)
-DARK = RGBColor(0x1E, 0x2A, 0x38)
-FONT = "Arial"
+import os, csv as _csv
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib import font_manager as _fm
+
+def _rgb(h):
+    h = h.lstrip("#"); return RGBColor(int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16))
+
+THEMES = {
+    # original plain look
+    "plain": dict(bg="#FAFAFA", ink="#191919", muted="#666666", line="#E0E0E0", c0="#257DE0", rag="#F47230",
+                  c0_tint="#E6F0FB", rag_tint="#FDECE3", dark="#1E2A38", dark_ink="#FFFFFF", dark_sub="#D6DEE8",
+                  neutral="#EEEEEE", hfont="Arial", bfont="Arial", band=False),
+    # A. Atlas: teal map colours, coral and gold accents
+    "atlas": dict(bg="#F7F9F9", ink="#14232B", muted="#5B6B73", line="#D5DEE0", c0="#0F7C8C", rag="#E8613C",
+                  c0_tint="#DDF0F2", rag_tint="#FCE6DE", dark="#0E3B47", dark_ink="#FFFFFF", dark_sub="#BFE3E8",
+                  neutral="#ECEFF0", gold="#F2B33D", hfont="Montserrat", bfont="Open Sans", band=True),
+    # B. Hong Ha: deep red and gold, a nod to the national colours
+    "hongha": dict(bg="#FBFAF8", ink="#1F1A17", muted="#6B625C", line="#E4DED8", c0="#B3261E", rag="#1F6F8B",
+                   c0_tint="#F8E1DF", rag_tint="#DCEDF3", dark="#7A1712", dark_ink="#FFFFFF", dark_sub="#F6D9A8",
+                   neutral="#EFEBE7", gold="#E9A825", hfont="Montserrat", bfont="Open Sans", band=True),
+    # C. Neon: dark tech look, cyan and magenta
+    "neon": dict(bg="#0D1324", ink="#EEF2FF", muted="#9AA6C4", line="#2A3557", c0="#22C7E8", rag="#F25CA2",
+                 c0_tint="#132E45", rag_tint="#3A1B36", dark="#070B16", dark_ink="#FFFFFF", dark_sub="#9AA6C4",
+                 neutral="#1B2440", gold="#FFC857", hfont="Montserrat", bfont="Open Sans", band=True),
+}
+TH = THEMES[os.environ.get("DECK_THEME", "atlas")]
+BG, INK, MUTED, LINE = (_rgb(TH[k]) for k in ("bg", "ink", "muted", "line"))
+BLUE, ORANGE = _rgb(TH["c0"]), _rgb(TH["rag"])
+BLUE_TINT, ORANGE_TINT = _rgb(TH["c0_tint"]), _rgb(TH["rag_tint"])
+DARK, DARK_INK, DARK_SUB = _rgb(TH["dark"]), _rgb(TH["dark_ink"]), _rgb(TH["dark_sub"])
+NEUTRAL = _rgb(TH["neutral"])
+GOLD = _rgb(TH.get("gold", TH["rag"]))
+FONT, HFONT = TH["bfont"], TH["hfont"]
+
+
+def themed_chart(path):
+    """SR+ C0 vs C4 bars drawn in the theme colours, no title (the slide title carries the message)."""
+    rows = {(r["model"], r["config"]): r for r in _csv.DictReader(open(ROOT / "results/sr_w5/summary.csv", encoding="utf-8"))}
+    models = [("gemini-flash", "Gemini 3.5\nFlash-Lite"), ("qwen-7b", "Qwen2.5-7B"), ("llama-3.1-8b", "Llama-3.1-8B")]
+    fam = "Inter" if any(f.name == "Inter" for f in _fm.fontManager.ttflist) else "DejaVu Sans"
+    plt.rcParams["font.family"] = fam
+    fig, ax = plt.subplots(figsize=(7.2, 5.0), dpi=220)
+    fig.patch.set_facecolor(TH["bg"]); ax.set_facecolor(TH["bg"])
+    w = 0.38
+    for i, (m, _) in enumerate(models):
+        for j, (cfg, col, lab) in enumerate((("C0", TH["c0"], "No retrieval (C0)"), ("C4", TH["rag"], "RAG + date-aware prompt (C4)"))):
+            r = rows[(m, cfg)]
+            v, lo, hi = (100 * float(r[k]) for k in ("SRplus", "SRplus_ci_lo", "SRplus_ci_hi"))
+            x = i + (j - 0.5) * (w + 0.04)
+            ax.bar(x, v, w, color=col, label=lab if i == 0 else None, zorder=2)
+            ax.errorbar(x, v, yerr=[[v - lo], [hi - v]], fmt="none", ecolor=TH["muted"], elinewidth=1.2, capsize=4, zorder=3)
+            ax.text(x, hi + 1.8, f"{v:.1f}%", ha="center", va="bottom", fontsize=13, fontweight="bold", color=TH["ink"])
+    ax.set_xticks(range(3), [n for _, n in models], fontsize=12, color=TH["ink"])
+    ax.set_ylim(0, 75); ax.set_yticks([0, 20, 40, 60], ["0%", "20%", "40%", "60%"])
+    ax.tick_params(axis="y", colors=TH["muted"], labelsize=10, length=0); ax.tick_params(axis="x", length=0)
+    ax.yaxis.grid(True, color=TH["line"], linewidth=0.8, zorder=0)
+    for sp in ("top", "right", "left"): ax.spines[sp].set_visible(False)
+    ax.spines["bottom"].set_color(TH["line"])
+    leg = ax.legend(loc="upper right", frameon=False, fontsize=11, labelcolor=TH["ink"])
+    fig.tight_layout(); fig.savefig(path, facecolor=TH["bg"]); plt.close(fig)
+
 
 prs = Presentation()
 prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
@@ -36,7 +90,7 @@ def bg(slide, color=BG):
 
 
 def text(slide, x, y, w, h, runs, size=18, color=INK, bold=False, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP,
-         spacing=1.1, bullets=False):
+         spacing=1.1, bullets=False, font=None):
     """runs: str, or list of paragraphs; a paragraph is str or list of (text, {bold, color, size})."""
     tb = slide.shapes.add_textbox(x, y, w, h)
     tf = tb.text_frame
@@ -58,7 +112,7 @@ def text(slide, x, y, w, h, runs, size=18, color=INK, bold=False, align=PP_ALIGN
             r = p.add_run()
             r.text = t
             f = r.font
-            f.name = FONT
+            f.name = st.get("font", font or FONT)
             f.size = Pt(st.get("size", size))
             f.bold = st.get("bold", bold)
             f.color.rgb = st.get("color", color)
@@ -66,7 +120,14 @@ def text(slide, x, y, w, h, runs, size=18, color=INK, bold=False, align=PP_ALIGN
 
 
 def title(slide, t, sub=None):
-    text(slide, M, Inches(0.45), W - 2 * M, Inches(1.0), t, size=30, bold=True)
+    if TH["band"]:
+        box(slide, 0, 0, W, Inches(0.12), BLUE)
+        box(slide, 0, Inches(0.12), Inches(2.2), Inches(0.06), GOLD)
+        box(slide, M, Inches(0.55), Inches(0.09), Inches(0.75), ORANGE)
+        text(slide, M + Inches(0.25), Inches(0.45), W - 2 * M - Inches(0.25), Inches(1.0), t, size=28, bold=True, font=HFONT,
+             anchor=MSO_ANCHOR.MIDDLE)
+    else:
+        text(slide, M, Inches(0.45), W - 2 * M, Inches(1.0), t, size=30, bold=True, font=HFONT)
     if sub:
         text(slide, M, Inches(1.35), W - 2 * M, Inches(0.5), sub, size=16, color=MUTED)
 
@@ -86,7 +147,23 @@ def box(slide, x, y, w, h, fill, line=None, shape=MSO_SHAPE.RECTANGLE):
 
 def footer(slide, n):
     text(slide, M, H - Inches(0.45), Inches(8), Inches(0.3), "FeelTheBeat · NEXUS2026-A012 · Round 2", size=10, color=MUTED)
-    text(slide, W - M - Inches(1), H - Inches(0.45), Inches(1), Inches(0.3), str(n), size=10, color=MUTED, align=PP_ALIGN.RIGHT)
+    if TH["band"]:
+        d = Inches(0.42)
+        box(slide, W - M - d, H - Inches(0.55), d, d, BLUE, shape=MSO_SHAPE.OVAL)
+        text(slide, W - M - d, H - Inches(0.55), d, d, str(n), size=11, bold=True, color=_rgb("#FFFFFF"),
+             align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, font=HFONT)
+    else:
+        text(slide, W - M - Inches(1), H - Inches(0.45), Inches(1), Inches(0.3), str(n), size=10, color=MUTED, align=PP_ALIGN.RIGHT)
+
+
+def deco(slide, small=False):
+    """Decorative circles on dark slides (title, conclusion)."""
+    if not TH["band"]:
+        return
+    spots = ((11.6, -1.9, 3.2, BLUE), (12.5, 5.0, 1.8, ORANGE), (11.2, 6.2, 0.9, GOLD)) if small else \
+            ((10.9, -1.6, 4.0, BLUE), (12.0, 2.5, 2.4, ORANGE), (10.4, 5.4, 1.4, GOLD))
+    for (x, y, d, c) in spots:
+        box(slide, Inches(x), Inches(y), Inches(d), Inches(d), c, shape=MSO_SHAPE.OVAL)
 
 
 def notes(slide, t):
@@ -100,6 +177,11 @@ def table(slide, x, y, w, rows, col_w, size=14, row_h=0.42, highlight_rows=(), r
     tblpr = gt._element.graphic.graphicData.tbl
     style = tblpr.tblPr
     style.set("bandRow", "0")
+    sid = style.find("{http://schemas.openxmlformats.org/drawingml/2006/main}tableStyleId")
+    if sid is None:
+        sid = style.makeelement("{http://schemas.openxmlformats.org/drawingml/2006/main}tableStyleId", {})
+        style.append(sid)
+    sid.text = "{2D5ABB26-0587-4C30-8999-92F81FD0307C}"  # No Style, No Grid
     style.set("firstRow", "0")
     for j, cw in enumerate(col_w):
         tbl.columns[j].width = Inches(cw)
@@ -133,17 +215,18 @@ def table(slide, x, y, w, rows, col_w, size=14, row_h=0.42, highlight_rows=(), r
 # 1. Title -------------------------------------------------------------------
 s = prs.slides.add_slide(BLANK)
 bg(s, DARK)
-text(s, M, Inches(1.3), Inches(11.5), Inches(1.9),
+deco(s)
+text(s, M, Inches(0.9) if TH["band"] else Inches(1.3), Inches(9.8) if TH["band"] else Inches(11.5), Inches(2.6),
      "Outdated by Reform: how stale are LLMs about Vietnam's 2025 administrative map, and can RAG fix it?",
-     size=36, bold=True, color=RGBColor(0xFF, 0xFF, 0xFF), spacing=1.05)
-text(s, M, Inches(3.55), Inches(11.5), Inches(0.9),
+     size=32 if TH["band"] else 36, bold=True, color=DARK_INK, spacing=1.05, font=HFONT)
+text(s, M, Inches(3.75) if TH["band"] else Inches(3.55), Inches(9.8) if TH["band"] else Inches(11.5), Inches(0.9),
      [[("Ask a chatbot which province Côn Đảo belongs to: ", {}), ("“Bà Rịa – Vũng Tàu.”", {"bold": True})],
       "Wrong since 1 July 2025."],
-     size=20, color=RGBColor(0xD6, 0xDE, 0xE8))
+     size=20, color=DARK_SUB)
 text(s, M, Inches(5.3), Inches(11.5), Inches(1.2),
      ["Team FeelTheBeat (NEXUS2026-A012, Track A): Trịnh Quốc Toản · Nguyễn An Huy · Tạ Quang Vinh",
       "Mentor: MSc. Phạm Đức Cường · NEXUS 2026, Round 2 · PTIT"],
-     size=14, color=RGBColor(0xB8, 0xC4, 0xD2))
+     size=14, color=DARK_SUB)
 notes(s, "Nếu hôm nay hỏi chatbot Côn Đảo thuộc tỉnh nào, rất có thể nó trả lời Bà Rịa – Vũng Tàu. Từ 01/07/2025 câu đó đã sai. "
          "Đề tài đo lỗi này phổ biến đến đâu và RAG sửa được đến đâu. (0:30)")
 
@@ -157,7 +240,7 @@ cw, gap = Inches(3.8), Inches(0.27)
 for i, (big, small) in enumerate(cards):
     x = M + i * (cw + gap)
     box(s, x, Inches(2.0), cw, Inches(2.9), BLUE_TINT)
-    text(s, x + Inches(0.2), Inches(2.35), cw - Inches(0.4), Inches(1.1), big, size=28, bold=True, color=BLUE)
+    text(s, x + Inches(0.2), Inches(2.35), cw - Inches(0.4), Inches(1.1), big, size=28, bold=True, color=BLUE, font=HFONT)
     text(s, x + Inches(0.2), Inches(3.55), cw - Inches(0.4), Inches(1.2), small, size=18)
 text(s, M, Inches(5.35), W - 2 * M, Inches(1.2),
      [[("One large change on a fixed date, ", {"bold": True}), ("in a low-resource language. Most LLMs were trained before it, "
@@ -175,7 +258,7 @@ rqs = [("RQ1", "How stale are LLM answers about the new administrative map?"),
 for i, (k, q) in enumerate(rqs):
     y = Inches(1.9 + i * 1.5)
     c = box(s, M, y, Inches(1.1), Inches(1.1), BLUE, shape=MSO_SHAPE.OVAL)
-    text(s, M, y, Inches(1.1), Inches(1.1), k, size=20, bold=True, color=RGBColor(0xFF, 0xFF, 0xFF),
+    text(s, M, y, Inches(1.1), Inches(1.1), k, size=20, bold=True, color=_rgb("#FFFFFF"), font=HFONT,
          align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
     text(s, M + Inches(1.45), y, Inches(10.5), Inches(1.1), q, size=22, anchor=MSO_ANCHOR.MIDDLE)
 footer(s, 3)
@@ -241,8 +324,8 @@ title(s, "Five temporal labels; 619 hard cases graded blind by hand")
 labels = [("CORRECT_CURRENT", "matches the post-reform map", BLUE_TINT),
           ("STALE", "gives the pre-reform state", ORANGE_TINT),
           ("BLENDED", "mixes old and new", ORANGE_TINT),
-          ("OTHER_ERROR", "wrong in another way", RGBColor(0xEE, 0xEE, 0xEE)),
-          ("ABSTAIN", "declines to answer", RGBColor(0xEE, 0xEE, 0xEE))]
+          ("OTHER_ERROR", "wrong in another way", NEUTRAL),
+          ("ABSTAIN", "declines to answer", NEUTRAL)]
 lw, lg = Inches(2.3), Inches(0.13)
 for i, (k, d, f) in enumerate(labels):
     x = M + i * (lw + lg)
@@ -290,7 +373,11 @@ notes(s, "Trả lời RQ1 và RQ2. Không có truy xuất, lỗi thời là kế
 # 8. RQ3 ---------------------------------------------------------------------
 s = prs.slides.add_slide(BLANK); bg(s)
 title(s, "With clause-level RAG, stale answers fall to 2–17%")
-pic = s.shapes.add_picture(FIG, M, Inches(1.55), height=Inches(5.15))
+if TH["band"]:
+    _cp = f"/tmp/chart_{os.environ.get('DECK_THEME','atlas')}.png"; themed_chart(_cp)
+    pic = s.shapes.add_picture(_cp, M, Inches(1.6), height=Inches(5.2))
+else:
+    pic = s.shapes.add_picture(FIG, M, Inches(1.55), height=Inches(5.15))
 text(s, M + pic.width + Inches(0.3), Inches(1.9), W - 2 * M - pic.width - Inches(0.3), Inches(4.6), [
     [("Significant for all three models", {"bold": True}), (" (McNemar p < 10⁻²⁷)", {})],
     [("Correct answers rise ", {"bold": True}), ("from 13–18% to 31–63%", {})],
@@ -344,17 +431,17 @@ notes(s, "Nói thẳng các hạn chế, nhất là chưa thử chatbot có tìm
          "(1:00; thiếu giờ chỉ đọc 2 hạn chế đầu)")
 
 # 11. Conclusion -------------------------------------------------------------
-s = prs.slides.add_slide(BLANK); bg(s, DARK)
-text(s, M, Inches(0.7), W - 2 * M, Inches(0.8), "Conclusion", size=30, bold=True, color=RGBColor(0xFF, 0xFF, 0xFF))
+s = prs.slides.add_slide(BLANK); bg(s, DARK); deco(s, small=True)
+text(s, M, Inches(0.7), W - 2 * M, Inches(0.8), "Conclusion", size=30, bold=True, color=DARK_INK, font=HFONT)
 concl = [("36–61%", "of LLM answers about the new map are stale without retrieval"),
          ("2–17%", "with clause-level RAG and a date-aware prompt"),
          ("2 in 3", "remaining stale answers come from prior bias, not retrieval")]
 for i, (big, small) in enumerate(concl):
     x = M + i * (Inches(3.8) + Inches(0.27))
-    text(s, x, Inches(2.2), Inches(3.8), Inches(1.2), big, size=48, bold=True, color=ORANGE)
-    text(s, x, Inches(3.45), Inches(3.6), Inches(1.6), small, size=18, color=RGBColor(0xE8, 0xEC, 0xF1))
+    text(s, x, Inches(2.2), Inches(3.8), Inches(1.2), big, size=48, bold=True, color=GOLD if TH["band"] else ORANGE, font=HFONT)
+    text(s, x, Inches(3.45), Inches(3.6), Inches(1.6), small, size=18, color=DARK_SUB)
 text(s, M, Inches(5.9), W - 2 * M, Inches(0.6), "Code and data: github.com/yuhna111/NEXUS2026-FeelTheBeat · Thank you",
-     size=14, color=RGBColor(0xB8, 0xC4, 0xD2))
+     size=14, color=DARK_SUB)
 notes(s, "Ba kết luận. Cảm ơn hội đồng. (0:30)")
 
 # Backup B1 ------------------------------------------------------------------
@@ -376,7 +463,7 @@ notes(s, "Dùng khi hỏi đáp. Nhóm B của Qwen giảm ít nhất (35 → 27
 s = prs.slides.add_slide(BLANK); bg(s)
 title(s, "Backup: annotator agreement", "Cohen's κ on answers labelled by two people")
 table(s, M, Inches(2.0), Inches(9.0), [
-    ["", "Week 4 (test round)", "Week 5 (used for results)"],
+    ["", "Week 4 (test round)", "Week 5 (main results)"],
     ["Answers labelled twice", "100", "62"],
     ["κ, five labels", "0.46", "0.56 [0.39–0.72]"],
     ["κ, SR⁺ (stale vs. other)", "0.55", "0.76"],
