@@ -16,7 +16,8 @@ for the 19 affected items we accept both the 2025 and the current answer, but ne
 moderate over five labels (κ = 0.56 on 62 double-labelled answers) and higher for the main metric (κ = 0.76 for
 SR⁺). Disagreements were resolved by the team with written reasons. Three labels (Llama, C0, control items) were
 revised by their annotator on 10/12 after the results were known, from STALE to ABSTAIN, because the answers were
-refusals that named no outdated unit; the original labels are kept in the data. The intermediate settings C2 and
+refusals that named no outdated unit; the original labels are kept in the data. With the original labels, Llama's C0
+SR⁺ is 36.7% instead of 35.7% and the C0–C4 McNemar count is 110/2 instead of 107/2; no conclusion changes. The intermediate settings C2 and
 C3 were labelled by an LLM judge whose agreement with humans is below our threshold (κ = 0.49), so they are
 reported only in Appendix B.
 

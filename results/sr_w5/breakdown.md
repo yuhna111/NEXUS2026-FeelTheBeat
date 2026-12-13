@@ -33,6 +33,17 @@
 | Llama | C0 | 7 | 0 | 0 | 6 | 15 |
 | Llama | C4 | 2 | 0 | 0 | 0 | 26 |
 
+## Tỷ lệ trả lời và SR⁺ trên số câu có trả lời (bỏ ABSTAIN)
+
+| Mô hình | Cấu hình | Câu có trả lời | Tỷ lệ trả lời | SR⁺ trên câu có trả lời |
+|---|---|---|---|---|
+| Gemini | C0 | 307/308 | 99.7% | 189/307 (61.6%) |
+| Gemini | C4 | 244/308 | 79.2% | 15/244 (6.1%) |
+| Qwen | C0 | 294/308 | 95.5% | 165/294 (56.1%) |
+| Qwen | C4 | 254/308 | 82.5% | 51/254 (20.1%) |
+| Llama | C0 | 277/308 | 89.9% | 110/277 (39.7%) |
+| Llama | C4 | 114/308 | 37.0% | 5/114 (4.4%) |
+
 ## H1: cấp xã so với cấp tỉnh, C0, chỉ câu bẫy
 
 | Mô hình | Cấp xã: SR⁺ | Cấp tỉnh: SR⁺ | Cấp xã: OTHER_ERROR | Cấp tỉnh: OTHER_ERROR | Fisher p (SR⁺) |

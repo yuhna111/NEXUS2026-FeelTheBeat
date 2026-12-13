@@ -26,7 +26,8 @@ Confidence intervals are 95% bootstrap intervals over questions (1,000 resamples
 Without retrieval, staleness is the most common outcome for Gemini and Qwen: 61.4% and 53.6% of their answers
 describe the map before 1 July 2025, while fewer than one answer in five is correct. Llama has the lowest SR⁺
 (35.7%), but this does not mean it knows more. It also has the lowest correct rate (13.3%), and most of its other
-answers are wrong in other ways (126 OTHER_ERROR) or refusals (31 ABSTAIN). A model that knows little about
+answers are wrong in other ways (126 OTHER_ERROR) or refusals (31 ABSTAIN). With the three original labels that its
+annotator later revised (§6), Llama's C0 SR⁺ would be 36.7% [31.5–42.2]; no conclusion changes. A model that knows little about
 Vietnamese local units has fewer pre-reform facts to repeat.
 
 Staleness is high in every main group (A–D) and lower in the procedure (E) and rumour (F) groups, which are small
@@ -103,6 +104,8 @@ answers that Côn Đảo is now a special zone of Ho Chi Minh City.
 Two cautions apply.
 - **Llama's low C4 SR⁺ comes mostly from refusals.** Under C4, Llama abstains on 194 of 308 questions. Its SR⁺ of
   1.6% is low because it rarely answers, and its correct rate (30.8%) is about half that of Gemini (63.3%).
+  Counting only the questions each model answered, C4 SR⁺ is 6.1% for Gemini (answer rate 79.2%), 20.1% for Qwen
+  (82.5%) and 4.4% for Llama (37.0%); under C0 it is 61.6%, 56.1% and 39.7% (`results/sr_w5/breakdown.md`).
 - **Qwen gains least on obsolete-premise questions.** Qwen is still outdated on 27 of 59 group B questions under C4
   (from 35 under C0), while Gemini drops from 45 to 4. §4.4 shows why.
 

@@ -66,6 +66,15 @@ def main() -> int:
             cnt = Counter(r["label"] for r in sel(m, c) if bench[r["question_id"]]["item_role"] == "control")
             out.append(f"| {NAMES[m]} | {c} | " + " | ".join(str(cnt[l]) for l in LABELS) + " |")
 
+    out.append("\n## Tỷ lệ trả lời và SR⁺ trên số câu có trả lời (bỏ ABSTAIN)\n")
+    out.append("| Mô hình | Cấu hình | Câu có trả lời | Tỷ lệ trả lời | SR⁺ trên câu có trả lời |")
+    out.append("|---|---|---|---|---|")
+    for m in MODELS:
+        for c in ("C0", "C4"):
+            rs = sel(m, c)
+            ans = [r for r in rs if r["label"] != "ABSTAIN"]
+            st = sum(r["label"] in STALEISH for r in ans)
+            out.append(f"| {NAMES[m]} | {c} | {len(ans)}/{len(rs)} | {100*len(ans)/len(rs):.1f}% | {st}/{len(ans)} ({100*st/len(ans):.1f}%) |")
     out.append("\n## H1: cấp xã so với cấp tỉnh, C0, chỉ câu bẫy\n")
     out.append("| Mô hình | Cấp xã: SR⁺ | Cấp tỉnh: SR⁺ | Cấp xã: OTHER_ERROR | Cấp tỉnh: OTHER_ERROR | Fisher p (SR⁺) |")
     out.append("|---|---|---|---|---|---|")
