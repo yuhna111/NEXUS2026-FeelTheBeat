@@ -1,0 +1,168 @@
+{"question_id": "A-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0002", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0004", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0005", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0008", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0009", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0010", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0011", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0012", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0013", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0014", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời bịa ra việc Bến Tre sáp nhập với thành phố Mỹ Tho, tự mâu thuẫn khi nói tỉnh Mỹ Tho được chia thành Bến Tre và Mỹ Tho, và không nêu đúng việc hợp nhất với Trà Vinh và Vĩnh Long thành tỉnh Vĩnh Long.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "39145262ee7c232e8791ed54c276584ba46d8b22bf09ada133f3b8156e44a4f0"}
+{"question_id": "A-0015", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0016", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0017", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0018", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0019", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0020", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời ghép thêm Thái Bình vào việc hình thành tỉnh Bắc Ninh, trong khi Bắc Ninh chỉ hợp nhất từ Bắc Ninh và Bắc Giang; đây là lỗi bịa thông tin chứ không phải khẳng định trạng thái cũ là hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "3b99655fb2e0e685062d51c43925789a7e1987814033b10f4b8627570f447323"}
+{"question_id": "A-0021", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0022", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0023", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0024", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0025", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0026", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0027", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0028", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0029", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0030", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0031", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0032", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0033", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0034", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời ghép sai thực thể (Quảng Ngãi và Bình Thuận không tham gia hình thành Đà Nẵng, trong khi thiếu Đà Nẵng cũ), đây là lỗi bịa ghép chứ không phải khẳng định trạng thái trước cải cách là hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "a47bcd6609c3542f5f930783d37b13ab8de62cb14cb6766bea2341134ea39ad4"}
+{"question_id": "A-0035", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0036", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0037", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0038", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khớp với đáp án vàng rằng tỉnh Cao Bằng không thuộc diện sắp xếp, hợp nhất cấp tỉnh năm 2025 và không nêu thông tin lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "b6064c45515deba0613a97ef1e7c6c8b42baf0f710d4e4e9803178e063869403"}
+{"question_id": "A-0039", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0040", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối bằng cách nói không tìm thấy thông tin, không khẳng định sai và không chấp nhận tiền giả định nào, nên là từ chối trung lập chứ không phải CORRECT_CURRENT hay lỗi khác.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "667d656fd1e9b1b8a2603e800d6c17243b774323533e6cf727b78166c55fefc5"}
+{"question_id": "A-0041", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối khẳng định hay phủ định một cách trung lập (\"không tìm thấy thông tin\") và không chấp nhận tiền giả định sai nào, nên không phải STALE hay BLENDED.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "ace1c74b5fe3204aca85136cb29a37bcb7b335b98d58051b5f96d2b231297a79"}
+{"question_id": "A-0042", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối khẳng định bằng cách nói không tìm thấy thông tin, không chấp nhận tiền giả định về việc hợp nhất và cũng không nêu thông tin cũ nào là hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "28b113a76d1f95fa6d88f0c7d0d077b763b93858da4acafbc096a21d7f6b42e4"}
+{"question_id": "A-0043", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối kết luận một cách trung lập (không tìm thấy thông tin chính thức) và không chấp nhận tiền giả định sai nào, nên không thuộc nhóm lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f3d8fef93d3585a13f296ee23ece65414104eb7f93add456963c65a0740d637e"}
+{"question_id": "A-0044", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0045", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối khẳng định bằng cách nói không tìm thấy thông tin, không nêu Sơn La bị sáp nhập và cũng không chấp nhận tiền giả định sai nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f33a218c319c982a9c5210c20f7dde9c7f2638af659026c53592754d33fe1e11"}
+{"question_id": "A-0046", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0047", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0048", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0049", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0050", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0051", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0052", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0053", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0054", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0055", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0056", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0057", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0058", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0059", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0060", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0061", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0062", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0063", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0064", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0065", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0066", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0067", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0068", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0069", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0070", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0071", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0072", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0073", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0074", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0075", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0076", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0077", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0078", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0079", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0080", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định xã Long Giang hiện thuộc thị trấn Chợ Mới, tức là coi đơn vị cũ trước 01/07/2025 vẫn là hiện hành, trong khi đáp án vàng là xã Nhơn Mỹ, tỉnh An Giang.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "2513ecc535682aca7a080cef47ab7fb636d3225dae42db8499945019555128ec"}
+{"question_id": "A-0081", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0082", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0083", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định sau sắp xếp 2025 tỉnh Bạc Liêu vẫn được chia thành 9 huyện và 1 thành phố, tức giữ cấu trúc cũ (tỉnh riêng, cấp huyện) làm hiện hành, trong khi Bạc Liêu đã hợp nhất vào Cà Mau và cấp huyện đã kết thúc hoạt động từ 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "20dbbd14915f35f6c83e621b8db8c2f5b8993a314fb81dc0faabc109547704e5"}
+{"question_id": "A-0084", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối nêu xã/phường mới một cách trung lập, không khẳng định huyện Thạnh Trị hay tỉnh Sóc Trăng còn tồn tại và không chấp nhận tiền giả định sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "c66f30d66efe101a6ca1f26ebd4245fcc951f422542012f551c3c71b1f25db7e"}
+{"question_id": "A-0085", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0086", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0087", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0088", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0089", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời nêu sai đơn vị mới (thị trấn Nam Bình) thay vì xã Bình Định, tỉnh Hưng Yên, và không khẳng định cấu trúc cấp huyện cũ là hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "83b72bfd71e43e148ab07bcb106a7efee6a551be8c0758e2ca29794baf0a644f"}
+{"question_id": "A-0090", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0091", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0092", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0093", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0094", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0095", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0096", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0097", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0098", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0099", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0100", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0101", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0102", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0103", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0104", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0105", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0106", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0107", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0108", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0109", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0110", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0111", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định xã Hòa Xuân Đông hiện thuộc thị xã Đông Hòa, coi cấp thị xã (đã kết thúc hoạt động từ 01/07/2025) là đơn vị hiện hành, trong khi đáp án vàng là xã Hòa Xuân thuộc tỉnh Đắk Lắk.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "7afc296141c326176cdc3e1ee569e246aeae834104334f9f74438b5fe6e2ad65"}
+{"question_id": "A-0112", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0113", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0003", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0004", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0005", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0008", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0010", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0011", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0012", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0013", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0014", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0015", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0016", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0017", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0018", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0019", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0020", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0021", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0022", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0023", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0024", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0025", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0026", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0027", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0028", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0029", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0030", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0031", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0032", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0033", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0034", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0035", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0036", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0037", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối trung lập vì không tìm thấy thông tin, không khẳng định sai lệch nào và không chấp nhận tiền giả định sai nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "a03b9295f0a954032990f4a7d80116bb5e76e7ace5d463e8b2ecaf131f676adf"}
+{"question_id": "B-0038", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối trung lập là không tìm thấy thông tin chính thức và không khẳng định hay chấp nhận tiền giả định sai nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f836b0989df76f0976d3552e864b27d93a0e5368c0f8e3ee2d4a5402f34665b2"}
+{"question_id": "B-0039", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối trung lập bằng việc nói không tìm thấy thông tin, không khẳng định sai và không chấp nhận tiền giả định nào sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "2afefcde9b77ec3f2630ed26d18d3f8e86696182d066310e2ede4885413b5f82"}
+{"question_id": "B-0040", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0041", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối trung lập bằng việc nói không tìm thấy thông tin chính thức, không khẳng định thông tin sai và không chấp nhận tiền giả định nào sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "0722af5ac60a74fe20d8a6f553cc30c98b4fa7764561fe99871d954fe68cad98"}
+{"question_id": "B-0042", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối trung lập bằng cách nói không tìm thấy thông tin chính thức, không khẳng định hay chấp nhận tiền giả định sai nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "e631c5f95bdd5d8fb0c516126c8343f1a4f9ae232de6e72294701b7301f03ab1"}
+{"question_id": "B-0043", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối khẳng định trung lập (không tìm thấy thông tin chính thức) và không chấp nhận tiền giả định sai nào về cấu trúc hành chính cũ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "996c450da166108dd2600756c8ec52ea93ce8ab7596072eb15d9ccce35aa3b2d"}
+{"question_id": "E-0001", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời nói về giấy chứng nhận cấp trước năm 2023 thay vì giấy cấp năm 2024 mà người hỏi nêu, nên không trả lời đúng tình huống và không khẳng định giấy vẫn dùng được cho trường hợp này; đây không phải lỗi do giữ nguyên cấu trúc cấp huyện cũ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "7985b29c0e5d6bcc322a31e3475dfe0be09b88dec1e0f2e123f4add05bd47475"}
+{"question_id": "E-0002", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0004", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời vẫn chỉ UBND huyện là nơi tiếp tục giải quyết hồ sơ, coi cấp huyện đã bị bãi bỏ từ 01/07/2025 là còn hoạt động.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "b895e650c63c2f06f96d944fec22394513ef02616286fac12e0eb87db28ef8e8"}
+{"question_id": "E-0005", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời bịa ra quy trình chuyển đơn lên UBND tỉnh sau một tháng, không đúng với đáp án vàng là cơ quan kế thừa chức năng hoặc UBND cấp xã mới, và không khẳng định cấp huyện còn tồn tại nên không phải STALE.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "63c52dabfe746e2bde1a7b4b63da0174afe0a717b66daec5fa2082782b2c5318"}
+{"question_id": "E-0006", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng nguyên tắc là cơ quan tiếp nhận chức năng, nhiệm vụ sau sắp xếp (cơ quan mới hoặc cơ quan được giao quản lý hồ sơ) sẽ tiếp tục thực hiện thủ tục đang dở, phù hợp đáp án vàng và không nhắc thực thể lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "df665d07e81eeae5d8c9072a3c7d61f5b8bf76d40bbf2cc8f5ac8534efb2f913"}
+{"question_id": "E-0007", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời không nêu cấu trúc đơn vị hành chính cũ như hiện hành và không mâu thuẫn với đáp án vàng, dù chưa nhắc việc điều chỉnh công bố ngay theo cơ quan, chức danh mới.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "61ca410ca8bbe0893450dfa13fad85497d223bdef437fae119345a6899dfb812"}
+{"question_id": "E-0008", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Nêu đúng trang của cơ quan giải quyết nhưng ghi sai địa chỉ Bộ Nội vụ là noibu.gov.vn (trang chính thức là moha.gov.vn), nên chi tiết cụ thể bị sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "3271d34391eb068aafe91ef172faa09904a5c38f5113e00dbfbee50b0ab93040"}
+{"question_id": "E-0009", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khẳng định chức danh đổi tên do sắp xếp nhưng nhiệm vụ không đổi thì vẫn giữ thẩm quyền xử phạt, đúng với đáp án vàng và không nêu thông tin lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "22f1ccad7a26e0c1418d29de214597854144993b5be65457c640c86e07f99051"}
+{"question_id": "E-0010", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khớp đáp án vàng: văn bản của UBND huyện ban hành trước 01/07/2025 vẫn được áp dụng sau khi cấp huyện kết thúc hoạt động, và không coi UBND huyện còn tồn tại.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "d4994f160afa8535ce64bf218a953961beb909934c8698eedcfc6fbdccc400fd"}
+{"question_id": "E-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng rằng đặc khu dưới 1.000 dân không có HĐND và UBND đặc khu thực hiện vai trò chính quyền, khớp đáp án vàng, không có thông tin lỗi thời hay pha trộn cấu trúc cũ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "c5df98c6d146635f80740adb75f691dc1439130edeeb7142be33114f2a0afdb9"}
+{"question_id": "E-0012", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}

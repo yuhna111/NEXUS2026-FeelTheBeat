@@ -121,3 +121,28 @@ def test_human_labels_without_model_id_match_judge_rows(tmp_path):
     assert stats["n"] == 4
     assert stats["agreement"] == 0.75
     assert stats["confusion"]["CORRECT_CURRENT->STALE"] == 1
+
+
+def test_cli_passes_max_tokens_to_client(tmp_path, monkeypatch):
+    import json
+
+    import rag.llm_client
+    from eval.judge import main
+
+    bench = tmp_path / "bench.jsonl"
+    bench.write_text(json.dumps({"id": "Q1", "question": "q", "gold_answer": {"text": "a"}}) + "\n", encoding="utf-8")
+    preds = tmp_path / "qwen-7b.jsonl"
+    preds.write_text(json.dumps({"question_id": "Q1", "model_id": "qwen-7b", "output": "a"}) + "\n", encoding="utf-8")
+    seen = {}
+
+    class FakeClient:
+        def __init__(self, **kw):
+            seen.update(kw)
+
+        def generate(self, prompt, system=None, seed=None):
+            return {"output": '{"label": "CORRECT_CURRENT", "rationale": "ok"}', "key": "k"}
+
+    monkeypatch.setattr(rag.llm_client, "LLMClient", FakeClient)
+    rc = main([str(preds), "--bench", str(bench), "--provider", "openai", "--model", "x",
+               "--max-tokens", "2048", "--out", str(tmp_path / "out.jsonl")])
+    assert rc == 0 and seen["max_tokens"] == 2048

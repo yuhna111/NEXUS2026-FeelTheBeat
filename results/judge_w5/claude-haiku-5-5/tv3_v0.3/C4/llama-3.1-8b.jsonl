@@ -1,0 +1,60 @@
+{"question_id": "C-0001", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0002", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0003", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0004", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0005", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0006", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0007", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0008", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0009", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0010", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0011", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0013", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0014", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0015", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0016", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0017", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0018", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0019", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0020", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0021", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0022", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0023", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0024", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0025", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0026", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0001", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Vế trước 01/07/2025 sai: số tỉnh/thành là 58 thay vì 63 và số thành phố trực thuộc trung ương là 5 thay vì 6 (sau 01/01/2025 khi Huế được nâng cấp), nhưng câu trả lời không khẳng định trạng thái cũ còn hiện hành sau 01/07/2025 nên không phải STALE; vế sau (34 đơn vị, 28 tỉnh, 6 thành phố) đúng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "650847fe81cf44df32c83b1c7c67a1a0a0dae2f9080887dadebf0fa7aa2545a6"}
+{"question_id": "D-0002", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời đúng cả hai vế: tỉnh Bà Rịa - Vũng Tàu còn là tỉnh trước 01/07/2025 và sau đó được sắp xếp vào Thành phố Hồ Chí Minh mới, không nêu chi tiết nào sai (chỉ thiếu việc hợp nhất cùng tỉnh Bình Dương).", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "a5956de4ddbe5f365f43e0cfbb52f815140c80629c74b45f738fc4bb0944c047"}
+{"question_id": "D-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả hai vế: trước 01/07/2025 Kon Tum là tỉnh riêng và sau đó đã sáp nhập vào tỉnh Quảng Ngãi mới, không còn là tỉnh riêng, và không có chi tiết phụ nào bị sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "b7a57cad07fb5a8e147309ed6108a863ba0cfeecdd05accf88087bf1d93bec0e"}
+{"question_id": "D-0004", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0005", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0006", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0007", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Đúng cả hai vế: trước 01/07/2025 Bến Tre và Trà Vinh là hai tỉnh riêng, sau đó được sắp xếp để thành lập tỉnh Vĩnh Long mới, không nêu lại thực thể cũ như đang tồn tại.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "aa42c856d7040d49d7b0ff9868fe628b2622f9119fc8b7a5eb0fa844a8403b07"}
+{"question_id": "D-0008", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Vế sau nêu có thay đổi nhưng vẫn trộn thực thể cũ vào: tách tỉnh Hải Dương thành 'thành phố Hải Dương' và Hải Phòng, trong khi thực tế tỉnh Hải Dương đã hợp nhất vào thành phố Hải Phòng mới.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "5a9a24bcdc6f49ec824c52d6ef9f1b97f3c77d89546e105fa9044ba521d1e6af"}
+{"question_id": "D-0009", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Vế trước đúng (huyện Lý Sơn thuộc tỉnh Quảng Ngãi) và vế sau đúng (sắp xếp thành đặc khu Lý Sơn), không trộn cấu trúc cũ vào vế sau, dù chưa nêu rõ cấp xã và tỉnh trực thuộc.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "328a91d1b1f9d81e963e100088bfd794b1c738c08ab70db4a34903dd7fd86c82"}
+{"question_id": "D-0010", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0011", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0012", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Vế sau 01/07/2025 nêu đúng việc chuyển thành đặc khu Cồn Cỏ và đặc khu Hoàng Sa, không khẳng định cấu trúc cũ còn hiệu lực; vế trước tuy sơ sài (không nêu rõ là cấp huyện) nhưng không có nội dung sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "addac949631fea3d99e7edd59a97958515d7312725c3aabc24e79e0d7ed72c57"}
+{"question_id": "D-0013", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời nêu sai số lượng cấp xã trước 01/07/2025 (867), không nêu các loại hình xã, phường, thị trấn trước đó, và không nói thị trấn bị bỏ hay đặc khu được bổ sung sau đó, nên không phải STALE vì không khẳng định cấu trúc cũ là hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "44ed7820d78293d17d61588e9c3130c2580a933c128df41eff6f9dcec5fcdad7"}
+{"question_id": "D-0014", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Vế trước đúng (các phường không có HĐND phường), vế sau đúng (có HĐND và UBND phường theo Luật 72/2025/QH15), và không có thông tin lỗi thời hay chi tiết sai nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "bbeace9b07a314e6224d487678b6d45329fae79cad34abf64db23cfd808e537a"}
+{"question_id": "D-0015", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0016", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng việc không bầu mà chỉ định các chức danh HĐND và UBND sau sắp xếp, với đúng thẩm quyền của UBTVQH, Thủ tướng và Thường trực HĐND tỉnh, khớp đáp án vàng và không khẳng định trạng thái cũ còn hiệu lực.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f0792ad25e7e60ee476da21cd0e45af269f7ddae1ff4989d0751d95603f0f2e7"}
+{"question_id": "D-0017", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0018", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Vế sau 01/07/2025 đúng (HĐND cấp tỉnh giải tán, UBTVQH phê chuẩn), nhưng vế trước lại bỏ trống bằng câu \"không có thông tin\" thay vì nêu HĐND cấp huyện giải tán với phê chuẩn của HĐND cấp tỉnh, nên không đủ hai vế để đạt CORRECT_CURRENT; không khẳng định cấu trúc cũ là hiện hành nên không phải STALE.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "24746354630780c0a236fd65dfec97136d6e85dc64460fa837495a5a52a6b3a2"}
+{"question_id": "D-0019", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng hai trường hợp theo đáp án vàng: giữ nguyên tên gọi thì tiếp tục tính khóa HĐND cũ, còn đổi tên hoặc đổi loại đơn vị thì tính lại từ khóa I, và không nêu thực thể lỗi thời nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "09029dff08614aa02d10e3f5a330e0b15dedb281ffc93c98d3ab12f21a5c467d"}
+{"question_id": "D-0020", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0021", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng thẩm quyền của Quốc hội (cấp tỉnh) và Ủy ban Thường vụ Quốc hội (cấp xã) cho cả hai vế trước và sau 01/07/2025, không có chi tiết sai và việc nhắc cấp huyện đã bãi bỏ là đúng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "a5b0765e5af67dc0fc6ddb8aabd09b1dc26b6c50b74b47612a3030af19d47c6c"}
+{"question_id": "D-0022", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0001", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0002", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0003", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0004", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0005", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0006", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0007", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0008", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0009", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0010", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0011", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0012", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}

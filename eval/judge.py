@@ -220,6 +220,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     ap.add_argument("--human-labels", type=Path, nargs="*", default=[])
     ap.add_argument("--out", type=Path)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--max-tokens", type=int, default=256,
+                    help="Output cap per judge call; raise it for models that think before answering (e.g. Claude Haiku 5.5)")
     args = ap.parse_args(argv)
 
     bench = {q["id"]: q for q in read_jsonl(args.bench) if q.get("id")}
@@ -253,7 +255,7 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     from rag.llm_client import LLMClient
 
-    client = LLMClient(provider=args.provider, model=args.model, temperature=0.0, max_tokens=256)
+    client = LLMClient(provider=args.provider, model=args.model, temperature=0.0, max_tokens=args.max_tokens)
     vocab = load_vocab(DEFAULT_ENTITY_MAPS, bench.values())
     rows = judge_predictions(all_preds, bench, client, template=template, only_pending=args.only_pending, vocab=vocab)
 
