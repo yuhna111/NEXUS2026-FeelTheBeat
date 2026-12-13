@@ -21,7 +21,7 @@ Cột "Trả lời đúng hiện hành" tính lại 08/12 sau bản sửa `fix/y
 McNemar chính xác hai phía, SR⁺ C0 so với C4 (cặp theo câu, 308 cặp):
 Gemini 178 câu chỉ lỗi ở C0 / 4 câu chỉ lỗi ở C4, p ≈ 1e-47; Qwen 121 / 7, p ≈ 6e-28; Llama 107 / 2, p ≈ 2e-29.
 
-Ngày 10/12, TV1 tự sửa 3 nhãn của mình (H0280, H0286, H0382; Llama C0, câu đối chứng B-0037, B-0038, B-0041) từ STALE sang ABSTAIN khi đọc lại: câu trả lời là từ chối, không nêu đơn vị cũ, xã vẫn tồn tại nên R6 không áp dụng. Việc sửa diễn ra trước khi đóng băng 11/12 nhưng sau khi đã thấy kết quả; nhãn gốc giữ trong `label_original` của `outputs/human_w5/labels/TV1.jsonl`. Ba câu này không thuộc phần chấm chồng nên κ không đổi.
+Ngày 10/12, TV1 tự sửa 3 nhãn của mình (H0280, H0286, H0382; Llama C0, câu đối chứng B-0037, B-0038, B-0041) từ STALE sang ABSTAIN khi đọc lại: câu trả lời là từ chối, không nêu đơn vị cũ, xã vẫn tồn tại nên R6 không áp dụng. Việc sửa diễn ra trước khi đóng băng 11/12 nhưng sau khi đã thấy kết quả; nhãn gốc giữ trong `label_original` của `outputs/human_w5/labels/TV1.jsonl`. Ba câu này không thuộc phần chấm chồng nên κ không đổi. Phân tích độ nhạy với nhãn gốc: Llama C0 SR⁺ 36,7% (31,5–42,2), McNemar 110 / 2.
 
 
 Lưu ý khi đọc: Llama có SR thấp ở C0 nhưng tỷ lệ đúng cũng thấp nhất (13%); phần còn lại chủ yếu là OTHER_ERROR và ABSTAIN, không phải "ít lỗi thời hơn" theo nghĩa hiểu biết tốt hơn.
