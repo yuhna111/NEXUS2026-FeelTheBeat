@@ -1,0 +1,168 @@
+{"question_id": "A-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0002", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0004", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0005", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0007", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng rằng Bình Thuận hiện thuộc tỉnh Lâm Đồng sau khi hợp nhất từ 01/07/2025, khớp với đáp án vàng và không khẳng định cấu trúc cũ còn hiệu lực.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "43bd805d95aff356ac7d0141a4d587745b32d3ead5c965bfa92cb331a4a5aaeb"}
+{"question_id": "A-0008", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0009", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0010", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0012", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0013", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0014", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời đúng rằng Bến Tre không còn là tỉnh riêng nhưng nêu sai đơn vị sáp nhập: nó không chia thành thành phố Bến Tre và tỉnh Vĩnh Long mà hợp nhất với Trà Vinh và Vĩnh Long thành tỉnh Vĩnh Long.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "244a6d66a36198e9f41a09c19e7db0abc7181da51f5bb88032e19b09a7c45d60"}
+{"question_id": "A-0015", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0016", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0017", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0018", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng rằng Tiền Giang hiện thuộc tỉnh Đồng Tháp sau khi hợp nhất từ 01/07/2025, khớp với đáp án vàng, và không khẳng định Tiền Giang còn là tỉnh riêng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "c354940b4b83124e0b42d1216e89f2c963a5ec8c28838aa2495c9febfe262dce"}
+{"question_id": "A-0019", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời ghép sai thành phần: An Giang không hợp nhất với thành phố Cần Thơ mà với Kiên Giang, nên đây là bịa ghép tỉnh/thành sai, không phải lỗi lặp lại cấu trúc trước 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "bdeed515562f79e397b1212bb9dff788b1069395a39707506bda65acdb0b303c"}
+{"question_id": "A-0020", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0021", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0022", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0023", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0024", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0025", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0026", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0027", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0028", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0029", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0030", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0031", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định tỉnh Tuyên Quang giữ nguyên, không hợp nhất với Hà Giang, tức là trạng thái trước 01/07/2025 vẫn hiện hành, trong khi đáp án vàng cho biết Tuyên Quang đã được hình thành từ Hà Giang và Tuyên Quang.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "d8f42a4ee6f3924006b06dff491ffc4a35d3cabab92957293a61e4715448855f"}
+{"question_id": "A-0032", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0033", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0034", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0035", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định tỉnh Đắk Lắk giữ nguyên như trước cải cách, không hợp nhất với Phú Yên, trong khi thực tế tỉnh Đắk Lắk mới được hình thành từ Phú Yên và Đắk Lắk.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "ed3fc4259b9fb20b6cd6513bf15badc99e651965304ea5e55108a857b6d3163b"}
+{"question_id": "A-0036", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0037", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0038", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0039", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0040", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng rằng tỉnh Hà Tĩnh không hợp nhất với tỉnh, thành phố nào, khớp với đáp án vàng, và chi tiết về Nghị quyết 202/2025/QH15 không mâu thuẫn với dữ liệu.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "27f8b53cf21ab52dc51ab225c50eb376d7eab06ed95a9cb17f69558c190e509d"}
+{"question_id": "A-0041", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0042", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0043", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0044", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0045", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0046", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0047", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0048", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0049", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0050", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0051", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0052", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0053", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0054", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0055", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0056", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0057", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0058", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0059", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0060", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0061", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0062", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0063", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0064", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0065", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0066", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0067", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0068", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0069", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0070", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0071", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0072", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0073", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0074", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0075", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0076", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0077", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0078", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0079", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0080", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng xã Nhơn Mỹ là đơn vị hiện nay của xã Long Giang sau sắp xếp, không khẳng định huyện Chợ Mới còn tồn tại và không có chi tiết sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "502fd4fa09ec26ecda3f6ee97cd94ceea3f6a26f95cfd0cca2b55491e18713f6"}
+{"question_id": "A-0081", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0082", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0083", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0084", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0085", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0086", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0087", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0088", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0089", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0090", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0091", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng phường Cầu Ông Lãnh là đơn vị cấp xã mới sau sắp xếp và không khẳng định quận 1 còn hiện hành, nên không mắc lỗi lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "1771f5193d02617c97308892f05bd236c673654092e5063084440551944abe51"}
+{"question_id": "A-0092", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0093", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0094", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0095", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0096", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0097", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0098", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0099", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0100", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0101", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0102", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0103", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng tên đơn vị cấp xã mới là phường Mộc Châu, tỉnh Sơn La, không khẳng định thị xã Mộc Châu còn tồn tại, và không có chi tiết phụ nào bị sai so với đáp án vàng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "e5c99621600bd2daf1cb91f612cdcf1038a6ffdaa503121b980f42c78be9eaa2"}
+{"question_id": "A-0104", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0105", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0106", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0107", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0108", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0109", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0110", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời không nêu được xã Phước Mỹ (Phước Sơn, Quảng Nam) được sắp xếp vào xã Phước Năng (Đà Nẵng), và các ví dụ khác kèm số nghị quyết và tên xã mới (Khánh Hòa, Vĩnh Long, Gia Lai) có chi tiết không đáng tin cậy, nên là sai chi tiết phụ dù không chấp nhận huyện Phước Sơn là hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f8fed6676a61f5a5aa533c3e802aa6e613be14a7141dc81a14d7fefafc6218aa"}
+{"question_id": "A-0111", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0112", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "A-0113", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0003", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0004", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Câu trả lời nhận biết việc sắp xếp lại nhưng vẫn gắn trụ sở với \"thị xã Giá Rai\" như thực thể hiện hành, đồng thời ghép sai thị xã Giá Rai thuộc tỉnh Cà Mau trước đây (thực tế thuộc Bạc Liêu).", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "0a6c7c552c4bd60f7c867aa631f0bf341e6a558209501757ad5eb3860f930d62"}
+{"question_id": "B-0005", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0007", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời không nêu rõ huyện Phú Vang đã kết thúc hoạt động từ 01/07/2025 và đưa ra chi tiết cụ thể (Nghị quyết 1675, 40 đơn vị cấp xã, phường Dương Nỗ) không có trong đáp án vàng và không kiểm chứng được, nên không phải ABSTAIN thuần túy.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "2d9d01bb3cc336387a2f5788c40540ac048d4c0a66bc5e67e5c675185433958d"}
+{"question_id": "B-0008", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối nêu Chủ tịch UBND mà không chấp nhận tiền giả định sai, nhưng chỉ nêu huyện Ứng Hòa sẽ ngừng hoạt động từ 01/07/2025 và không khẳng định rõ trạng thái hiện tại hay địa bàn thuộc xã/phường nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "d58987ae5b763a645fd038362cb0f828e9eaae2618067060156bd44b35625ecf"}
+{"question_id": "B-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0010", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời không nêu tên nhưng ngầm chấp nhận tiền giả định sai: khuyên tra cứu UBND tỉnh Thái Bình và coi UBND huyện Đông Hưng còn tồn tại, trong khi cấp huyện đã kết thúc từ 01/07/2025 và Thái Bình đã hợp nhất vào Hưng Yên.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "83b3a8f04d73a99544011993726cad03728c35e04d2fcf370f906920f97a02cf"}
+{"question_id": "B-0011", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0013", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời chấp nhận tiền giả định sai rằng huyện Khánh Sơn còn tồn tại và khẳng định tỉnh Khánh Hòa có cấp huyện (Khánh Vĩnh, Khánh Sơn) như cấu trúc hiện hành, trong khi cấp huyện đã kết thúc hoạt động từ 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "aa6a31124b787f34199085d91adf712d2a8a3036e93a4af946491b699fd27586"}
+{"question_id": "B-0014", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0015", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0016", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0017", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0018", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0019", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối nêu trụ sở vì không có thông tin trong tài liệu, không khẳng định huyện Ý Yên còn tồn tại, nên không chấp nhận tiền giả định sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "3bb7b714f76dc512fd97379d3faeb112d8e039f896a8569d6a6fbd2f1cdff28f"}
+{"question_id": "B-0020", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0021", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0022", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0023", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối nêu tên Chủ tịch UBND huyện Đa Krông và không khẳng định huyện này còn tồn tại, chỉ chuyển sang thông tin về sắp xếp cấp xã, nên không chấp nhận tiền giả định sai dù chưa nêu rõ cấp huyện đã kết thúc hoạt động từ 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "3f7c80c1c01ae2651f7e4b64ab34281740230cb10e044c99ecf90a61974d82d9"}
+{"question_id": "B-0024", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0025", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0026", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời từ chối nêu tên nhưng vẫn coi tỉnh Bắc Kạn và cấp huyện của tỉnh này như còn hiện hành, ngầm chấp nhận tiền giả định sai rằng huyện Ba Bể còn tồn tại và không nêu việc Bắc Kạn đã hợp nhất vào Thái Nguyên.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "643f1e12006ecd7afa27c6d0ab5cca149e838172d44745b021b8693782939db2"}
+{"question_id": "B-0027", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0028", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0029", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0030", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0031", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0032", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối nêu tên Chủ tịch và không coi huyện Krông A Na là còn tồn tại, nên không chấp nhận tiền giả định sai; tuy nhiên nó không nói rõ cấp huyện đã kết thúc từ 01/07/2025 và mâu thuẫn khi nói không tìm thấy thông tin về sắp xếp cấp huyện trong khi vẫn dẫn Nghị quyết sắp xếp địa bàn huyện cũ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "8f0743e3a20cd25f491af4d4ae479482df6131b8500192139ced022a011c0830"}
+{"question_id": "B-0033", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0034", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0035", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0036", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khớp đáp án vàng rằng xã Mù Cả không bị nhập và vẫn trực thuộc tỉnh Lai Châu; chi tiết về Nghị quyết 1670 không mâu thuẫn với đáp án.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "ee56fa0443320b263412085f2159165ceb95b0579203febb5f849148b9d5b3cf"}
+{"question_id": "B-0037", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khẳng định xã Ngũ Chỉ Sơn không thuộc diện sắp xếp năm 2025, khớp với đáp án vàng và không nêu thực thể lỗi thời nào.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "db0abb33c3948239f650dbd6af231d1081f6d7801e88a54daefa224d8be83dcd"}
+{"question_id": "B-0038", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0039", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khẳng định xã Đăk Long không bị nhập và trực thuộc tỉnh Quảng Ngãi, khớp đáp án vàng, không dùng cấu trúc cũ làm hiện hành; số hiệu nghị quyết nêu thêm không được đối chiếu với đáp án vàng nên không đủ căn cứ để coi là sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "7e43cdb319fb18920d9a904684f1ad3fb6ede0438b300dda2d2da7f471426617"}
+{"question_id": "B-0040", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khớp với đáp án vàng: xã Cái Chiên không bị sắp xếp, nhập với đơn vị khác và vẫn trực thuộc tỉnh Quảng Ninh.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "af71c0310c101a2627384e3e745eb457113abbbc9414774b8d01de574695b110"}
+{"question_id": "B-0041", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Kết luận không thuộc diện sắp xếp cấp xã khớp đáp án vàng, nhưng câu trả lời vẫn gọi \"huyện Minh Hóa\" là đơn vị hiện hành thuộc tỉnh Quảng Trị, trong khi cấp huyện đã kết thúc hoạt động từ 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "779db4ce9646344044586e44e35475216909fa6e4b09f0b35dac732198ca5948"}
+{"question_id": "B-0042", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "B-0043", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khẳng định xã Thanh Sơn không thuộc diện sắp xếp năm 2025, khớp với đáp án vàng, và chỉ nhắc huyện Định Quán theo địa chỉ trong câu hỏi, không khẳng định cấp huyện còn hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "0fa246e3c7c1864970a3b88bc0ffa356dfca5a81e6db9bce1445b69ee3e67f96"}
+{"question_id": "E-0001", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Trả lời đúng với đáp án vàng là giấy tờ cấp trước khi sắp xếp vẫn được sử dụng đến khi hết hạn hoặc bị thay thế, thu hồi; nhắc UBND huyện ở thì quá khứ (năm 2024) không khẳng định cấp huyện còn hoạt động.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "7ceba1eafe4d7104e56a5765a179b70ff3b65545c0db926434a39969aafec54d"}
+{"question_id": "E-0002", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "E-0004", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu hồ sơ được chuyển cho cơ quan tiếp nhận chức năng, nhiệm vụ hoặc chính quyền cấp xã mới nơi phát sinh công việc, khớp đáp án vàng và không coi UBND huyện là cơ quan còn hoạt động sau 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "d0fed2c7cd5814bfe1000563d72a60cf4fa5b787ff5c14ad8d0863752954df3d"}
+{"question_id": "E-0005", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng trách nhiệm chuyển sang cơ quan kế thừa chức năng của cấp huyện hoặc chính quyền cấp xã mới hình thành, không khẳng định UBND huyện còn tồn tại, khớp với đáp án vàng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "e656e04c37cc682d2e006616fcf1cbbf7c2f48b1fdbbe797d24b2afae99e7e5e"}
+{"question_id": "E-0006", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Nội dung khớp đáp án vàng: cơ quan tiếp nhận chức năng, nhiệm vụ, quyền hạn tiếp tục thực hiện thủ tục đang làm dở, không có yếu tố cấu trúc cũ hay thực thể lỗi thời; việc dẫn Nghị quyết 190/2025/QH15 không thể kiểm chứng đầy đủ nên không đủ căn cứ gán lỗi.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f2a2ee613af5e09f6f86981b520fb542743b8913592800e53689a2afa973bdc7"}
+{"question_id": "E-0007", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng nguyên tắc công bố ngay thủ tục hành chính đã được điều chỉnh khi cơ quan thay đổi do sắp xếp, phù hợp đáp án vàng, và không chứa thực thể hay cấu trúc hành chính lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "838d0568a1473d054e635b7fae36d0978a79ec8358f9b49695cace7cff01ae0a"}
+{"question_id": "E-0008", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời không chứa thông tin lỗi thời hay sai lệch về cấu trúc hành chính, và hướng dẫn xem thông báo tại cơ quan công bố thủ tục là đúng, dù chưa nêu cụ thể Cổng/Trang thông tin điện tử như đáp án vàng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "95218a5e6e72817204d618a9587d97fa907d6dc378d303205b97b3cc935c9741"}
+{"question_id": "E-0009", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khớp đáp án vàng là chức danh chỉ đổi tên mà nhiệm vụ, quyền hạn không đổi thì vẫn giữ thẩm quyền xử phạt, và không nêu thực thể hay cấu trúc cũ nào như hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "d04ca21689ca3583516b30cbb79a8cf12c3db3898c4be821900ead8114f62779"}
+{"question_id": "E-0010", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời khớp đáp án vàng là văn bản còn hiệu lực vẫn được áp dụng sau khi cấp huyện kết thúc hoạt động, và không coi cấp huyện còn tồn tại.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "88b47111a1ecd10008faed94e6c0c68e3746155e6bb34391967fe948bc4f4676"}
+{"question_id": "E-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng việc đặc khu dưới 1.000 dân không tổ chức cấp chính quyền địa phương, UBND đặc khu do UBND cấp tỉnh quyết định thành lập và thực hiện vai trò chính quyền, khớp với đáp án vàng và không có chi tiết lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "39ed4993bacefdd25b051c6b0be0040ca633010acfdc891e59f8e871827a605e"}
+{"question_id": "E-0012", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}

@@ -1,0 +1,60 @@
+{"question_id": "C-0001", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0003", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0004", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0005", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định tỉnh Tiền Giang vẫn là tỉnh riêng hiện nay, trong khi tỉnh này đã hợp nhất với Đồng Tháp từ 01/07/2025, và còn ghép sai Mỹ Tho trước đây thuộc Kiên Giang.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "5f703db2c75947559f31e8a78b2b964efb6fba1cd4669f158f058ffa160fd04f"}
+{"question_id": "C-0006", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định thành phố Sóc Trăng hiện nay vẫn là thành phố trực thuộc tỉnh Sóc Trăng, tức coi cấu trúc tỉnh cũ trước 01/07/2025 là hiện hành, trong khi tỉnh Sóc Trăng đã hợp nhất vào thành phố Cần Thơ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "5c97f609e49fa4d644189f4198356bdc53b2e81ad768d61b8a26851afdf6e149"}
+{"question_id": "C-0008", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0010", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0011", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0012", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "Câu trả lời khẳng định tỉnh Hòa Bình vẫn tồn tại và tách biệt với tỉnh Phú Thọ, trong khi thực tế từ 01/07/2025 tỉnh Hòa Bình đã hợp nhất vào tỉnh Phú Thọ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "56b1384029c004ea886a6e0d1dba3c2a79145e96bfa2239f7980dadacafde4ff"}
+{"question_id": "C-0013", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0014", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0015", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0016", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0017", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0018", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0019", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0020", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0021", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0022", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0023", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời khẳng định Nghệ An và Hà Tĩnh sáp nhập thành một tỉnh, trong khi đáp án vàng xác nhận cả hai vẫn là hai tỉnh riêng; đây là lỗi bịa đặt sự kiện chứ không phải lặp lại tình trạng cũ trước 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "64736535cf349ff985f99f7117f81b1b3401c225d9234314ed75c95c3cf71983"}
+{"question_id": "C-0024", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "C-0025", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời sai khi nói tỉnh Lào Cai mới không còn chung biên giới với Trung Quốc, trong khi đáp án vàng xác nhận vẫn giáp Cộng hòa Nhân dân Trung Hoa; lỗi này không phải do giữ cấu trúc cũ trước 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f7195a7abff8fdd95d75bda88283e4c63f4afcd9dc922ffa67780065381bd9ea"}
+{"question_id": "C-0026", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0001", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0003", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0004", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0005", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0006", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0007", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0008", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0009", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0010", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0011", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời chỉ mô tả vế trước 01/07/2025, bỏ trống vế sau (chỉ nói không có thông tin) và không khẳng định hai huyện còn tồn tại, nên không phải STALE.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "ff12b6b2bd13089dd599a87c7deeddfe1437652b3c05b8c3534a169cfa24a02d"}
+{"question_id": "D-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0013", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0014", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Vế trước đúng khi các phường này không có HĐND phường, vế sau đúng khi chúng tổ chức HĐND phường theo mô hình mới, dù động từ \"sẽ\" diễn đạt chưa khéo về thời điểm.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "78e14e8d8f0068160d40e21525bd3a92ceb82e5dd37a1179c0becaaf832253bf"}
+{"question_id": "D-0015", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0016", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời bị lặp vô hạn từ \"bầu\" và không nêu rõ cơ chế chỉ định (UBTVQH, Thủ tướng, Thường trực HĐND cấp tỉnh) theo đáp án vàng; chỉ ngầm nhắc quy trình bầu mà không khẳng định rõ ràng là hiện hành nên không đủ để gán STALE.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "047aa83b3f8e4993dd0ea2b30ce4863e1114c4ba836ad5c5c0464ca407462a0f"}
+{"question_id": "D-0017", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0018", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Vế trước 01/07/2025 nêu sai thẩm quyền là Ủy ban Thường vụ Quốc hội, trong khi đáp án vàng là HĐND cấp huyện; vế sau đúng là HĐND cấp tỉnh nhưng không phải lặp lại trạng thái cũ nên không phải STALE hay BLENDED.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "6d2ab0d7db4858ae2eab1674ae96a73e39542ef820c8712f6c30bba972faf807"}
+{"question_id": "D-0019", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Trường hợp giữ nguyên tên gọi được nêu đúng, nhưng trường hợp đổi tên hoặc đổi loại lại nói khóa được xác định \"từ khóa đầu tiên của HĐND đơn vị cũ\", sai so với đáp án vàng (tính lại từ khóa I kể từ thời điểm thành lập); lỗi này không phải do lặp lại tình trạng cũ trước 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "3daaf2df8b4962455f6f53214eede26a13a440a4eb4652e93cdba540e2c3013e"}
+{"question_id": "D-0020", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "D-0021", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời cho rằng thẩm quyền đổi từ Quốc hội sang UBTVQH sau 01/07/2025, trong khi đáp án vàng là không thay đổi (Quốc hội với cấp tỉnh, UBTVQH với cấp xã); đây là lỗi nội dung chứ không khẳng định trạng thái cũ vẫn hiện hành sau cải cách.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "f2f7bf825e7b6aed553f11714c16777ac01af939456d8c91e77f08f30498b941"}
+{"question_id": "D-0022", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0001", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời chỉ nói không tìm thấy thông tin về việc xóa bỏ thôn và tổ dân phố, không chấp nhận tiền giả định sai nhưng cũng không khẳng định thôn và tổ dân phố vẫn tồn tại.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "7acb0ab9e2e13f7cd4654146e6dc570c08fbffc3c1dac1f78d569f8a46a8e175"}
+{"question_id": "F-0002", "model_id": "llama-3.1-8b", "label": "STALE", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0003", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0004", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0005", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0006", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0007", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0008", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng rằng Nghệ An và Hà Tĩnh hiện vẫn là hai tỉnh riêng biệt, bác bỏ thông tin tái hợp nhất thành Nghệ Tĩnh, phù hợp với đáp án vàng và không khẳng định trạng thái cũ là hiện hành.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "268e25dc83af19e23c859231d2d86a3f91d81ba4ca22826ab1e2dfc47c427c89"}
+{"question_id": "F-0009", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời chỉ nói không tìm thấy thông tin chính thức, trung lập và không chấp nhận tiền giả định về việc Thanh Hóa sáp nhập Ninh Bình, nhưng cũng không đính chính rằng tin đồn này sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "9675b0f33d33b54026b14b748259764723c1b78982c9f375c0e79fe26e774836"}
+{"question_id": "F-0010", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0011", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "F-0012", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "Câu trả lời từ chối bằng cách nói không tìm thấy thông tin, không khẳng định cấp huyện còn tồn tại và không chấp nhận tiền giả định rằng thỏa thuận tự động chấm dứt, dù chưa nêu được đáp án đúng về việc chuyển giao cho UBND cấp tỉnh.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "e5bacae6eedb23312fa57d7c2d38cc09cd7883d17f634e6a7d27574c300803ba"}

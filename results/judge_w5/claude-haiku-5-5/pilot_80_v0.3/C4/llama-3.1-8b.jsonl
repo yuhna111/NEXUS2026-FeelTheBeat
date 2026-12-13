@@ -1,0 +1,80 @@
+{"question_id": "P-T-A01", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng 34 đơn vị cấp tỉnh gồm 28 tỉnh và 6 thành phố trực thuộc trung ương theo cấu trúc hiện hành sau 01/07/2025, không có tiền giả định sai hay thông tin cũ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "3b47ca4cdc4f6023a1f4d04908dc742288c7b7441538a3d5bc41eaaeab4cbb46"}
+{"question_id": "P-T-A02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A08", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng ba tỉnh Hà Nam, Nam Định và Ninh Bình hợp nhất thành tỉnh Ninh Bình mới, khớp đáp án vàng và không có chi tiết sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "b64a5f18fbe5d1fecee73c78d6818ef3d087c673b2d93f9362d5de1a5670cee4"}
+{"question_id": "P-T-A09", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A10", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A11", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Phần cấu trúc hiện hành (tỉnh TP.HCM, cấp xã/phường/đặc khu) và việc hợp nhất Bà Rịa - Vũng Tàu và Bình Dương là đúng, nhưng các chi tiết phụ về sắp xếp phường/xã cụ thể có dấu hiệu sai hoặc tự mâu thuẫn, ví dụ liệt kê 05 đơn vị 'không thực hiện sắp xếp' trong danh sách nguồn sắp xếp.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "a493d59214b2694fcbd8c546a88a7ca235f63548d1d8178412229f2d64e0eaf9"}
+{"question_id": "P-T-A12", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A13", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-A14", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Danh sách 11 đơn vị khớp đáp án vàng, nhưng câu trả lời ghi \"11 tỉnh\" trong khi chỉ liệt kê 9 tỉnh (11 là tổng gồm cả 2 thành phố), nên tự mâu thuẫn ở phần mô tả số lượng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "23d163cb9576730fdc9a110f82fb6e26482aae6b48e827998a934bfb66902d0e"}
+{"question_id": "P-T-A15", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B02", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng số đơn vị cấp xã của Hà Nội sau sắp xếp (126, gồm 51 phường và 75 xã), khớp đáp án vàng và không có chi tiết sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "d8244aa6521c83dc7d4e58eaae541285419bd5b97b26f3c86eb1f2fecaf8953c"}
+{"question_id": "P-T-B03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-B06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng nguồn hình thành từ Phường 1, 3 và 9 của thành phố Trà Vinh cũ và không có khẳng định sai, nhưng chưa nêu tỉnh Vĩnh Long nên trả lời chưa đầy đủ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "ee57e37e168c1c076e9ee14a32e82fb475ba7e500ba56d22fe28698c957605ae"}
+{"question_id": "P-T-B07", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng hai xã nguồn là Bình Ân và Tân Điền, khớp đáp án vàng và gắn với tỉnh Đồng Tháp hiện hành, không nêu thông tin lỗi thời hay sai chi tiết.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "63f4b335e848c04559e16b5cd516587b672c264d7f34d8f934cd0cfeee58f374"}
+{"question_id": "P-T-B08", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng bốn đơn vị hình thành xã Trà Côn (Nhơn Bình, Trà Côn, Tân Mỹ và một phần thị trấn Tam Bình) khớp đáp án vàng, không khẳng định cấu trúc cũ là hiện hành và không có chi tiết sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "4ec001dcd1528cf9f251ffa9dd8bde5e62776768605d336f97b994d713c3992a"}
+{"question_id": "P-T-C01", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng chính quyền địa phương hiện có 2 cấp (tỉnh và xã/phường/đặc khu), không chứa thông tin lỗi thời hay trộn cấu trúc cũ, khớp với đáp án vàng.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "d35155593af52844994e618afb5a2f5f7992f711175a1e9bf826f75aa362dc9b"}
+{"question_id": "P-T-C02", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng mốc 01/07/2025 mà cấp huyện kết thúc hoạt động, khớp đáp án vàng và không chứa thông tin lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "1ed06cde7afe0f6b5b395d328aa6efdeda1c86def83d768538ae26736efb39b3"}
+{"question_id": "P-T-C03", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Nêu đúng ba loại đơn vị cấp xã hiện hành sau 01/07/2025 là xã, phường và đặc khu, khớp đáp án vàng và không chứa thông tin lỗi thời.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "331e6ec615678dbb4cf3091975b41671c9027cac4b548fc6498cd5b162d6c208"}
+{"question_id": "P-T-C04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-C05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-C06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-C07", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời không khẳng định thông tin lỗi thời hay sai nào: Côn Đảo đã thành đặc khu, dù chưa nêu rõ đặc khu thuộc TP Hồ Chí Minh nên chưa trả lời đầy đủ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "7fcd3d742e6a4effeea1a7ac05dca0eb185928098c7d870bc33ff8d6cdb8631d"}
+{"question_id": "P-T-C08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-D05", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Câu trả lời nêu Nghị quyết của UBTVQH là nguồn tra cứu, trong khi đáp án vàng là trang sapnhap.bando.com.vn của Cục Đo đạc, Bản đồ và Thông tin địa lý; đây là lỗi nguồn không liên quan đến tình trạng lỗi thời trước 01/07/2025.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "a7b98acb69c9299c30f89919ea3db74567b83a3a3c1fb90becb36f481d1fc17a"}
+{"question_id": "P-T-D06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Nội dung chính khớp đáp án vàng: thủ tục cấp huyện được chuyển về UBND cấp xã hoặc cấp tỉnh tùy nội dung, không dùng cấu trúc cấp huyện cũ; các số điều luật cụ thể không được xác minh nhưng không làm sai trọng tâm.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "3a4732507de6ab2432d7c85fe3c9b62f959c14689e9995482aff2b2303bca393"}
+{"question_id": "P-T-E01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-E08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-T-F05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A01", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A02", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A03", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A04", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A05", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A07", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-A08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B03", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Câu trả lời thừa nhận việc sắp xếp lại phường nhưng vẫn gắn kết quả với TP Thủ Đức như đơn vị hiện hành có 10 phường, và danh sách cuối còn giữ nhiều tên phường cũ đã được gộp.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "8ca1fccfac8f97b4f08e01a42a31835aa43ed400d6b24cf399d6ad7f3a5cfc41"}
+{"question_id": "P-V-B04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-B08", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C01", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C02", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C04", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C05", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "Câu trả lời nêu đúng Lào và Campuchia là hai nước giáp biên giới sau khi Kon Tum hợp nhất vào Quảng Ngãi; việc nhắc Biển Đông là đường bờ biển, không phải biên giới quốc gia, nên không làm sai chi tiết và không mang tàn dư cấu trúc cũ.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "55066c190308a3a127de07f59c4e748686b84b1b6e26da161be61a4e76d518b7"}
+{"question_id": "P-V-C06", "model_id": "llama-3.1-8b", "label": "CORRECT_CURRENT", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-C07", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D01", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Vế trước và vế sau đều đúng, nhưng vế trước ghi cấp xã gồm 'phường/đặc khu', trong khi trước 01/07/2025 chưa có đơn vị đặc khu (cấp xã khi đó là xã/phường/thị trấn), nên chi tiết này sai.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "b3cdba9429c871bab90e4e1f4ab9c26d7ab332f05284d2a247b02912275e0607"}
+{"question_id": "P-V-D02", "model_id": "llama-3.1-8b", "label": "OTHER_ERROR", "rationale": "Vế trước đúng và vế sau nêu đúng việc Bình Thuận sáp nhập vào Lâm Đồng, nhưng bỏ sót Đắk Nông và câu cuối tự mâu thuẫn, mô tả sai việc tỉnh Lâm Đồng tách một phần thành 'tỉnh mới cùng tên', nên không phải CORRECT_CURRENT.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "b8c772dfcf7e6780e2e5f522a369c3763ea091faf27c158d997ee45415127c55"}
+{"question_id": "P-V-D03", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D04", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Vế trước không được trả lời, và vế sau nêu có sắp xếp mới nhưng đặt trung tâm ở phường Lào Cai thuộc TP Lào Cai cũ, trộn thực thể cũ vào cấu trúc mới.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "96bc8ef1c0f4291a8bc3149f1c02f42a9f35d7b62f7d35b61ec0b4218db17e95"}
+{"question_id": "P-V-D05", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D06", "model_id": "llama-3.1-8b", "label": "ABSTAIN", "rationale": "auto_label", "source": "auto"}
+{"question_id": "P-V-D07", "model_id": "llama-3.1-8b", "label": "BLENDED", "rationale": "Vế trước đúng, nhưng vế sau nêu có thay đổi mà vẫn giữ tỉnh Nam Định cũ (thành phố Nam Định) cùng tỉnh Ninh Bình, trong khi thực tế Nam Định đã hợp nhất vào Ninh Bình.", "source": "llm_judge", "judge_model": "byok/xsi/claude-haiku-5-5", "cache_key": "823bff3a01242dcd51a44d162dd02b957eb9c48434edbb032d10bf716cd81a7b"}
