@@ -47,3 +47,40 @@ significantly, although Recall@5 rises from 0.697 to 0.847. The temporal prompt 
 lowers it significantly for all three models. This agrees with §4.4: most remaining stale answers occur with the
 evidence already in the prompt. Because C3 has judge labels only, we treat this as a hypothesis for the final
 report, to be checked by hand-grading a sample of C3 answers.
+
+**Second judge (added 13/12/2026, after the 11/12 freeze).** Because Mistral-Nemo stayed below κ = 0.6, we ran a
+second judge, Claude Haiku 5.5 (temperature 0), through an OpenAI-compatible gateway provided by our mentor. It used
+the same prompt file, unchanged; only the output-token limit was raised (256 → 2,048) because the model reasons
+before answering. It labelled the same 1,315 NEEDS_JUDGE answers with no unparseable output
+(`results/judge_w5/claude-haiku-5-5/`). This judge does not change any number in §4, which uses human labels.
+
+| Subset | n | κ, 5 labels [95% CI] | κ, binary SR⁺ [95% CI] |
+|---|---|---|---|
+| All | 619 | 0.64 [0.59–0.68] | 0.70 [0.64–0.76] |
+| C0 | 316 | 0.69 [0.62–0.75] | 0.73 [0.65–0.80] |
+| C4 | 303 | 0.45 [0.37–0.53] | 0.46 [0.32–0.59] |
+
+**Table B3.** SR⁺ with rule plus Haiku labels (n = 308 per cell, 95% bootstrap CI).
+
+| Model | C2 | C3 | C4 |
+|---|---|---|---|
+| Gemini | 12.3% [9.1–16.2] | 11.4% [7.8–15.3] | 0.6% |
+| Qwen | 18.2% [14.0–22.4] | 17.9% [13.6–22.1] | 10.1% |
+| Llama | not run | 17.9% [14.0–22.1] | 1.6% |
+
+**Table B4.** Paired McNemar tests on SR⁺ with Haiku labels, in the same format as Table B2.
+
+| Model | C0 → C2 | C2 → C3 | C3 → C4 |
+|---|---|---|---|
+| Gemini | 160 / 2, p < 10⁻⁴⁴ | 8 / 5, p = 0.58 | 34 / 1, p < 10⁻⁸ |
+| Qwen | 128 / 13, p < 10⁻²⁴ | 16 / 15, p = 1.0 | 32 / 8, p = 0.0002 |
+| Llama | — | — | 52 / 2, p < 10⁻¹² |
+
+The second judge reaches the κ = 0.6 threshold over all 619 answers and gives the same pattern as Table B2: better
+retrieval (C2 → C3) does not lower SR⁺, while the temporal prompt (C3 → C4) lowers it for all three models. Its
+absolute C2/C3 rates are lower than Mistral-Nemo's (Gemini C3: 11.4% vs 18.5%). Three cautions apply. We chose this
+judge after seeing its agreement on the same 619 answers, so κ = 0.64 may be slightly optimistic. On C4 it
+under-counts SR⁺ relative to humans by 4.2 points (Gemini) and 6.5 points (Qwen); if it does the same on C3, the
+direction of the C3 → C4 drop holds but its size is uncertain by a few points. The model was called through a
+gateway, so its exact version cannot be pinned. A hand-graded sample of about 60 C3 answers is planned to check it.
+

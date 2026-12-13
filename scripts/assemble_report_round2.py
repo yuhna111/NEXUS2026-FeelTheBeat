@@ -63,7 +63,7 @@ def main() -> int:
         if name == "appendix_b_llm_judge_en.md":
             t = "\\newpage\n\n" + t
         parts.append(t)
-    md = "\n\n".join(parts).replace("Appendix B", "Appendix A")
+    md = "\n\n".join(parts).replace("Appendix B", "Appendix A").replace("Table B", "Table A")
     # pandoc reads Markdown headings; ensure section files keep their own levels (# for sections, ## for subsections)
     (OUT / "FeelTheBeat_Round2_report.md").write_text(md, encoding="utf-8")
     subprocess.run(["pandoc", "FeelTheBeat_Round2_report.md", "-o", "FeelTheBeat_Round2_report.docx",

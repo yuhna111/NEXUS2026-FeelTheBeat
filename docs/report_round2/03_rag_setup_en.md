@@ -123,4 +123,5 @@ compared with C4 by McNemar's exact test (McNemar, 1947) on paired answers.
 C2 and C3 were not graded by hand. For these two configurations an LLM judge (Mistral-Nemo-12B-Instruct, AWQ,
 chosen outside every evaluated model family, prompt fixed in week 4) labelled the NEEDS_JUDGE answers. Its
 agreement with the human labels on C0 and C4 stayed below our threshold of κ = 0.6, so judge-based numbers are
-not used in the main results; they are reported in Appendix B.
+not used in the main results; they are reported in Appendix B, together with a second judge (Claude Haiku 5.5,
+κ = 0.64) added after the freeze.
