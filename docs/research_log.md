@@ -130,8 +130,8 @@ Mỗi tuần đúng 5 trường: **Đã làm gì · Kết quả · Khó khăn ·
 
 ## Tuần 5 (07/12 – 13/12/2026)
 **Đã làm gì**
-- TV1: Chốt hướng dẫn gán nhãn v0.5 (R4–R7: SR⁺ là chỉ số chính; quy tắc STALE cho câu trả lời khớp tình trạng trước 01/07/2025 và cho câu từ chối coi đơn vị cũ còn tồn tại; chấp nhận hai đáp án cho câu bị thay đổi 2026 ảnh hưởng), đóng băng trước vòng chấm tay. Ghi đáp án hiện hành 2026 cho 19 câu (`gold_answer.current_2026`, `docs/changes_2026.md`). Chấm tay mù lô TV1 223/223 câu (không dùng AI). Phân xử 17 câu chấm chồng bất đồng có ghi lý do từng câu, cả nhóm xác nhận ngày 08/12. Ngày 10/12 tự sửa 3 nhãn của mình (H0280, H0286, H0382: STALE → ABSTAIN), giữ nhãn gốc trong dữ liệu và khai trong mục Hạn chế. Gửi thầy Cường báo cáo tiến độ và bảng đối chiếu 20 ý góp ngày 06/12. Viết và ghép báo cáo vòng 2 tiếng Anh; làm slide; hỏi BTC lịch 20/12. Có dùng AI (Claude) hỗ trợ: viết script xuất file chấm mù, tính SR/SR⁺, phân tích lỗi, ghép báo cáo và dựng slide; viết nháp Abstract, mục 1, 4.1–4.4, 6, 7 và slide để nhóm đọc lại, sửa. Không dùng AI để gán nhãn.
-- TV2: Chấm tay mù lô TV2 226/226 câu (không dùng AI). Chạy giám khảo Mistral-Nemo-12B cho C0–C4 trên 1.315 câu NEEDS_JUDGE, tính κ giám khảo–người trên 619 nhãn tay; sửa bộ chấm luật để câu "Không đủ thông tin." ở câu có/không không bị tính là đúng (PR #34). Vẽ biểu đồ C0 so với RAG; viết mục 3 RAG setup và Phụ lục kết quả giám khảo (tiếng Anh), chèn 8 trích dẫn; dàn slide thuyết trình; nhận xét phân tích lỗi.
+- TV1: Chốt hướng dẫn gán nhãn v0.5 (R4–R7: SR⁺ là chỉ số chính; quy tắc STALE cho câu trả lời khớp tình trạng trước 01/07/2025 và cho câu từ chối coi đơn vị cũ còn tồn tại; chấp nhận hai đáp án cho câu bị thay đổi 2026 ảnh hưởng), đóng băng trước vòng chấm tay. Ghi đáp án hiện hành 2026 cho 19 câu (`gold_answer.current_2026`, `docs/changes_2026.md`). Chấm tay mù lô TV1 223/223 câu (không dùng AI). Phân xử 17 câu chấm chồng bất đồng có ghi lý do từng câu, cả nhóm xác nhận ngày 08/12. Ngày 10/12 tự sửa 3 nhãn của mình (H0280, H0286, H0382: STALE → ABSTAIN), giữ nhãn gốc trong dữ liệu và khai trong mục Hạn chế. Gửi thầy Cường báo cáo tiến độ và bảng đối chiếu 20 ý góp ngày 06/12. Viết và ghép báo cáo vòng 2 tiếng Anh; làm slide; hỏi BTC lịch 20/12. Có dùng AI (Claude) hỗ trợ: viết script xuất file chấm mù, tính SR/SR⁺, phân tích lỗi, ghép báo cáo và dựng slide; viết nháp Abstract, mục 1, 4.1–4.4, 6, 7 và slide để nhóm đọc lại, sửa. Tối 13/12 đưa kết quả giám khảo thứ hai của TV2 vào Phụ lục A, §3, §4.3, §6 (kết quả phụ sau mốc đóng băng). Không dùng AI để gán nhãn.
+- TV2: Chấm tay mù lô TV2 226/226 câu (không dùng AI). Chạy giám khảo Mistral-Nemo-12B cho C0–C4 trên 1.315 câu NEEDS_JUDGE, tính κ giám khảo–người trên 619 nhãn tay; sửa bộ chấm luật để câu "Không đủ thông tin." ở câu có/không không bị tính là đúng (PR #34). Vẽ biểu đồ C0 so với RAG; viết mục 3 RAG setup và Phụ lục kết quả giám khảo (tiếng Anh), chèn 8 trích dẫn; dàn slide thuyết trình; nhận xét phân tích lỗi. Tối 13/12 chạy giám khảo thứ hai Claude Haiku 5.5 (API mentor cấp, giữ nguyên prompt) cho 1.315 câu C0–C4, thêm tùy chọn `--max-tokens` cho `eval/judge.py` kèm test (PR #46).
 - TV3: Chấm tay mù lô TV3 232/232 câu (không dùng AI). Xác nhận hướng dẫn v0.5; chạy lại và kiểm độc lập SR⁺, McNemar; viết `scripts/iaa_w5.py` (có test) tính κ trên 62 câu chồng. Viết mục 4.5 Độ đồng thuận, mục 5 Related work có bảng đối chiếu với ViAdminShift (đối chiếu với bài báo trên arXiv ngày 09/12) và danh mục 23 tài liệu tham khảo đã xác minh.
 
 **Kết quả**
@@ -139,17 +139,18 @@ Mỗi tuần đúng 5 trường: **Đã làm gì · Kết quả · Khó khăn ·
 - Độ đồng thuận trên 62 câu chấm chồng: κ 5 nhãn = 0,564 [0,39–0,72]; κ nhị phân SR⁺ = 0,758 (tuần 4: 0,462 và 0,549).
 - SR⁺ trên 308 câu (CI 95% bootstrap): Gemini 3.5 Flash-Lite 61,4% → 4,9%; Qwen2.5-7B 53,6% → 16,6%; Llama-3.1-8B 35,7% → 1,6% (C0 → C4). McNemar C0 so với C4 có ý nghĩa ở cả 3 mô hình (p < 10⁻²⁷). H2 được ủng hộ; H1 (cấp xã lỗi thời hơn cấp tỉnh) không được ủng hộ.
 - Phân tích lỗi C4: Recall@5 = 0,847 (nhóm B chỉ 28/57); 45/68 câu lỗi thời có khoản vàng xảy ra khi khoản đúng đã nằm trong top-5 (PBER chung 6,2%, Qwen 12,8%).
-- Giám khảo Mistral-Nemo: κ với nhãn người = 0,49, dưới ngưỡng 0,6, nên C2/C3 chỉ là kết quả phụ (Phụ lục A).
-- Bản báo cáo vòng 2 tiếng Anh ghép đủ các mục (15 trang, `scripts/assemble_report_round2.py`); slide 11 trang + 2 trang dự phòng trên Google Slides. Số liệu đóng băng từ 9:00 ngày 11/12 (`docs/report_round2/decisions_1012.md`).
+- Giám khảo Mistral-Nemo: κ với nhãn người = 0,49, dưới ngưỡng 0,6, nên C2/C3 chỉ là kết quả phụ (Phụ lục A). Giám khảo thứ hai Claude Haiku 5.5 (13/12, sau mốc đóng băng): κ 5 nhãn = 0,636, κ SR⁺ = 0,703, cho cùng xu hướng: C2 → C3 không giảm SR⁺, C3 → C4 giảm có ý nghĩa ở cả 3 mô hình. Không đổi số nào ở kết quả chính.
+- Bản báo cáo vòng 2 tiếng Anh ghép đủ các mục (16 trang sau khi thêm giám khảo thứ hai, `scripts/assemble_report_round2.py`); slide 11 trang + 2 trang dự phòng trên Google Slides. Số liệu đóng băng từ 9:00 ngày 11/12 (`docs/report_round2/decisions_1012.md`).
 
 **Khó khăn**
 - κ 5 nhãn vẫn ở mức trung bình; phần lớn bất đồng là CORRECT_CURRENT so với OTHER_ERROR, không làm đổi SR. Hướng dẫn không chỉnh theo kết quả này.
+- Giám khảo Haiku được chọn sau khi đã thấy κ trên cùng 619 câu nên κ có thể hơi lạc quan; ở C4 nó tính SR⁺ thấp hơn người 4–6,5 điểm %; gọi qua cổng trung gian nên không ghim được phiên bản.
 - Llama từ chối 194/308 câu ở C4 nên SR⁺ thấp không có nghĩa là trả lời tốt; đã bổ sung tỷ lệ trả lời và SR⁺ trên số câu có trả lời.
 - Chưa tìm được toàn văn chính thức của NQ 36 và NQ 39/2026/QH16 (số hiệu mới có từ báo chí); chỉ ảnh hưởng đáp án phụ của 19 câu.
 - Chưa chạy cấu hình chatbot có tìm kiếm web như đăng ký ở vòng 1; ghi vào mục Hạn chế. Thầy chưa phản hồi 4 câu hỏi gửi ngày 10/12; nhóm đã chốt tạm và báo lại thầy.
 
 **Kế hoạch tuần tới**
-- 14–16/12: sửa báo cáo theo góp ý của thầy; nộp hồ sơ vòng 2 tối 16/12 (hạn 20:00 ngày 17/12).
+- 14–16/12: sửa báo cáo theo góp ý của thầy; nếu kịp, chấm tay mẫu khoảng 60 câu C3 để kiểm tra giám khảo Haiku; nộp hồ sơ vòng 2 tối 16/12 (hạn 20:00 ngày 17/12).
 - 17–19/12: tập thuyết trình (Toản slide 1–4, 11; Huy 5, 8, 9; Vinh 6, 7, 10); theo dõi lịch BTC công bố để xin đổi ca nếu trùng giờ thi 17:30 ngày 20/12.
 - 20/12: đánh giá vòng 2.
 
