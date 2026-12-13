@@ -32,3 +32,8 @@ outline instead of waiting for the 11/12 meeting. These decisions stand unless s
     3117255ace9e20c6  results/judge_w5/mistral-nemo-12b/summary.json
 
 Hashes are of the files as stored in git (LF line endings); on Windows with autocrlf, compare with `git hash-object` or check out with LF.
+
+## Bổ sung sau mốc đóng băng (13/12)
+
+- Thêm giám khảo thứ hai Claude Haiku 5.5 (PR #46 của TV2) vào Phụ lục A (bảng A3, A4), §3, §4.3 và §6. Đây là kết quả phụ, không đổi số nào ở §4 (nhãn người); hash các file đóng băng ở trên vẫn khớp.
+- Sửa script ghép: bảng trong phụ lục đánh số A1–A4 cho khớp tên "Appendix A".
