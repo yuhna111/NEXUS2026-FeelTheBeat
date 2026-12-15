@@ -112,8 +112,9 @@ Two cautions apply.
 **Secondary result (LLM judge, Appendix B).** On the intermediate settings C2 and C3, labelled by the
 Mistral-Nemo judge, better retrieval alone (C2 → C3) does not reduce SR⁺ significantly, but adding the temporal
 prompt (C3 → C4) does. That judge agrees only moderately with human labels (κ = 0.49). A second judge added after the
-freeze, Claude Haiku 5.5, reaches κ = 0.64 (SR⁺ κ = 0.70) and gives the same pattern. Because C3 still has no
-human labels, we report this as a supported trend, not a main result.
+freeze, Claude Haiku 5.5, reaches κ = 0.64 (SR⁺ κ = 0.70) and gives the same pattern. A hand-graded sample of 60 C3
+answers qualifies this: corrected with the sample, the C3 → C4 drop holds for Gemini and Llama but not for Qwen
+(Table B7). We therefore report it as a secondary result only.
 
 ## 4.4 Retrieval failure or prior bias?
 

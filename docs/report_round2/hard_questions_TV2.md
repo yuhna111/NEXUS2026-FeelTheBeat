@@ -6,7 +6,7 @@
    Hai phần ba câu lỗi thời ở C4 (45/68) xảy ra khi khoản đúng đã có trong prompt: đó là lỗi sinh, mô hình tin trí nhớ cũ hơn tài liệu. Truy xuất chỉ giải quyết được phần còn lại.
 
 2. **Vì sao truy xuất tốt hơn (C2 → C3) mà lỗi thời không giảm?**
-   Theo cả hai giám khảo, C2 → C3 không giảm có ý nghĩa (Haiku: p = 0,58 và 1,0), dù Recall tăng từ 0,70 lên 0,85. Cái làm giảm là prompt thời gian trên cùng đoạn văn (C3 → C4). Đây là kết quả phụ vì C2, C3 không chấm tay.
+   Theo cả hai giám khảo, C2 → C3 không giảm có ý nghĩa (Haiku: p = 0,58 và 1,0), dù Recall tăng từ 0,70 lên 0,85. Cái làm giảm là prompt thời gian trên cùng đoạn văn (C3 → C4). Đây là kết quả phụ vì C2, C3 không chấm tay. Mẫu 60 câu C3 chấm tay (15/12) cho thấy mức giảm C3 → C4 đúng với Gemini và Llama nhưng không thấy ở Qwen (Bảng B7), nên không nói "giảm ở cả 3 mô hình".
 
 3. **Vì sao chọn chia đoạn theo Điều–Khoản thay vì cắt cố định?**
    Trên 61 câu pilot, chia theo khoản cho Recall@5 cao hơn ở mọi bộ truy xuất (lai + xếp hạng lại: 0,853 so với 0,770), và mã khoản khớp với khoản vàng nên chấm được truy xuất trực tiếp.

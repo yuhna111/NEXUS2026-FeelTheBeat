@@ -98,5 +98,27 @@ absolute C2/C3 rates are lower than Mistral-Nemo's (Gemini C3: 11.4% vs 18.5%). 
 judge after seeing its agreement on the same 619 answers, so κ = 0.64 may be slightly optimistic. On C4 it
 under-counts SR⁺ relative to humans by 4.2 points (Gemini) and 6.5 points (Qwen); if it does the same on C3, the
 direction of the C3 → C4 drop holds but its size is uncertain by a few points. The model was called through a
-gateway, so its exact version cannot be pinned. A hand-graded sample of about 60 C3 answers is planned to check it.
+gateway, so its exact version cannot be pinned.
+
+**Human check on C3 (added 15/12/2026).** We hand-graded a random sample of 60 C3 answers that the rules could not
+decide (20 per model, drawn before looking at judge labels; blind to model and configuration; guideline v0.5; no
+AI; 20 answers per author). On this sample Haiku reaches κ = 0.63 [0.48–0.77] over five labels, close to its C0/C4
+value, but only κ = 0.41 [0.11–0.68] for SR⁺; Mistral-Nemo reaches 0.44 and 0.25. Haiku's errors on C3 do not go in
+one direction: it marks fewer stale answers than humans for Gemini (2 vs 3 of 20) and more for Qwen (7 vs 3).
+
+**Table B7.** C3 SR⁺ estimated with the human sample. Rule-decided answers keep their rule label; the stale share
+among the remaining answers comes from the 20 hand-graded answers of that model (95% bootstrap CI over the sample).
+
+| Model | C3, human-calibrated estimate | C3, Haiku | C4, human (Table 1) |
+|---|---|---|---|
+| Gemini | 16.2% [10.1–24.3] | 11.4% | 4.9% |
+| Qwen | 11.1% [2.9–19.2] | 17.9% | 16.6% |
+| Llama | 17.1% [11.6–24.4] | 17.9% | 1.6% |
+
+*Source:* authors' computation, `results/judge_w5/c3_check_w6.md` (`scripts/c3_sample_w6.py`).
+
+With human-calibrated C3 values, the drop from C3 to C4 remains clear for Gemini and Llama but is not supported for
+Qwen, whose C4 SR⁺ (16.6%) is not lower than its C3 estimate. The judge-only result in Table B6 therefore overstates
+the effect of the temporal prompt for Qwen. Because only 20 answers per model were hand-graded, these estimates are
+rough, and the C3 → C4 comparison stays a secondary result.
 

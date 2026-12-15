@@ -17,6 +17,7 @@ but not enough. The model has to be checked for whether it actually follows thos
 and questions built on an outdated premise need special handling, both in retrieval and in the prompt.
 
 **Future work.** Retrieval could be improved for district-level questions, for example by query expansion or
-by always including the clause that abolishes the district level. A hand-labelled sample of C3 would measure the
-effect of the date-aware prompt with human labels. The benchmark can be extended to the 2026 changes and to
+by always including the clause that abolishes the district level. A first hand-labelled sample of C3 (60 answers)
+suggests that the date-aware prompt helps Gemini and Llama but not Qwen; a larger sample is needed to measure the
+effect with human labels. The benchmark can be extended to the 2026 changes and to
 chatbots that search the web.
