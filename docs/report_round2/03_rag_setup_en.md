@@ -34,12 +34,16 @@ lineage table are added as fixed multi-syllable words so that, for example, *Bà
 
 ## 3.3 Retrieval configurations
 
+**Table 3.1.** Retrieval configurations compared in this study.
+
 | Config | Retrieval | Prompt |
 |---|---|---|
 | C0 | none (closed-book) | neutral |
 | C2 | dense BGE-M3 over legal chunks, top-5 | use-context |
 | C3 | hybrid: BM25 and dense, top-20 each, fused with Reciprocal Rank Fusion (Cormack et al., 2009) (k = 60), re-ranked with bge-reranker-v2-m3 (BAAI, 2024), top-5 | use-context |
 | C4 | same passages as C3 | temporal |
+
+*Source:* authors' experimental design; prompts in `configs/prompts/`.
 
 C4 differs from C3 only in the prompt, which isolates the effect of the instruction from the effect of
 retrieval. The three templates are given in Appendix **[A]** (`configs/prompts/`):
@@ -59,12 +63,16 @@ Retrieved passages are numbered `[1]`–`[5]` and labelled with the document nam
 We score retrieval against the gold clauses of each question (Recall@5: at least one gold clause in the
 top 5; MRR over the same list). On the 61 pilot questions with gold clauses in the corpus:
 
+**Table 3.2.** Retrieval quality by chunking strategy, 61 pilot questions with gold clauses.
+
 | Retriever | Fixed chunks R@5 | Legal chunks R@5 | Legal chunks MRR |
 |---|---|---|---|
 | BM25 | 0.443 | 0.557 | 0.420 |
 | Dense (BGE-M3) | 0.557 | 0.820 | 0.741 |
 | Hybrid (RRF) | 0.689 | 0.754 | 0.626 |
 | Hybrid + rerank | 0.770 | **0.853** | **0.836** |
+
+*Source:* authors' computation, `results/retrieval_w3/recall.md`.
 
 Legal chunking beats fixed windows for every retriever, and re-ranking is what makes the hybrid useful:
 plain RRF is below dense retrieval on legal chunks, as BM25 ranks are much weaker (0.557) and RRF gives them
@@ -80,11 +88,15 @@ lower bound, since some of these passages still let the model answer correctly.
 
 ## 3.5 Models and generation
 
+**Table 3.3.** Models evaluated and how they were served.
+
 | Model | Access | Snapshot | Training cutoff |
 |---|---|---|---|
 | Gemini 3.5 Flash-Lite | Google API (free tier) | `gemini-3.5-flash-lite` (served version recorded per call) | March 2026 (model card; some domains January 2025) |
 | Qwen2.5-7B-Instruct | vLLM, AWQ 4-bit | `Qwen/Qwen2.5-7B-Instruct-AWQ` | not published |
 | Llama-3.1-8B-Instruct | vLLM, AWQ INT4 | `hugging-quants/Meta-Llama-3.1-8B-Instruct-AWQ-INT4`, rev `db1f81a` | December 2023 (model card) |
+
+*Source:* model cards (Google, Alibaba Qwen, Meta) and the authors' run logs.
 
 The two open models were quantised to 4-bit weights with AWQ (Lin et al., 2024) and served with vLLM 0.34.0
 (Kwon et al., 2023) on a single Tesla T4 (16 GB; Colab or Kaggle), fp16 activations, maximum context 4,096 tokens. All runs use temperature 0 and at most 512 output tokens.
