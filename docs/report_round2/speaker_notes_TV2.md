@@ -1,7 +1,21 @@
 # Lời nói slide 5, 8, 9 và slide dự phòng B3 (TV2, nháp 15/12/2026)
 
-> Nháp để Huy đọc to, sửa theo giọng mình. Khoảng 1 phút mỗi slide (130–150 từ). Từ in nghiêng là chữ trên slide (tiếng Anh).
+> Nháp để Huy đọc to, sửa theo giọng mình. Bản ngắn khoảng 35 giây mỗi slide; bản dài khoảng 1 phút. Từ in nghiêng là chữ trên slide (tiếng Anh).
 > Số lấy từ `main` (đóng băng 11/12); kết quả Haiku là kết quả phụ (`results/judge_w5/claude-haiku-5-5/README.md`).
+
+## Bản ngắn để thuyết trình (5–7 phút, khoảng 35 giây mỗi slide)
+
+> BTC cho 5–7 phút cho cả bài. Dùng bản này khi thuyết trình; bản dài bên dưới để ôn cho phần hỏi đáp.
+
+**Slide 5 (khoảng 35 giây).** Nhóm so sánh hai cách trả lời trên cùng 308 câu. C0: mô hình chỉ dựa vào trí nhớ. C4: câu hỏi đi qua bộ truy xuất lai, BM25 kết hợp BGE-M3, xếp hạng lại, lấy 5 khoản luật liên quan nhất, rồi đưa vào prompt có nêu mốc 01/07/2025. Ba mô hình: Gemini, Qwen và Llama. Bộ truy xuất lấy được khoản vàng ở 85% số câu.
+
+**Slide 8 (khoảng 35 giây).** Có RAG, lỗi thời giảm mạnh: Gemini từ 61% xuống 5%, Qwen từ 54% xuống 17%, Llama từ 36% xuống 2%, có ý nghĩa thống kê ở cả ba mô hình. Câu Côn Đảo giờ trả lời đúng là Thành phố Hồ Chí Minh, có dẫn nghị quyết. Lưu ý: Llama từ chối gần hai phần ba số câu, nên con số thấp của Llama chủ yếu là nhờ từ chối.
+
+**Slide 9 (khoảng 40 giây).** Vậy vì sao vẫn còn lỗi? Trong 68 câu lỗi thời, 45 câu xảy ra khi khoản luật đúng đã nằm ngay trong prompt. Mô hình đọc tài liệu nhưng vẫn tin trí nhớ cũ, rõ nhất là Qwen. Phía truy xuất yếu nhất ở câu bẫy về huyện cũ, vì khoản luật chung ít trùng từ với câu hỏi. Kết luận: truy xuất tốt là cần, nhưng chưa đủ.
+
+---
+
+## Bản dài (ôn cho hỏi đáp)
 
 ## Slide 5. We compare answers from memory (C0) with clause-level RAG (C4)
 

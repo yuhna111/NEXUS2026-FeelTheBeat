@@ -26,6 +26,8 @@ tend to abstain, as the temporal prompt instructs.
 | Llama-3.1-8B | 2/243 (0.8%) | 2/44 (4.5%) |
 | All | 45/729 (6.2%) | 23/132 (17.4%) |
 
+*Source:* authors' computation from human labels and retrieval logs, `results/error_analysis_w5/summary_C4.csv`.
+
 **Retrieval misses on obsolete-premise questions.** Recall@5 is lowest for group B (28/57). The gold clause of most
 B questions is a general provision ending the district level (Law 72/2025/QH15 Art. 51 cl. 3, NQ 203/2025/QH15
 Art. 2 cl. 2), which shares few words with a question about a specific district. In 10 of the 29 B misses the

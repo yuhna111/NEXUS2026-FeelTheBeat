@@ -12,17 +12,21 @@ It labelled all 1,315 such answers (619 in C0/C4, 696 in C2/C3) with no unparsea
 
 **Agreement with human labels.** On the 619 C0/C4 answers graded by hand (after adjudication):
 
+**Table B1.** Agreement of the Mistral-Nemo-12B judge with human labels (619 C0/C4 answers).
+
 | Subset | n | κ, 5 labels [95% CI] | κ, binary SR⁺ [95% CI] |
 |---|---|---|---|
 | All | 619 | 0.49 [0.44–0.54] | 0.46 [0.38–0.53] |
 | C0 | 316 | 0.51 [0.44–0.58] | 0.53 [0.44–0.61] |
 | C4 | 303 | 0.29 [0.22–0.37] | 0.12 [−0.01–0.25] |
 
+*Source:* authors' computation, `results/judge_w5/README.md`.
+
 Agreement is below our κ = 0.6 threshold, as in the week-4 calibration (κ = 0.53 on 90 items), so these numbers are
 indicative only. The very low κ on C4 partly reflects the low base rate of stale answers there. Aggregate rates are
 closer than item-level agreement suggests: on the six C0/C4 cells the judge's SR⁺ is within 5.8 points of the human SR⁺.
 
-**Table B1.** SR⁺ by configuration with rule plus judge labels (n = 308 per cell, 95% bootstrap CI).
+**Table B2.** SR⁺ by configuration with rule plus judge labels (n = 308 per cell, 95% bootstrap CI).
 
 | Model | C0 | C2 (dense) | C3 (hybrid + rerank) | C4 (C3 + temporal prompt) |
 |---|---|---|---|---|
@@ -30,10 +34,12 @@ closer than item-level agreement suggests: on the six C0/C4 cells the judge's SR
 | Qwen2.5-7B | 55.5% | 27.0% [22.4–32.1] | 24.0% [19.2–28.9] | 10.7% |
 | Llama-3.1-8B | 36.4% | not run | 27.0% [22.1–31.8] | 4.5% |
 
+*Source:* authors' computation, `results/judge_w5/mistral-nemo-12b/` (summary in `results/judge_w5/README.md`).
+
 C0 and C4 are shown under the judge only so that all four configurations use the same labelling; the main
 results for C0 and C4 use human labels (Table 1).
 
-**Table B2.** Paired McNemar tests on SR⁺ (same labelling on both sides). Each cell gives *a / b*: answers stale only
+**Table B3.** Paired McNemar tests on SR⁺ (same labelling on both sides). Each cell gives *a / b*: answers stale only
 in the first configuration / stale only in the second.
 
 | Model | C0 → C2 | C2 → C3 | C3 → C4 |
@@ -41,6 +47,8 @@ in the first configuration / stale only in the second.
 | Gemini | 114 / 7, p < 10⁻²⁵ | 23 / 13, p = 0.13 | 52 / 5, p < 10⁻¹⁰ |
 | Qwen | 109 / 21, p < 10⁻¹⁴ | 30 / 21, p = 0.26 | 51 / 10, p < 10⁻⁷ |
 | Llama | — | — | 71 / 2, p < 10⁻¹⁸ |
+
+*Source:* authors' computation, `results/judge_w5/mistral-nemo-12b/`.
 
 **Reading.** Adding retrieval (C0 → C2) lowers SR⁺ sharply. Better retrieval (C2 → C3) does not lower it
 significantly, although Recall@5 rises from 0.697 to 0.847. The temporal prompt on the same passages (C3 → C4)
@@ -54,13 +62,17 @@ the same prompt file, unchanged; only the output-token limit was raised (256 →
 before answering. It labelled the same 1,315 NEEDS_JUDGE answers with no unparseable output
 (`results/judge_w5/claude-haiku-5-5/`). This judge does not change any number in §4, which uses human labels.
 
+**Table B4.** Agreement of the Claude Haiku 5.5 judge with human labels (619 C0/C4 answers).
+
 | Subset | n | κ, 5 labels [95% CI] | κ, binary SR⁺ [95% CI] |
 |---|---|---|---|
 | All | 619 | 0.64 [0.59–0.68] | 0.70 [0.64–0.76] |
 | C0 | 316 | 0.69 [0.62–0.75] | 0.73 [0.65–0.80] |
 | C4 | 303 | 0.45 [0.37–0.53] | 0.46 [0.32–0.59] |
 
-**Table B3.** SR⁺ with rule plus Haiku labels (n = 308 per cell, 95% bootstrap CI).
+*Source:* authors' computation, `results/judge_w5/claude-haiku-5-5/README.md`.
+
+**Table B5.** SR⁺ with rule plus Haiku labels (n = 308 per cell, 95% bootstrap CI).
 
 | Model | C2 | C3 | C4 |
 |---|---|---|---|
@@ -68,7 +80,9 @@ before answering. It labelled the same 1,315 NEEDS_JUDGE answers with no unparse
 | Qwen | 18.2% [14.0–22.4] | 17.9% [13.6–22.1] | 10.1% |
 | Llama | not run | 17.9% [14.0–22.1] | 1.6% |
 
-**Table B4.** Paired McNemar tests on SR⁺ with Haiku labels, in the same format as Table B2.
+*Source:* authors' computation, `results/judge_w5/claude-haiku-5-5/summary.json`.
+
+**Table B6.** Paired McNemar tests on SR⁺ with Haiku labels, in the same format as Table B3.
 
 | Model | C0 → C2 | C2 → C3 | C3 → C4 |
 |---|---|---|---|
@@ -76,7 +90,9 @@ before answering. It labelled the same 1,315 NEEDS_JUDGE answers with no unparse
 | Qwen | 128 / 13, p < 10⁻²⁴ | 16 / 15, p = 1.0 | 32 / 8, p = 0.0002 |
 | Llama | — | — | 52 / 2, p < 10⁻¹² |
 
-The second judge reaches the κ = 0.6 threshold over all 619 answers and gives the same pattern as Table B2: better
+*Source:* authors' computation, `results/judge_w5/claude-haiku-5-5/summary.json`.
+
+The second judge reaches the κ = 0.6 threshold over all 619 answers and gives the same pattern as Table B3: better
 retrieval (C2 → C3) does not lower SR⁺, while the temporal prompt (C3 → C4) lowers it for all three models. Its
 absolute C2/C3 rates are lower than Mistral-Nemo's (Gemini C3: 11.4% vs 18.5%). Three cautions apply. We chose this
 judge after seeing its agreement on the same 619 answers, so κ = 0.64 may be slightly optimistic. On C4 it
