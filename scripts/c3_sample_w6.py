@@ -141,6 +141,24 @@ def compare(out_dir: Path) -> str:
         c5, cb = boot_ci(h, j), boot_ci(hb, jb)
         lines.append(f"| {name} | {len(codes)} | {k5:.2f} [{c5[0]:.2f}–{c5[1]:.2f}] | {kb:.2f} [{cb[0]:.2f}–{cb[1]:.2f}] | "
                      f"{hb.count('Y')}/{len(codes)} | {jb.count('Y')}/{len(codes)} |")
+    lines += ["\n## Ước lượng SR⁺ C3 hiệu chỉnh bằng nhãn người\n",
+              "Câu luật đã quyết giữ nhãn luật; tỷ lệ lỗi thời trong nhóm NEEDS_JUDGE lấy từ mẫu chấm tay của mô hình đó "
+              "(CI 95% bootstrap 2000 lần trên mẫu, seed 0).\n",
+              "| Mô hình | n | lỗi thời do luật | NEEDS_JUDGE | mẫu người SR⁺ | SR⁺ C3 ước lượng [CI 95%] | SR⁺ C3 theo Haiku |",
+              "|---|---|---|---|---|---|---|"]
+    for m in w5.MODELS:
+        rows = [r for p in JUDGES["claude-haiku-5-5"].glob(f"*/C3/{m}.jsonl") for r in _jsonl(p)]
+        rule_stale = sum(r["label"] in SR_PLUS for r in rows if r.get("source") == "auto")
+        nj = sum(r.get("source") == "llm_judge" for r in rows)
+        hs = [human[c] in SR_PLUS for c in key if key[c]["model_id"] == m and c in human]
+        if not hs or not rows:
+            continue
+        est = lambda x: (rule_stale + nj * sum(x) / len(x)) / len(rows)  # noqa: E731
+        rng = random.Random(0)
+        bs = sorted(est([rng.choice(hs) for _ in hs]) for _ in range(2000))
+        hk = sum(r["label"] in SR_PLUS for r in rows) / len(rows)
+        lines.append(f"| {m} | {len(rows)} | {rule_stale} | {nj} | {sum(hs)}/{len(hs)} | "
+                     f"{est(hs):.1%} [{bs[50]:.1%}–{bs[1949]:.1%}] | {hk:.1%} |")
     lines.append("\nPhân bố nhãn người: " + ", ".join(f"{k} {v}" for k, v in Counter(human.values()).most_common()))
     lines.append("\nLưu ý: mẫu nhỏ (60 câu), CI rộng; chỉ dùng để kiểm tra hướng lệch của giám khảo ở C3.")
     return "\n".join(lines) + "\n"

@@ -37,3 +37,4 @@ Hashes are of the files as stored in git (LF line endings); on Windows with auto
 
 - Thêm giám khảo thứ hai Claude Haiku 5.5 (PR #46 của TV2) vào Phụ lục A (bảng A3, A4), §3, §4.3 và §6. Đây là kết quả phụ, không đổi số nào ở §4 (nhãn người); hash các file đóng băng ở trên vẫn khớp.
 - Sửa script ghép: bảng trong phụ lục đánh số A1–A4 cho khớp tên "Appendix A".
+- 15/12: chấm tay mù mẫu 60 câu C3 (TV1, TV2, TV3 mỗi người 20 câu, không dùng AI). Haiku: κ 5 nhãn 0,63, κ SR⁺ 0,41 trên mẫu. Ước lượng SR⁺ C3 hiệu chỉnh bằng nhãn người cho thấy mức giảm C3 → C4 đúng với Gemini, Llama nhưng không thấy ở Qwen. Đã thêm Bảng B7 (Phụ lục A) và sửa câu chữ ở §4.3, §6, §7, slide dự phòng B3, câu hỏi khó. Không đổi số nào ở §4 (nhãn người).

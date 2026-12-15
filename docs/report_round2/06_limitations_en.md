@@ -20,7 +20,8 @@ refusals that named no outdated unit; the original labels are kept in the data. 
 SR⁺ is 36.7% instead of 35.7% and the C0–C4 McNemar count is 110/2 instead of 107/2; no conclusion changes. The intermediate settings C2 and
 C3 were labelled only by LLM judges, so they are reported in Appendix B. The first judge is below our threshold
 (κ = 0.49). The second (κ = 0.64) was chosen after its agreement on the same answers was known, under-counts SR⁺ on
-C4 by up to 6.5 points, and was called through a gateway whose model version we cannot pin.
+C4 by up to 6.5 points, and was called through a gateway whose model version we cannot pin. A hand-graded sample of
+60 C3 answers gives only moderate SR⁺ agreement (κ = 0.41) and does not support the C3 → C4 drop for Qwen.
 
 **Metrics.** SR⁺ counts stale and blended answers but not refusals. A model that refuses often can therefore
 reach a low SR⁺ without answering correctly; this is the case for Llama under C4 (194 refusals out of 308). We

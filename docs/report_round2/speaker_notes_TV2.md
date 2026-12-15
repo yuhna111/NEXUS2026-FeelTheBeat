@@ -78,7 +78,7 @@ Kết luận: truy xuất tốt là cần, nhưng chưa đủ.
 
 **Gạch đầu dòng:**
 - Better retrieval (C2 → C3): no significant change (McNemar p = 0.58, 1.0)
-- Date-aware prompt on the same passages (C3 → C4): significant drop for all three models (p ≤ 0.0002)
+- Date-aware prompt on the same passages (C3 → C4): significant drop for all three models under the judge (p ≤ 0.0002); a 60-answer human check on C3 confirms it for Gemini and Llama, not for Qwen
 - Secondary result: same prompt as Mistral-Nemo; judge chosen after seeing κ; underestimates SR⁺ on C4
 
 **Ghi chú người nói:** Dùng khi được hỏi về C2, C3, hoặc vì sao truy xuất tốt hơn mà lỗi thời không giảm. Nhóm dùng thêm Claude Haiku 5.5 làm giám khảo thứ hai, giữ nguyên prompt chấm. Haiku vượt ngưỡng κ 0,6, còn Mistral-Nemo thì không. Cả hai giám khảo cho cùng kết luận: tăng chất lượng truy xuất từ C2 lên C3 gần như không đổi tỷ lệ lỗi thời, còn thêm prompt thời gian trên cùng đoạn văn thì giảm rõ. Đây là kết quả phụ: giám khảo được chọn sau khi đã thấy κ, và Haiku hơi đánh giá thấp lỗi thời ở C4.
