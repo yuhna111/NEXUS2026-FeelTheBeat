@@ -46,7 +46,7 @@ lineage table are added as fixed multi-syllable words so that, for example, *Bà
 *Source:* authors' experimental design; prompts in `configs/prompts/`.
 
 C4 differs from C3 only in the prompt, which isolates the effect of the instruction from the effect of
-retrieval. The three templates are given in Appendix **[A]** (`configs/prompts/`):
+retrieval. The three templates are in the repository (`configs/prompts/`):
 
 - *neutral*: answer briefly and accurately in Vietnamese;
 - *use-context*: answer using the documents below;
@@ -117,7 +117,7 @@ We therefore report a single run per configuration and discuss this in Section 6
 ## 3.6 Scoring
 
 Each answer receives one of five labels (CORRECT_CURRENT, STALE, BLENDED, OTHER_ERROR, ABSTAIN) under
-guideline v0.5 (Appendix A), which was frozen before the week-5 labels were collected. Labelling has two stages.
+guideline v0.5 (`docs/guideline_v05_proposal.md`), which was frozen before the week-5 labels were collected. Labelling has two stages.
 
 1. **Rules.** A rule-based scorer first looks for the pre-reform and current unit names linked to the question.
    An answer that names only pre-reform units is STALE; an answer that names both is left for a human, since it may
